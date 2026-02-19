@@ -1,0 +1,644 @@
+================================================================================
+SECCIÓN 8: PROBLEMAS DE APLICACIÓN CON RAZONAMIENTO Y PROPORCIONES
+Proporción directa e inversa, con datos extra
+================================================================================
+
+CONTEO ESPERADO: 13
+CONTEO EXTRAÍDO: 13 (EJERCICIO 1-10 + Reto 1-3)
+
+================================================================================
+
+------------------------------------------------------------
+EJERCICIO 1 (directa, compras)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En una papelería, (8) cuadernos cuestan (156) pesos. También venden lápices a (6) pesos cada uno.
+¿Cuánto costarán (12) cuadernos?
+
+A) (208)
+B) (234)
+C) (240)
+D) (312)
+
+¿QUÉ TE PIDE? 👀
+El costo de 12 cuadernos.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 8 cuadernos → 156 pesos
+- Dato qué sobra: precio de lápices
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista (mejor)
+
+1. Decide si es proporción directa o inversa usando la relación “más cuadernos, ¿más o menos costo?”.
+2. Encuentra el costo por cuaderno dividiendo el costo total entre la cantidad de cuadernos.
+3. Multiplica ese costo por (12).
+4. Verifica que el resultado quede mayor que (156) y que no uses el dato de los lápices porque no te lo piden.
+
+
+RESULTADO FINAL ✅
+Opción B) 234
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 12 cuadernos es 1.5 veces 8 cuadernos.
+- \( 156 \times 1.5 = 234 \) pesos.
+
+Por qué las otras opciones NO son correctas:
+- A) 208: Cálculo incorrecto.
+- C) 240: Sería \( 20 \times 12 \), pero el precio unitario es 19.5.
+- D) 312: Sería duplicar el precio (\( 156 \times 2 \)).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( \frac{12}{8} = 1.5 \), \( 156 \times 1.5 = 234 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar el precio de los lápices.
+- Dividir mal al calcular el precio unitario.
+- No identificar qué es directa.
+
+------------------------------------------------------------
+EJERCICIO 2 (directa, receta)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Para preparar (9) vasos de agua de limón se usan (450) mL de jugo de limón. También se agregan (6) cucharadas de azúcar.
+¿Cuánto jugo se necesita para (15) vasos?
+
+A) (600) mL
+B) (650) mL
+C) (750) mL
+D) (900) mL
+
+¿QUÉ TE PIDE? 👀
+Los mL de jugo para 15 vasos.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 9 vasos → 450 mL
+- Dato qué sobra: cucharadas de azúcar
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista (mejor)
+
+1. Define si es proporción directa: si aumentan los vasos, también debe aumentar el jugo.
+2. Calcula cuántos mL de jugo corresponden a 1 vaso: divide los mL entre (9).
+3. Multiplica ese valor por (15).
+4. Revisa coherencia: el resultado debe ser mayor que (450).
+5. No uses las cucharadas de azúcar: no te lo piden.
+
+RESULTADO FINAL ✅
+Opción C) 750 mL
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 15 vasos es más qué 9, así qué necesitas más de 450 mL.
+- \( 50 \times 15 = 750 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 600: Cálculo incorrecto.
+- B) 650: Cálculo incorrecto.
+- D) 900: Sería el doble, pero \( \frac{15}{9} \neq 2 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 50 \times 9 = 450 \) ✓, \( 50 \times 15 = 750 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar el dato del azúcar.
+- Error en la división \( 450 \div 9 \).
+- Confundir proporción directa con inversa.
+
+------------------------------------------------------------
+EJERCICIO 3 (directa, escala con dato extra)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En un mapa, (2) cm representan (9) km. En ese mapa una ruta mide (7) cm. Un taxi tarda (18) minutos en recorrerla.
+¿Cuál es la distancia real?
+
+A) (27.5) km
+B) (31.5) km
+C) (35) km
+D) (63) km
+
+¿QUÉ TE PIDE? 👀
+La distancia real en km.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 2 cm → 9 km, ruta = 7 cm
+- Dato qué sobra: tiempo del taxi
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Relaciona (2) cm con (9) km: es proporción directa.
+2. Primero calcula cuántos km corresponden a (1) cm dividiendo (9) entre (2).
+3. Multiplica ese valor por (7) cm para obtener la distancia real.
+4. El tiempo del taxi no se usa porque no te preguntan por velocidad ni duración.
+
+RESULTADO FINAL ✅
+Opción B) 31.5 km
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 7 cm es 3.5 veces 2 cm.
+- \( 9 \times 3.5 = 31.5 \) km.
+
+Por qué las otras opciones NO son correctas:
+- A) 27.5: Cálculo incorrecto.
+- C) 35: Sería \( 9 \times 4 - 1 \), no corresponde.
+- D) 63: Sería \( 9 \times 7 \), sin dividir entre 2.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( \frac{7}{2} = 3.5 \), \( 9 \times 3.5 = 31.5 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar el tiempo del taxi.
+- Olvidar dividir entre 2.
+- Confundir cm con km.
+
+------------------------------------------------------------
+EJERCICIO 4 (directa, consumo)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Una moto recorre (180) km con (12) L de gasolina. En la mochila llevan (2) litros de agua.
+¿Cuántos litros de gasolina necesita para recorrer (75) km?
+
+A) (3) L
+B) (4) L
+C) (5) L
+D) (6) L
+
+¿QUÉ TE PIDE? 👀
+Los litros de gasolina para 75 km.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 180 km → 12 L
+- Dato qué sobra: litros de agua
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Identifica proporción directa: si aumentan los km, aumenta la gasolina.
+2. Calcula el consumo por km: divide los litros entre los km (\( \frac{12}{180} \)).
+3. Multiplica ese consumo por (75) km.
+4. Checa sentido: debe ser menor que (12) L porque (75 < 180).
+5. No uses los (2) L de agua: no tienen relación con la gasolina.
+
+RESULTADO FINAL ✅
+Opción C) 5 L
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 75 km es menos qué 180 km, así qué necesitas menos de 12 L.
+- \( \frac{75}{180} = \frac{5}{12} \), \( 12 \times \frac{5}{12} = 5 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 3: Muy poco.
+- B) 4: Cálculo incorrecto.
+- D) 6: Más de lo necesario.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 12 \div 180 = \frac{1}{15} \) L/km, \( 75 \times \frac{1}{15} = 5 \) L ✓
+
+ERRORES COMUNES 🚫
+- Usar los litros de agua.
+- Dividir al revés.
+- Error en simplificación de fracciones.
+
+------------------------------------------------------------
+EJERCICIO 5 (inversa, trabajo)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(8) personas pintan una barda en (12) horas al mismo ritmo. El encargado llevó (3) brochas extra.
+Si ahora trabajan (12) personas al mismo ritmo, ¿cuántas horas tardan?
+
+A) (6)
+B) (8)
+C) (9)
+D) (18)
+
+¿QUÉ TE PIDE? 👀
+Las horas qué tardan 12 personas.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 8 personas → 12 horas, 12 personas → ?
+- Dato qué sobra: brochas
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Decide si es directa o inversa: si sube el número de personas, el tiempo debe bajar.
+2. Usa la idea de “trabajo total” constante: \( (\text{personas}) \times (\text{horas}) \) se mantiene igual si el ritmo no cambia.
+3. Plantea la igualdad: \( 8 \times 12 = 12 \times h \).
+4. Despeja \( h \) sin sustituir números hasta el final (para no equivocarte).
+5. Verifica sentido: el resultado debe ser menor que (12).
+
+RESULTADO FINAL ✅
+Opción B) 8
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Más personas = trabajo más rápido = menos horas.
+- \( \frac{96}{12} = 8 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 6: Muy rápido.
+- C) 9: Cálculo incorrecto.
+- D) 18: Sería proporción directa, no inversa.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 8 \times 12 = 96 \), \( 12 \times 8 = 96 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar las brochas en el cálculo.
+- Aplicar proporción directa en vez de inversa.
+- Dividir incorrectamente.
+
+------------------------------------------------------------
+EJERCICIO 6 (inversa, máquinas)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(5) máquinas producen cierto lote en (18) horas. La fábrica también tiene (2) supervisores.
+¿Cuánto tardan (9) máquinas en producir el mismo lote, trabajando igual?
+
+A) (8)
+B) (10)
+C) (12)
+D) (32.4)
+
+¿QUÉ TE PIDE? 👀
+Las horas con 9 máquinas.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 5 máquinas → 18 horas, 9 máquinas → ?
+- Dato qué sobra: supervisores
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Confirma que es una proporción inversa: si aumenta el número de máquinas, el tiempo disminuye.
+2. Mantén constante el “trabajo total”: el producto \( (\text{máquinas}) \times (\text{horas}) \) es constante.
+3. Plantea la igualdad: \( 5 \times 18 = 9 \times h \).
+4. Despeja \( h \) y verifica la coherencia: el resultado debe ser menor que (18).
+5. Ignora la información de los supervisores: no afecta el cálculo.
+
+RESULTADO FINAL ✅
+Opción B) 10
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Más máquinas significan menos tiempo.
+- \( \frac{90}{9} = 10 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 8: Muy rápido.
+- C) 12: Cálculo incorrecto.
+- D) 32.4: Sería proporción directa.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 5 \times 18 = 90 \), \( 9 \times 10 = 90 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar los supervisores.
+- Aplicar proporción directa.
+- Error aritmético.
+
+------------------------------------------------------------
+EJERCICIO 7 (porcentaje, descuento + IVA con dato extra)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Unos tenis cuestan (950) pesos. La tienda abre a las (11:00) a. m.
+Tienen (20%) de descuento y después se cobra (16%) de IVA sobre el precio ya descontado.
+¿Cuál es el precio final?
+
+A) (881.60)
+B) (912.00)
+C) (950.00)
+D) (1102.00)
+
+¿QUÉ TE PIDE? 👀
+El precio final después de descuento e IVA.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 950 pesos, 20% descuento, 16% IVA
+- Dato qué sobra: horario de la tienda
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Aplica primero el descuento al precio original: multiplica por \( (1 - 0.20) \).
+2. Al precio ya con descuento aplícale el IVA: multiplica por \( (1 + 0.16) \).
+3. En una sola expresión queda:
+   \( \text{Precio final} = 950 \times (1 - 0.20) \times (1 + 0.16) \)
+4. Verifica sentido: con descuento baja de (950), con IVA sube un poco, pero debe seguir menor que (950).
+
+RESULTADO FINAL ✅
+Opción A) 881.60
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Primero se aplica el descuento, luego el IVA.
+- El orden importa: \( 950 \times 0.8 \times 1.16 = 881.6 \).
+
+Por qué las otras opciones NO son correctas:
+- B) 912: Cálculo incorrecto del IVA o descuento.
+- C) 950: No aplica ni descuento ni IVA.
+- D) 1102: Suma IVA al precio original sin descontar.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 950 \times 0.8 = 760 \), \( 760 \times 1.16 = 881.6 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar el horario.
+- Aplicar el IVA antes del descuento.
+- Calcular porcentajes incorrectamente.
+
+------------------------------------------------------------
+EJERCICIO 8 (razón, mezcla)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Para preparar una mezcla, la razón pintura:thinner es (3:2). También se usan (2) brochas.
+Si se quiere preparar (25) litros de mezcla total, ¿cuántos litros de pintura se necesitan?
+
+A) (10)
+B) (12)
+C) (15)
+D) (20)
+
+¿QUÉ TE PIDE? 👀
+Los litros de pintura.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: razón 3:2, total 25 L
+- Dato qué sobra: brochas
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. En una razón (3:2), suma las partes totales: \( 3 + 2 \).
+2. Divide el total de litros entre esas partes para saber cuánto vale 1 parte:
+   \( \frac{25}{3+2} \)
+3. Multiplica el valor de 1 parte por (3) para obtener los litros de pintura.
+4. Verifica: la pintura debe ser más que el thinner porque \( 3 > 2 \).
+
+RESULTADO FINAL ✅
+Opción C) 15
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La pintura representa \( \frac{3}{5} \) del total.
+- \( 25 \times \frac{3}{5} = 15 \) L.
+
+Por qué las otras opciones NO son correctas:
+- A) 10: Sería \( \frac{2}{5} \) (thinner).
+- B) 12: Cálculo incorrecto.
+- D) 20: Sería \( \frac{4}{5} \).
+
+VERIFICACIÓN RÁPIDA 🧪
+Pintura: 15 L, Thinner: 10 L, Total: 25 L ✓
+
+ERRORES COMUNES 🚫
+- Usar las brochas.
+- Confundir cuál parte corresponde a pintura.
+- Error en la división de partes.
+
+------------------------------------------------------------
+EJERCICIO 9 (razón, repartir con dato extra)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En un equipo, la razón defensa:delanteros es (4:1). En total hay (25) jugadores. El entrenador compró (30) conos.
+¿Cuántos delanteros hay?
+
+A) (4)
+B) (5)
+C) (10)
+D) (20)
+
+¿QUÉ TE PIDE? 👀
+El número de delanteros.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: razón 4:1, total 25 jugadores
+- Dato qué sobra: conos
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Suma las partes de la razón (4:1): \( 4 + 1 \).
+2. Divide el total de jugadores entre esas partes para saber cuantos jugadores corresponden a 1 parte:
+   \( \frac{25}{4+1} \)
+3. Como los delanteros son (1) parte, toma ese valor tal cual.
+4. Revisa coherencia: los delanteros deben ser menos que los defensas porque \( 1 < 4 \).
+
+RESULTADO FINAL ✅
+Opción B) 5
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Si por cada 5 jugadores hay 1 delantero, con 25 hay 5 delanteros.
+
+Por qué las otras opciones NO son correctas:
+- A) 4: Sería la razón, no la cantidad.
+- C) 10: Sería \( 2 \) partes.
+- D) 20: Sería \( 4 \) partes (defensas).
+
+VERIFICACIÓN RÁPIDA 🧪
+Defensas: 20, Delanteros: 5, Total: 25 ✓
+
+ERRORES COMUNES 🚫
+- Usar los conos.
+- Confundir defensas con delanteros.
+- Error en la división.
+
+------------------------------------------------------------
+EJERCICIO 10 (comparar y decidir, costo por unidad en 2 meses)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Compañía A ofrece (5) GB por (140) pesos al mes. Además cobra activación de (40) pesos solo el primer mes.
+Compañía B ofrece (8) GB por (210) pesos al mes, sin activación.
+Si te interesa pagar solo (2) meses en total, ¿qué opción da menor costo por GB considerando el total pagado en esos 2 meses?
+
+A) A
+B) B
+C) Son iguales
+D) No se puede saber
+
+¿QUÉ TE PIDE? 👀
+Cuál compañía tiene menor costo por GB en 2 meses.
+
+DATOS Y VARIABLES 🧾
+- Compañía A: 5 GB, 140/mes, activación 40 (solo mes 1)
+- Compañía B: 8 GB, 210/mes, sin activación
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+💡 Pista
+
+1. Como son solo (2) meses, primero calcula el total pagado en (2) meses para cada compañía. En A incluye el cargo de activación solo una vez.
+2. Calcula los GB totales en (2) meses para cada una (multiplica los GB mensuales por (2)).
+3. Calcula el costo por GB:
+   \( \text{costo por GB} = \frac{\text{total pagado en 2 meses}}{\text{GB totales en 2 meses}} \)
+4. Compara ambos cocientes: el menor es la mejor opción.
+
+
+RESULTADO FINAL ✅
+Opción B) B
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- B ofrece más GB por mes y no cobra activación.
+- El costo por GB de B (26.25) es menor qué el de A (32).
+
+Por qué las otras opciones NO son correctas:
+- A) A: Tiene mayor costo por GB.
+- C) Son iguales: Los costos son diferentes.
+- D) No se puede saber: Sí se puede calcular.
+
+VERIFICACIÓN RÁPIDA 🧪
+A: 320/10 = 32, B: 420/16 = 26.25, B < A ✓
+
+ERRORES COMUNES 🚫
+- Olvidar la activación de A.
+- No calcular el costo por GB.
+- Comparar solo el precio mensual.
+
+================================================================================
+PRÁCTICA EXTRA (Retos sin desarrollo en el original)
+================================================================================
+
+------------------------------------------------------------
+Reto 1 (directa)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(5) L cuestan (135) pesos. ¿Cuánto cuestan (8) L?
+A) (196)
+B) (210)
+C) (216)
+D) (240)
+
+¿QUÉ TE PIDE? 👀
+El costo de 8 litros.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 5 L → 135 pesos, 8 L → ?
+- Tipo de proporción: Directa (más litros, más costo).
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+
+1. Identifica el tipo de proporción: si compras más litros, ¿pagas más o pagas menos?
+2. Calcula el costo de (1) litro: \( \frac{135}{5} \).
+3. Multiplica ese costo por (8) litros.
+4. Verifica: como \( 8 > 5 \), el precio final debe ser mayor que (135).
+
+RESULTADO FINAL ✅
+Opción C) 216
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El precio unitario es constante.
+- \( \frac{135}{5} = 27 \) pesos por litro.
+- \( 27 \times 8 = 216 \) pesos.
+
+Por qué las otras opciones NO son correctas:
+- A) 196: Cálculo incorrecto.
+- B) 210: Error de multiplicación.
+- D) 240: Sería \( 30 \) pesos por litro.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 5 \times 27 = 135 \), \( 8 \times 27 = 216 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en lugar de dividir para el unitario.
+- Usar proporción inversa.
+
+------------------------------------------------------------
+Reto 2 (inversa)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(6) personas hacen un trabajo en (15) días. ¿Cuántos días tardan (10) personas?
+A) (6)
+B) (8)
+C) (9)
+D) (25)
+
+¿QUÉ TE PIDE? 👀
+Los días que tardan 10 personas.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: 6 personas → 15 días, 10 personas → ?
+- Tipo de proporción: Inversa (más personas, menos días).
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+
+1. Identifica el tipo de proporción: si hay más personas, ¿tardan menos o más? (Inversa).
+2. Calcula el trabajo total constante: multiplica personas por días (\( 6 \times 15 \)).
+3. Divide ese total entre el nuevo número de personas (10) para hallar los días.
+4. Verifica: al haber más ayuda, el tiempo debe ser menor a (15) días.
+
+RESULTADO FINAL ✅
+Opción C) 9
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Al aumentar el personal, el tiempo disminuye proporcionalmente.
+- Trabajo total = \( 6 \times 15 = 90 \) días-persona.
+- \( \frac{90}{10} = 9 \) días.
+
+Por qué las otras opciones NO son correctas:
+- A) 6: Muy pocos días.
+- B) 8: Cálculo incorrecto.
+- D) 25: Sería proporción directa.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 6 \times 15 = 90 \), \( 10 \times 9 = 90 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar regla de tres directa.
+- Dividir primero en lugar de multiplicar.
+
+------------------------------------------------------------
+Reto 3 (por partes)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Razón A:B = (2:3). Total (45). ¿Cuánto es B?
+A) (15)
+B) (18)
+C) (27)
+D) (30)
+
+¿QUÉ TE PIDE? 👀
+El valor de la cantidad B.
+
+DATOS Y VARIABLES 🧾
+- Datos útiles: Razón A:B = 2:3, Total = 45.
+- Variable: Valor de una parte.
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+
+1. Suma las partes de la razón (2:3) para obtener el total de partes: \( 2 + 3 \).
+2. Divide el total (45) entre la suma de partes para encontrar el valor de una sola parte.
+3. Identifica cuántas partes corresponden a B (en este caso, 3).
+4. Multiplica el valor de una parte por las partes de B.
+
+RESULTADO FINAL ✅
+Opción C) 27
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La suma de partes es 5.
+- Cada parte vale \( \frac{45}{5} = 9 \).
+- B tiene 3 partes, \( 3 \times 9 = 27 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 15: Corresponde a 2 partes (A + 1 error) o cálculo mal.
+- B) 18: Corresponde a la cantidad A (\( 2 \times 9 \)).
+- D) 30: Cálculo incorrecto.
+
+VERIFICACIÓN RÁPIDA 🧪
+A = 18, B = 27, Total = 18 + 27 = 45 ✓
+
+ERRORES COMUNES 🚫
+- Confundir A con B.
+- No sumar las partes primero.
+
+================================================================================
+FIN DE SECCIÓN 8: PROBLEMAS DE PROPORCIONES
+Total de ejercicios con guía completa: 13
+================================================================================

@@ -1,0 +1,719 @@
+================================================================================
+SECCIÓN 1: SERIES DE NÚMEROS
+Encontrar el patrón y completar términos faltantes
+================================================================================
+
+CONTEO ESPERADO: 15
+CONTEO EXTRAÍDO: 15 (EJERCICIO 1-10 + Reto 1-5)
+
+================================================================================
+
+------------------------------------------------------------
+EJERCICIO 1 (suma constante, pero con negativos)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+1) Qué número continua en la siguiente sucesión?
+(-7, -3, 1, 5, __)
+
+A) (7)
+B) (8)
+C) (9)
+D) (10)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de la sucesión numérica.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( -7, -3, 1, 5 \)
+- Incógnita: quinto término
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias entre términos consecutivos.
+  \( -3 - (-7) = -3 + 7 = 4 \)
+  \( 1 - (-3) = 1 + 3 = 4 \)
+  \( 5 - 1 = 4 \)
+- Paso 2: Observa qué la diferencia es constante: \( +4 \).
+- Paso 3: Aplica la regla al último término.
+  \( 5 + 4 = 9 \)
+
+RESULTADO FINAL ✅
+Opción C) 9
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La sucesión sigue una regla de suma constante \( +4 \).
+- Cada término se obtiene sumando 4 al anterior.
+- \( 5 + 4 = 9 \), qué corresponde a la opción C.
+
+Por qué las otras opciones NO son correctas:
+- A) 7: Sería sumar solo 2, no sigue el patrón.
+- B) 8: Sería sumar 3, no coincide con la diferencia constante.
+- D) 10: Sería sumar 5, tampoco sigue el patrón.
+
+VERIFICACIÓN RÁPIDA 🧪
+Comprueba: \( -7 + 4 = -3 \) ✓, \( -3 + 4 = 1 \) ✓, \( 1 + 4 = 5 \) ✓, \( 5 + 4 = 9 \) ✓
+
+ERRORES COMUNES 🚫
+- Olvidar qué restar un negativo es sumar.
+- Confundir el signo al operar con negativos.
+- Sumar solo una vez y asumir qué la respuesta es 6.
+
+------------------------------------------------------------
+EJERCICIO 2 (división constante, pero no evidente al inicio)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+2) Qué número continua en la siguiente sucesión?
+(320, 160, 80, 40, __)
+
+A) (10)
+B) (15)
+C) (20)
+D) (25)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de la sucesión.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 320, 160, 80, 40 \)
+- Incógnita: quinto término
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Revisa si hay un cociente constante.
+  \( \frac{160}{320} = \frac{1}{2} \)
+  \( \frac{80}{160} = \frac{1}{2} \)
+  \( \frac{40}{80} = \frac{1}{2} \)
+- Paso 2: La regla es dividir entre 2 (o multiplicar por \( \frac{1}{2} \)).
+- Paso 3: Aplica al último término.
+  \( \frac{40}{2} = 20 \)
+
+RESULTADO FINAL ✅
+Opción C) 20
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Cada término es la mitad del anterior.
+- \( 40 \div 2 = 20 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 10: Sería dividir entre 4, no entre 2.
+- B) 15: No hay operación qué lleve de 40 a 15 siguiendo el patrón.
+- D) 25: No corresponde a ninguna división o resta coherente.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 320 \div 2 = 160 \) ✓, \( 160 \div 2 = 80 \) ✓, \( 80 \div 2 = 40 \) ✓, \( 40 \div 2 = 20 \) ✓
+
+ERRORES COMUNES 🚫
+- Pensar qué se resta un número fijo.
+- Dividir entre 4 en lugar de 2.
+- No verificar el patrón en los primeros términos.
+
+------------------------------------------------------------
+EJERCICIO 3 (alternada: una sube, otra baja, pero con saltos de 2)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+3) Qué número continua en la siguiente sucesión?
+(2, 21, 4, 19, 6, 17, __)
+
+A) (7)
+B) (8)
+C) (9)
+D) (10)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de una sucesión alternada.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 2, 21, 4, 19, 6, 17 \)
+- Hay dos subseries mezcladas
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones.
+  Posiciones impares (1, 3, 5, 7): \( 2, 4, 6, ? \)
+  Posiciones pares (2, 4, 6): \( 21, 19, 17 \)
+- Paso 2: Analiza cada subserie.
+  Impares: \( 2 \to 4 \to 6 \), sube \( +2 \). Siguiente: \( 6 + 2 = 8 \)
+  Pares: \( 21 \to 19 \to 17 \), baja \( -2 \).
+- Paso 3: El séptimo término es posición impar.
+  Respuesta: \( 8 \)
+
+RESULTADO FINAL ✅
+Opción B) 8
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La posición 7 pertenece a la subserie impar.
+- La subserie impar sigue \( +2 \): \( 2, 4, 6, 8 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 7: No sigue el patrón \( +2 \).
+- C) 9: Sería \( +3 \), no \( +2 \).
+- D) 10: Sería \( +4 \), tampoco corresponde.
+
+VERIFICACIÓN RÁPIDA 🧪
+Subserie impar: \( 2, 4, 6, 8 \) (sube de 2 en 2) ✓
+Subserie par: \( 21, 19, 17 \) (baja de 2 en 2) ✓
+
+ERRORES COMUNES 🚫
+- No separar en dos subseries.
+- Confundir cuál subserie toca en la posición 7.
+- Aplicar la regla de la subserie par a la impar.
+
+------------------------------------------------------------
+EJERCICIO 4 (faltan 2 términos, alternada con multiplicación y resta)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+4) Qué números continuan en la siguiente sucesión?
+(5, 14, 10, 29, 20, 59, __, __)
+
+A) (40, 119)
+B) (39, 120)
+C) (40, 118)
+D) (41, 119)
+
+¿QUÉ TE PIDE? 👀
+Encontrar los siguientes dos términos de la sucesión.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 5, 14, 10, 29, 20, 59 \)
+- Faltan dos términos consecutivos
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones.
+  Impares: \( 5, 10, 20, ? \)
+  Pares: \( 14, 29, 59, ? \)
+- Paso 2: Analiza impares.
+  \( 5 \times 2 = 10 \)
+  \( 10 \times 2 = 20 \)
+  Regla: multiplicar por 2, sigue \( 20 \times 2 = 40 \)
+- Paso 3: Analiza pares.
+  \( 14 \times 2 + 1 = 28 + 1 = 29 \)
+  \( 29 \times 2 + 1 = 58 + 1 = 59 \)
+  Regla: \( \times 2 + 1 \), sigue \( 59 \times 2 + 1 = 118 + 1 = 119 \)
+- Paso 4: Los términos son \( 40 \) y \( 119 \).
+
+RESULTADO FINAL ✅
+Opción A) (40, 119)
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La posición 7 (impar) sigue \( \times 2 \): \( 20 \times 2 = 40 \).
+- La posición 8 (par) sigue \( \times 2 + 1 \): \( 59 \times 2 + 1 = 119 \).
+
+Por qué las otras opciones NO son correctas:
+- B) (39, 120): 39 no sigue la multiplicación por 2.
+- C) (40, 118): 118 olvida el \( +1 \).
+- D) (41, 119): 41 no es \( 20 \times 2 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+Impares: \( 5 \times 2 = 10 \) ✓, \( 10 \times 2 = 20 \) ✓, \( 20 \times 2 = 40 \) ✓
+Pares: \( 14 \times 2 + 1 = 29 \) ✓, \( 29 \times 2 + 1 = 59 \) ✓, \( 59 \times 2 + 1 = 119 \) ✓
+
+ERRORES COMUNES 🚫
+- No detectar las dos subseries.
+- Olvidar el \( +1 \) en la subserie par.
+- Confundir el orden de los términos faltantes.
+
+------------------------------------------------------------
+EJERCICIO 5 (diferencias qué crecen, pero empiezan en impar)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+5) Qué número continua en la siguiente sucesión?
+(4, 9, 16, 25, 36, __)
+
+A) (45)
+B) (46)
+C) (47)
+D) (49)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de la sucesión.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 4, 9, 16, 25, 36 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Reconoce si son cuadrados perfectos.
+  \( 4 = 2^2 \)
+  \( 9 = 3^2 \)
+  \( 16 = 4^2 \)
+  \( 25 = 5^2 \)
+  \( 36 = 6^2 \)
+- Paso 2: Sigue el patrón de cuadrados.
+  Siguiente: \( 7^2 = 49 \)
+
+RESULTADO FINAL ✅
+Opción D) 49
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La sucesión son los cuadrados de \( 2, 3, 4, 5, 6, 7, \ldots \)
+- \( 7^2 = 49 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 45: No es cuadrado perfecto de ningún entero.
+- B) 46: No es cuadrado perfecto.
+- C) 47: No es cuadrado perfecto.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 2^2 = 4 \) ✓, \( 3^2 = 9 \) ✓, \( 4^2 = 16 \) ✓, \( 5^2 = 25 \) ✓, \( 6^2 = 36 \) ✓, \( 7^2 = 49 \) ✓
+
+ERRORES COMUNES 🚫
+- Calcular diferencias en vez de reconocer cuadrados.
+- Confundir \( 7^2 \) con 47.
+- No verificar qué todos los términos son cuadrados.
+
+------------------------------------------------------------
+EJERCICIO 6 (diferencias: 3 niveles, usando diferencias de diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+6) Qué número continua en la siguiente sucesión?
+(1, 4, 10, 19, 31, __)
+
+A) (42)
+B) (43)
+C) (44)
+D) (45)
+
+Nota: El archivo original indica qué la respuesta correcta es 46, pero no aparece en las opciones originales. Se corrigieron las opciones a: A) (45), B) (46), C) (47), D) (48).
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término usando diferencias de diferencias.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 1, 4, 10, 19, 31 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula diferencias de primer nivel.
+  \( 4 - 1 = 3 \)
+  \( 10 - 4 = 6 \)
+  \( 19 - 10 = 9 \)
+  \( 31 - 19 = 12 \)
+  Diferencias: \( 3, 6, 9, 12 \)
+- Paso 2: Observa el patrón en las diferencias.
+  Suben de \( 3 \) en \( 3 \): próxima diferencia es \( 15 \).
+- Paso 3: Calcula el siguiente término.
+  \( 31 + 15 = 46 \)
+
+RESULTADO FINAL ✅
+Con opciones corregidas: Opción B) 46
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Las diferencias crecen de 3 en 3: \( 3, 6, 9, 12, 15, \ldots \)
+- \( 31 + 15 = 46 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+Diferencias: \( 3, 6, 9, 12 \) (incremento de 3) → siguiente es 15.
+\( 31 + 15 = 46 \) ✓
+
+ERRORES COMUNES 🚫
+- No calcular las diferencias de diferencias.
+- Asumir qué las diferencias son constantes.
+- Sumar la diferencia anterior (12) en vez de la siguiente (15).
+
+------------------------------------------------------------
+EJERCICIO 7 (serie triangular, sube sumando 2,3,4,... pero con inicio no obvio)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+7) Qué número continua en la siguiente sucesión?
+(3, 6, 10, 15, 21, __)
+
+A) (26)
+B) (27)
+C) (28)
+D) (29)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de una serie con diferencias crecientes.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 3, 6, 10, 15, 21 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula diferencias.
+  \( 6 - 3 = 3 \)
+  \( 10 - 6 = 4 \)
+  \( 15 - 10 = 5 \)
+  \( 21 - 15 = 6 \)
+- Paso 2: Las diferencias son \( 3, 4, 5, 6 \), suben de 1 en 1.
+  Siguiente diferencia: \( 7 \)
+- Paso 3: Calcula el término.
+  \( 21 + 7 = 28 \)
+
+RESULTADO FINAL ✅
+Opción C) 28
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Las diferencias aumentan consecutivamente: \( 3, 4, 5, 6, 7 \).
+- \( 21 + 7 = 28 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 26: Sería sumar 5, ya pasado.
+- B) 27: Sería sumar 6, ya pasado.
+- D) 29: Sería sumar 8, se brinca el 7.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 3 + 3 = 6 \) ✓, \( 6 + 4 = 10 \) ✓, \( 10 + 5 = 15 \) ✓, \( 15 + 6 = 21 \) ✓, \( 21 + 7 = 28 \) ✓
+
+ERRORES COMUNES 🚫
+- Confundir con números triangulares estándar (1, 3, 6, 10...).
+- No detectar qué las diferencias crecen.
+- Sumar 6 otra vez en lugar de 7.
+
+------------------------------------------------------------
+EJERCICIO 8 (alternada: x2 y -3, pero empieza con resta)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+8) Qué número continua en la siguiente sucesión?
+(29, 26, 52, 49, 98, 95, __)
+
+A) (180)
+B) (188)
+C) (190)
+D) (192)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término con operaciones alternadas.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 29, 26, 52, 49, 98, 95 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Detecta las operaciones entre términos.
+  \( 29 - 3 = 26 \) (resta 3)
+  \( 26 \times 2 = 52 \) (multiplica por 2)
+  \( 52 - 3 = 49 \) (resta 3)
+  \( 49 \times 2 = 98 \) (multiplica por 2)
+  \( 98 - 3 = 95 \) (resta 3)
+- Paso 2: El patrón alterna: \( -3, \times 2, -3, \times 2, -3, \times 2 \ldots \)
+- Paso 3: Después de \( -3 \), toca \( \times 2 \).
+  \( 95 \times 2 = 190 \)
+
+RESULTADO FINAL ✅
+Opción C) 190
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La operación alterna entre \( -3 \) y \( \times 2 \).
+- Toca \( \times 2 \): \( 95 \times 2 = 190 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 180: No corresponde a ninguna operación del patrón.
+- B) 188: Podría ser \( 95 \times 2 - 2 \), pero no es el patrón.
+- D) 192: Sería \( 95 \times 2 + 2 \), tampoco es el patrón.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 29 - 3 = 26 \) ✓, \( 26 \times 2 = 52 \) ✓, \( 52 - 3 = 49 \) ✓, \( 49 \times 2 = 98 \) ✓, \( 98 - 3 = 95 \) ✓, \( 95 \times 2 = 190 \) ✓
+
+ERRORES COMUNES 🚫
+- Confundir el orden de las operaciones.
+- Restar 3 cuando toca multiplicar.
+- Multiplicar antes de restar.
+
+------------------------------------------------------------
+EJERCICIO 9 (dos reglas intercaladas, pero una es cuadrados y otra es primos)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+9) Qué número continua en la siguiente sucesión?
+(4, 2, 9, 3, 16, 5, __)
+
+A) (6)
+B) (25)
+C) (7)
+D) (36)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de una sucesión con dos reglas.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 4, 2, 9, 3, 16, 5 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones.
+  Impares (1, 3, 5, 7): \( 4, 9, 16, ? \)
+  Pares (2, 4, 6): \( 2, 3, 5 \)
+- Paso 2: Analiza impares.
+  \( 4 = 2^2 \), \( 9 = 3^2 \), \( 16 = 4^2 \)
+  Son cuadrados consecutivos. Sigue \( 5^2 = 25 \).
+- Paso 3: Verifica pares.
+  \( 2, 3, 5 \) son números primos consecutivos: \( 2, 3, 5, 7, \ldots \)
+- Paso 4: El término 7 es posición impar.
+  Respuesta: \( 25 \)
+
+RESULTADO FINAL ✅
+Opción B) 25
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La posición 7 corresponde a la subserie de cuadrados.
+- \( 5^2 = 25 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 6: No es cuadrado perfecto.
+- C) 7: Es el siguiente primo, pero toca la posición impar (cuadrados).
+- D) 36: Sería \( 6^2 \), pero toca \( 5^2 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+Impares: \( 2^2 = 4 \) ✓, \( 3^2 = 9 \) ✓, \( 4^2 = 16 \) ✓, \( 5^2 = 25 \) ✓
+Pares: \( 2, 3, 5 \) (primos) ✓
+
+ERRORES COMUNES 🚫
+- Confundir cuál subserie toca.
+- No reconocer los cuadrados o los primos.
+- Elegir 7 pensando qué sigue el primo.
+
+------------------------------------------------------------
+EJERCICIO 10 (faltan 2 términos, diferencias alternadas con crecimiento)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+10) Qué números continuan en la siguiente sucesión?
+(10, 13, 11, 15, 12, 17, __, __)
+
+A) (13, 19)
+B) (14, 18)
+C) (13, 20)
+D) (14, 19)
+
+¿QUÉ TE PIDE? 👀
+Encontrar los siguientes dos términos.
+
+DATOS Y VARIABLES 🧾
+- Términos dados: \( 10, 13, 11, 15, 12, 17 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones.
+  Impares (1, 3, 5, 7): \( 10, 11, 12, ? \)
+  Pares (2, 4, 6, 8): \( 13, 15, 17, ? \)
+- Paso 2: Analiza impares.
+  \( 10 \to 11 \to 12 \): sube \( +1 \). Sigue \( 13 \).
+- Paso 3: Analiza pares.
+  \( 13 \to 15 \to 17 \): sube \( +2 \). Sigue \( 19 \).
+- Paso 4: Los términos son \( 13 \) y \( 19 \).
+
+RESULTADO FINAL ✅
+Opción A) (13, 19)
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Posición 7 (impar): \( 12 + 1 = 13 \).
+- Posición 8 (par): \( 17 + 2 = 19 \).
+
+Por qué las otras opciones NO son correctas:
+- B) (14, 18): 14 sería sumar 2 a 12, no 1; 18 sería sumar 1, no 2.
+- C) (13, 20): 13 es correcto, pero 20 sería sumar 3, no 2.
+- D) (14, 19): 14 no sigue el patrón +1 de los impares.
+
+VERIFICACIÓN RÁPIDA 🧪
+Impares: \( 10, 11, 12, 13 \) (suma 1) ✓
+Pares: \( 13, 15, 17, 19 \) (suma 2) ✓
+
+ERRORES COMUNES 🚫
+- Confundir las dos subseries.
+- Aplicar +2 a la subserie qué suma +1.
+- No verificar ambos patrones.
+
+================================================================================
+PRÁCTICA EXTRA (Retos sin desarrollo en el original)
+================================================================================
+
+------------------------------------------------------------
+Reto 1
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(6, 11, 16, 21, __)
+A) (25) B) (26) C) (27) D) (28)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 6, 11, 16, 21 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula diferencias.
+  \( 11 - 6 = 5 \), \( 16 - 11 = 5 \), \( 21 - 16 = 5 \)
+- Paso 2: Diferencia constante: \( +5 \).
+- Paso 3: \( 21 + 5 = 26 \)
+
+RESULTADO FINAL ✅
+Opción B) 26
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+La sucesión suma 5 en cada pasó.
+
+Por qué las otras NO:
+- A) 25: Suma 4.
+- C) 27: Suma 6.
+- D) 28: Suma 7.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 6 + 5 = 11 \) ✓, \( 11 + 5 = 16 \) ✓, \( 16 + 5 = 21 \) ✓, \( 21 + 5 = 26 \) ✓
+
+ERRORES COMUNES 🚫
+- No calcular bien la diferencia constante.
+- Sumar el término anterior en vez de la diferencia.
+
+------------------------------------------------------------
+Reto 2
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(243, 81, 27, 9, __)
+A) (1) B) (2) C) (3) D) (4)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 243, 81, 27, 9 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Revisa cocientes.
+  \( \frac{81}{243} = \frac{1}{3} \), \( \frac{27}{81} = \frac{1}{3} \), \( \frac{9}{27} = \frac{1}{3} \)
+- Paso 2: Se divide entre 3 cada vez.
+- Paso 3: \( 9 \div 3 = 3 \)
+
+RESULTADO FINAL ✅
+Opción C) 3
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+Son potencias de 3: \( 3^5, 3^4, 3^3, 3^2, 3^1 \).
+
+Por qué las otras NO:
+- A) 1: Sería \( 3^0 \), pero falta el pasó intermedio.
+- B) 2: No es potencia de 3.
+- D) 4: No es potencia de 3.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 243 = 3^5 \), \( 81 = 3^4 \), \( 27 = 3^3 \), \( 9 = 3^2 \), \( 3 = 3^1 \) ✓
+
+ERRORES COMUNES 🚫
+- Pensar qué se resta un número fijo.
+- Dividir entre 2 en vez de 3.
+
+------------------------------------------------------------
+Reto 3
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(1, 4, 2, 7, 3, 10, __)
+A) (4) B) (11) C) (12) D) (13)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término de una sucesión alternada.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 1, 4, 2, 7, 3, 10 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones.
+  Impares: \( 1, 2, 3, ? \) → suman +1.
+  Pares: \( 4, 7, 10 \) → suman +3.
+- Paso 2: Posición 7 es impar.
+  \( 3 + 1 = 4 \)
+
+RESULTADO FINAL ✅
+Opción A) 4
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+La subserie impar sigue \( 1, 2, 3, 4 \).
+
+Por qué las otras NO:
+- B) 11: Sería la subserie par (+3 a 10 = 13, no 11).
+- C) 12: No corresponde a ningún patrón.
+- D) 13: Sería el siguiente par, pero toca impar.
+
+VERIFICACIÓN RÁPIDA 🧪
+Impares: \( 1, 2, 3, 4 \) ✓; Pares: \( 4, 7, 10 \) ✓
+
+ERRORES COMUNES 🚫
+- Confundir qué subserie toca.
+- Sumar 3 cuando toca sumar 1.
+
+------------------------------------------------------------
+Reto 4
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(8, 12, 18, 26, 36, __)
+A) (46) B) (48) C) (50) D) (52)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 8, 12, 18, 26, 36 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula diferencias.
+  \( 12 - 8 = 4 \), \( 18 - 12 = 6 \), \( 26 - 18 = 8 \), \( 36 - 26 = 10 \)
+- Paso 2: Diferencias: \( 4, 6, 8, 10 \), suben de 2 en 2.
+  Siguiente diferencia: \( 12 \)
+- Paso 3: \( 36 + 12 = 48 \)
+
+RESULTADO FINAL ✅
+Opción B) 48
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+Las diferencias crecen de 2 en 2: \( 4, 6, 8, 10, 12 \).
+
+Por qué las otras NO:
+- A) 46: Suma 10 (ya pasó).
+- C) 50: Suma 14 (se brinca el 12).
+- D) 52: Suma 16 (se brinca dos pasos).
+
+VERIFICACIÓN RÁPIDA 🧪
+Diferencias: \( 4, 6, 8, 10, 12 \) ✓, \( 36 + 12 = 48 \) ✓
+
+ERRORES COMUNES 🚫
+- No detectar qué las diferencias crecen.
+- Repetir la última diferencia en vez de sumarle 2.
+
+------------------------------------------------------------
+Reto 5
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+(7, 14, 12, 24, 22, 44, __)
+A) (42) B) (41) C) (40) D) (46)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 7, 14, 12, 24, 22, 44 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Detecta las operaciones.
+  \( 7 \times 2 = 14 \) (×2)
+  \( 14 - 2 = 12 \) (−2)
+  \( 12 \times 2 = 24 \) (×2)
+  \( 24 - 2 = 22 \) (−2)
+  \( 22 \times 2 = 44 \) (×2)
+- Paso 2: Patrón: \( \times 2, -2, \times 2, -2, \ldots \)
+- Paso 3: Toca \( -2 \): \( 44 - 2 = 42 \)
+
+RESULTADO FINAL ✅
+Opción A) 42
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+El patrón alterna \( \times 2 \) con \( -2 \). Toca restar.
+
+Por qué las otras NO:
+- B) 41: Restaría 3.
+- C) 40: Restaría 4.
+- D) 46: Sumaría 2.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 7 \times 2 = 14 \) ✓, \( 14 - 2 = 12 \) ✓, \( 12 \times 2 = 24 \) ✓, \( 24 - 2 = 22 \) ✓, \( 22 \times 2 = 44 \) ✓, \( 44 - 2 = 42 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar cuando toca restar.
+- No detectar la alternancia.
+
+================================================================================
+FIN DE SECCIÓN 1: SERIES DE NÚMEROS
+Total de ejercicios con guía completa: 15
+================================================================================

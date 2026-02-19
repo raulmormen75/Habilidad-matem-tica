@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+  <rect width="500" height="120" fill="#14143A"/>
+  <circle cx="70" cy="60" r="45" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="25" y1="60" x2="115" y2="60" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="70" y1="15" x2="70" y2="105" stroke="#1C1E5A" stroke-width="2"/>
+  <path d="M70,60 L115,60 A45,45 0 0 0 70,15 Z" fill="#1C1E5A"/>
+  <circle cx="185" cy="60" r="45" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="140" y1="60" x2="230" y2="60" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="185" y1="15" x2="185" y2="105" stroke="#1C1E5A" stroke-width="2"/>
+  <path d="M185,60 L185,105 A45,45 0 0 0 230,60 Z" fill="#1C1E5A"/>
+  <circle cx="300" cy="60" r="45" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="255" y1="60" x2="345" y2="60" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="300" y1="15" x2="300" y2="105" stroke="#1C1E5A" stroke-width="2"/>
+  <path d="M300,60 L255,60 A45,45 0 0 0 300,105 Z" fill="#1C1E5A"/>
+  <circle cx="415" cy="60" r="45" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="370" y1="60" x2="460" y2="60" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="415" y1="15" x2="415" y2="105" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="415" y="70" font-size="30" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+</svg>

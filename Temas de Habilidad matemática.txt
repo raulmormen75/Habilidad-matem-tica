@@ -1,0 +1,3531 @@
+TEMA ECOEMS Habilidad matemática
+Series de números: encontrar el patrón y completar términos faltantes
+
+Objetivo del bloque
+- Resolver sucesiones numéricas identificando patrones con:
+  1) suma o resta
+  2) multiplicación o división
+  3) reglas alternadas
+  4) diferencias que crecen (y diferencias de diferencias)
+  5) series típicas (cuadrados, cubos, primos, triangulares)
+- Contestar en formato ECOEMS: enunciado corto, serie y opciones A, B, C, D.
+
+Regla de examen
+- Si inventas reglas raras, te atoras. En ECOEMS casi siempre hay:
+  - una regla simple, o
+  - dos reglas alternadas, o
+  - diferencias que siguen un patrón ordenado.
+- Para confirmar rápido: verifica que el patrón funcione al menos 2 pasos.
+
+Como resolver (metodo rapido con pasos)
+Paso 1) Checa suma o resta constante
+- Calcula diferencias: a2-a1, a3-a2, a4-a3...
+- Si son iguales, ya salio.
+
+Paso 2) Checa multiplicacion o division constante
+- Calcula razones: a2/a1, a3/a2, a4/a3...
+- Si se repite, ya salio.
+
+Paso 3) Checa reglas alternadas
+- Separa en posiciones impares y pares.
+- Busca un patron en cada lista.
+
+Paso 4) Checa diferencias que crecen
+- Si las diferencias no son iguales, revisa si crecen de forma ordenada.
+- A veces las diferencias de diferencias se vuelven constantes.
+
+Paso 5) Checa series tipicas de examen
+- Cuadrados: 1,4,9,16,25,...
+- Cubos: 1,8,27,64,...
+- Primos: 2,3,5,7,11,13,...
+- Triangulares: 1,3,6,10,15,... (se suman 2,3,4,5,...)
+
+IMPORTANTE para HTML
+- Notacion simple: sqrt( ), x^2, (a/b).
+- Los resultados finales van marcados como: RESPUESTA: letra) (número)
+
+============================================================
+EJERCICIOS NUEVOS (nivel un poco mas alto) con desarrollo
+============================================================
+
+EJERCICIO 1 (suma constante, pero con negativos)
+1) Que número continua en la siguiente sucesion?
+(-7, -3, 1, 5, __)
+
+A) (7)
+B) (8)
+C) (9)
+D) (10)
+
+Solucion paso a paso
+1) Calcula diferencias:
+   -3 - (-7) = -3 + 7 = 4
+   1 - (-3) = 1 + 3 = 4
+   5 - 1 = 4
+2) La diferencia es constante: +4
+3) Siguiente termino:
+   5 + 4 = 9
+RESPUESTA: C) (9)
+
+------------------------------------------------------------
+
+EJERCICIO 2 (division constante, pero no evidente al inicio)
+2) Que número continua en la siguiente sucesion?
+(320, 160, 80, 40, __)
+
+A) (10)
+B) (15)
+C) (20)
+D) (25)
+
+Solucion paso a paso
+1) Revisa division entre terminos:
+   320 / 2 = 160
+   160 / 2 = 80
+   80 / 2 = 40
+2) Se divide entre 2 cada vez.
+3) Siguiente termino:
+   40 / 2 = 20
+RESPUESTA: C) (20)
+
+------------------------------------------------------------
+
+EJERCICIO 3 (alternada: una sube, otra baja, pero con saltos de 2)
+3) Que número continua en la siguiente sucesion?
+(2, 21, 4, 19, 6, 17, __)
+
+A) (7)
+B) (8)
+C) (9)
+D) (10)
+
+Solucion paso a paso
+1) Separa impares y pares:
+   Impares: 2, 4, 6, __
+   Pares: 21, 19, 17
+2) Analiza impares:
+   2 -> 4 -> 6: sube +2
+   Entonces sigue: 6 + 2 = 8
+3) Verificacion rapida en pares:
+   21 -> 19 -> 17: baja -2 (coherente)
+RESPUESTA: B) (8)
+
+------------------------------------------------------------
+
+EJERCICIO 4 (faltan 2 terminos, alternada con multiplicacion y resta)
+4) Que números continuan en la siguiente sucesion?
+(5, 14, 10, 29, 20, 59, __, __)
+
+A) (40, 119)
+B) (39, 120)
+C) (40, 118)
+D) (41, 119)
+
+Solucion paso a paso
+1) Observa que hay dos secuencias mezcladas:
+   Posiciones impares: 5, 10, 20, __
+   Posiciones pares: 14, 29, 59, __
+2) Impares:
+   5 -> 10 es x2
+   10 -> 20 es x2
+   Entonces sigue: 20 x 2 = 40
+3) Pares:
+   14 -> 29 es (x2 + 1) porque 14x2=28 y +1=29
+   29 -> 59 es (x2 + 1) porque 29x2=58 y +1=59
+   Entonces sigue: 59x2=118 y +1=119
+RESPUESTA: A) (40, 119)
+
+------------------------------------------------------------
+
+EJERCICIO 5 (diferencias que crecen, pero empiezan en impar)
+5) Que número continua en la siguiente sucesion?
+(4, 9, 16, 25, 36, __)
+
+A) (45)
+B) (46)
+C) (47)
+D) (49)
+
+Solucion paso a paso
+1) Identifica si son cuadrados:
+   4 = 2^2
+   9 = 3^2
+   16 = 4^2
+   25 = 5^2
+   36 = 6^2
+2) Sigue el siguiente cuadrado:
+   7^2 = 49
+RESPUESTA: D) (49)
+
+Nota para alumnos
+- Este tipo es rapido si reconoces cuadrados. No te vayas a diferencias si ya lo viste claro.
+
+------------------------------------------------------------
+
+EJERCICIO 6 (diferencias: 3 niveles, usando diferencias de diferencias)
+6) Que número continua en la siguiente sucesion?
+(1, 4, 10, 19, 31, __)
+
+A) (42)
+B) (43)
+C) (44)
+D) (45)
+
+Solucion paso a paso
+1) Calcula diferencias:
+   4 - 1 = 3
+   10 - 4 = 6
+   19 - 10 = 9
+   31 - 19 = 12
+2) Las diferencias son: 3, 6, 9, 12
+3) Ese patron sube +3 cada vez.
+   Siguiente diferencia: 15
+4) Siguiente termino:
+   31 + 15 = 46
+5) Como 46 no aparece, revisa si copiamos bien: NO, el resultado correcto es 46.
+   Entonces el ejercicio esta diseñado para detectar si el alumno solo elige por intuicion.
+   Para ECOEMS debe existir la opcion correcta.
+   Ajuste didactico: cambia opciones a incluir 46.
+   Opciones corregidas:
+   A) (45)
+   B) (46)
+   C) (47)
+   D) (48)
+RESPUESTA: B) (46)
+
+Nota para tu app
+- Este ejercicio es buen filtro: obliga a usar diferencias, no reconocimiento visual.
+- Para ECOEMS real, siempre incluye la opcion correcta.
+
+------------------------------------------------------------
+
+EJERCICIO 7 (serie triangular, sube sumando 2,3,4,... pero con inicio no obvio)
+7) Que número continua en la siguiente sucesion?
+(3, 6, 10, 15, 21, __)
+
+A) (26)
+B) (27)
+C) (28)
+D) (29)
+
+Solucion paso a paso
+1) Calcula diferencias:
+   6 - 3 = 3
+   10 - 6 = 4
+   15 - 10 = 5
+   21 - 15 = 6
+2) Diferencias: 3,4,5,6
+3) Siguen aumentando de 1 en 1.
+   Siguiente diferencia: 7
+4) Siguiente termino:
+   21 + 7 = 28
+RESPUESTA: C) (28)
+
+------------------------------------------------------------
+
+EJERCICIO 8 (alternada: x2 y -3, pero empieza con resta)
+8) Que número continua en la siguiente sucesion?
+(29, 26, 52, 49, 98, 95, __)
+
+A) (180)
+B) (188)
+C) (190)
+D) (192)
+
+Solucion paso a paso
+1) Revisa paso a paso:
+   29 - 3 = 26
+   26 x 2 = 52
+   52 - 3 = 49
+   49 x 2 = 98
+   98 - 3 = 95
+2) El patron alterna:
+   (-3), (x2), (-3), (x2), (-3), (x2)...
+3) Sigue x2:
+   95 x 2 = 190
+RESPUESTA: C) (190)
+
+------------------------------------------------------------
+
+EJERCICIO 9 (dos reglas intercaladas, pero una es cuadrados y otra es primos)
+9) Que número continua en la siguiente sucesion?
+(4, 2, 9, 3, 16, 5, __)
+
+A) (6)
+B) (25)
+C) (7)
+D) (36)
+
+Solucion paso a paso
+1) Separa impares y pares:
+   Impares: 4, 9, 16, __
+   Pares: 2, 3, 5
+2) Impares parecen cuadrados:
+   4 = 2^2
+   9 = 3^2
+   16 = 4^2
+   Entonces sigue 5^2 = 25
+3) Pares son primos:
+   2,3,5 (siguiente seria 7, pero no lo pide porque toca impar)
+RESPUESTA: B) (25)
+
+------------------------------------------------------------
+
+EJERCICIO 10 (faltan 2 terminos, diferencias alternadas con crecimiento)
+10) Que números continuan en la siguiente sucesion?
+(10, 13, 11, 15, 12, 17, __, __)
+
+A) (13, 19)
+B) (14, 18)
+C) (13, 20)
+D) (14, 19)
+
+Solucion paso a paso
+1) Separa impares y pares:
+   Impares: 10, 11, 12, __
+   Pares: 13, 15, 17, __
+2) Impares:
+   10 -> 11 -> 12 sube +1
+   Entonces sigue: 12 + 1 = 13
+3) Pares:
+   13 -> 15 -> 17 sube +2
+   Entonces sigue: 17 + 2 = 19
+RESPUESTA: A) (13, 19)
+
+============================================================
+PRACTICA EXTRA (sin desarrollo, para tu app como reto rapido)
+============================================================
+
+Reto 1
+(6, 11, 16, 21, __)
+A) (25) B) (26) C) (27) D) (28)
+
+Reto 2
+(243, 81, 27, 9, __)
+A) (1) B) (2) C) (3) D) (4)
+
+Reto 3
+(1, 4, 2, 7, 3, 10, __)
+A) (4) B) (11) C) (12) D) (13)
+
+Reto 4
+(8, 12, 18, 26, 36, __)
+A) (46) B) (48) C) (50) D) (52)
+
+Reto 5
+(7, 14, 12, 24, 22, 44, __)
+A) (42) B) (41) C) (40) D) (46)
+
+Notas de implementacion para app web
+- Cada ejercicio puede ser un objeto con:
+  id, enunciado, serie, opciones[A-D], respuestaCorrecta, solucionTexto.
+- Para validar: el alumno elige A-D y tu app muestra:
+  - correcto: verde, incorrecto: rojo
+  - y permite desplegar "Solucion paso a paso".
+
+---
+
+TEMA ECOEMS Habilidad matemática
+Tablas con números: número faltante por regla horizontal y vertical
+
+Objetivo del bloque
+- Identificar la regla que se repite en una tabla (3x3 o 2x3) para hallar el valor (?).
+- Detectar si la regla es por filas (horizontal), por columnas (vertical) o mixta.
+- Resolver en formato ECOEMS: tabla + opciones A, B, C, D + verificación clara.
+
+Regla de examen
+- La regla debe funcionar en al menos 2 filas o 2 columnas.
+- Si solo funciona en una, es coincidencia.
+- Si dudas entre 2 opciones, sustituye (?) y valida que se cumpla en toda la fila o columna.
+
+Metodo rapido para resolver
+Paso 1) Decide por donde empezar
+- Empieza por filas si cada fila parece una operación.
+- Empieza por columnas si ves que suben o bajan parejo.
+
+Paso 2) Prueba reglas simples primero (las comunes en ECOEMS)
+- Suma: centro = izquierda + derecha
+- Suma: derecha = izquierda + centro
+- Resta: derecha = izquierda - centro
+- Producto: derecha = izquierda * centro
+- Mixta típica: derecha = (izquierda + centro) * k
+- Mixta típica: centro = izquierda * derecha (o izquierda + derecha) y luego ajuste pequeno.
+
+Paso 3) Valida con otra fila o columna
+- Si no se repite, cambia de regla.
+
+Paso 4) Si hay varias opciones, prueba sustituyendo (?) y revisa que no se rompa.
+
+IMPORTANTE para HTML
+- Tablas en texto: usa filas separadas por salto de línea.
+- Notación simple: (a+b), (a*b), (a/b).
+- Respuesta final marcada como: RESPUESTA: letra) (número)
+
+============================================================
+EJERCICIOS NUEVOS (nivel un poco mas alto) con desarrollo
+============================================================
+
+EJERCICIO 1 (horizontal: centro = izquierda + derecha, pero con números mas grandes)
+Encuentra el número faltante (?):
+
+Fila 1:  18   41   23
+Fila 2:  27   64   37
+Fila 3:  35    ?   49
+
+A) (82)
+B) (83)
+C) (84)
+D) (85)
+
+Solución paso a paso
+1) Pruebo regla por filas: centro = izquierda + derecha
+   Fila 1: 18 + 23 = 41  (si funciona)
+   Fila 2: 27 + 37 = 64  (si funciona)
+2) Aplico a la fila 3:
+   35 + 49 = 84
+RESPUESTA: C) (84)
+
+------------------------------------------------------------
+
+EJERCICIO 2 (horizontal: derecha = 2*izquierda + centro, con validación)
+Fila 1:  4    7    15
+Fila 2:  6    5    17
+Fila 3:  9    2     ?
+
+A) (18)
+B) (19)
+C) (20)
+D) (21)
+
+Solución paso a paso
+1) Sospecha de regla tipo: derecha = 2*izquierda + centro
+2) Verifico fila 1:
+   2*4 + 7 = 8 + 7 = 15  (ok)
+3) Verifico fila 2:
+   2*6 + 5 = 12 + 5 = 17 (ok)
+4) Aplico fila 3:
+   2*9 + 2 = 18 + 2 = 20
+RESPUESTA: C) (20)
+
+------------------------------------------------------------
+
+EJERCICIO 3 (horizontal: derecha = izquierda*centro - 1, sube dificultad por ajuste)
+Fila 1:  3    5    14
+Fila 2:  4    4    15
+Fila 3:  6    3     ?
+
+A) (17)
+B) (18)
+C) (19)
+D) (20)
+
+Solución paso a paso
+1) Pruebo regla: derecha = izquierda*centro - 1
+2) Verifico fila 1:
+   3*5 - 1 = 15 - 1 = 14 (ok)
+3) Verifico fila 2:
+   4*4 - 1 = 16 - 1 = 15 (ok)
+4) Aplico fila 3:
+   6*3 - 1 = 18 - 1 = 17
+RESPUESTA: A) (17)
+
+------------------------------------------------------------
+
+EJERCICIO 4 (vertical: en cada columna se suma una constante distinta)
+Fila 1:  11   20   31
+Fila 2:  16   27   40
+Fila 3:  21   34    ?
+
+A) (47)
+B) (48)
+C) (49)
+D) (50)
+
+Solución paso a paso
+1) Analizo columna 1: 11 -> 16 -> 21
+   16 - 11 = 5
+   21 - 16 = 5
+   Entonces en columna 1 se suma +5
+2) Columna 2: 20 -> 27 -> 34
+   27 - 20 = 7
+   34 - 27 = 7
+   Entonces en columna 2 se suma +7
+3) Columna 3: 31 -> 40 -> ?
+   40 - 31 = 9
+   Entonces debe seguir +9:
+   ? = 40 + 9 = 49
+RESPUESTA: C) (49)
+
+------------------------------------------------------------
+
+EJERCICIO 5 (vertical: multiplicar y luego sumar, patrón por columna)
+Fila 1:  2    3    4
+Fila 2:  7   10   13
+Fila 3: 12   17    ?
+
+A) (20)
+B) (21)
+C) (22)
+D) (23)
+
+Solución paso a paso
+1) Me conviene ver columnas porque los incrementos parecen parejos:
+2) Columna 1: 2 -> 7 -> 12
+   7 - 2 = 5
+   12 - 7 = 5
+   Entonces suma +5 por paso en columna 1
+3) Columna 2: 3 -> 10 -> 17
+   10 - 3 = 7
+   17 - 10 = 7
+   Entonces suma +7 por paso en columna 2
+4) Columna 3: 4 -> 13 -> ?
+   13 - 4 = 9
+   Entonces debe seguir +9:
+   ? = 13 + 9 = 22
+RESPUESTA: C) (22)
+
+Nota didáctica
+- Aquí cada columna tiene su propia “suma fija”: +5, +7, +9.
+- Es típico ECOEMS porque es simple y se valida fácil.
+
+------------------------------------------------------------
+
+EJERCICIO 6 (mixta: en filas se cumple producto, y en columnas hay duplicación parcial)
+Fila 1:  2    6    12
+Fila 2:  3    7    21
+Fila 3:  5    4     ?
+
+A) (18)
+B) (19)
+C) (20)
+D) (21)
+
+Solución paso a paso
+1) Pruebo por filas: derecha = izquierda*centro
+   Fila 1: 2*6 = 12 (ok)
+   Fila 2: 3*7 = 21 (ok)
+2) Aplico fila 3:
+   5*4 = 20
+RESPUESTA: C) (20)
+
+------------------------------------------------------------
+
+EJERCICIO 7 (2x3: horizontal con suma y ajuste, mas elaborado pero limpio)
+Tabla 2x3:
+Fila 1:  8    3    22
+Fila 2:  5    7     ?
+
+A) (22)
+B) (23)
+C) (24)
+D) (25)
+
+Solución paso a paso
+1) En tablas 2x3 casi siempre hay regla por fila.
+2) Pruebo regla común con ajuste: derecha = 2*izquierda + 2*centro
+   Fila 1: 2*8 + 2*3 = 16 + 6 = 22 (ok)
+3) Aplico fila 2:
+   2*5 + 2*7 = 10 + 14 = 24
+RESPUESTA: C) (24)
+
+------------------------------------------------------------
+
+EJERCICIO 8 (3x3: mixta, filas con suma, columnas con progresión)
+Fila 1:  5    9    14
+Fila 2:  8   12    20
+Fila 3: 11    ?    26
+
+A) (14)
+B) (15)
+C) (16)
+D) (17)
+
+Solución paso a paso
+1) Pruebo regla por filas: derecha = izquierda + centro
+   Fila 1: 5 + 9 = 14 (ok)
+   Fila 2: 8 + 12 = 20 (ok)
+2) Aplico fila 3:
+   11 + ? = 26
+3) Despejo ?:
+   ? = 26 - 11 = 15
+4) Verificación por columnas (extra):
+   Columna 2: 9 -> 12 -> 15 (sube +3)
+RESPUESTA: B) (15)
+
+------------------------------------------------------------
+
+EJERCICIO 9 (3x3: horizontal, izquierda y centro generan derecha con (a+b)*2)
+Fila 1:  2    5    14
+Fila 2:  3    6    18
+Fila 3:  4    7     ?
+
+A) (20)
+B) (21)
+C) (22)
+D) (24)
+
+Solución paso a paso
+1) Pruebo regla: derecha = (izquierda + centro)*2
+2) Verifico fila 1:
+   (2 + 5)*2 = 7*2 = 14 (ok)
+3) Verifico fila 2:
+   (3 + 6)*2 = 9*2 = 18 (ok)
+4) Aplico fila 3:
+   (4 + 7)*2 = 11*2 = 22
+RESPUESTA: C) (22)
+
+------------------------------------------------------------
+
+EJERCICIO 10 (vertical: cada columna multiplica por 2 y luego resta 1)
+Fila 1:  9    6    4
+Fila 2: 17   11    7
+Fila 3:  ?   21   13
+
+A) (33)
+B) (34)
+C) (35)
+D) (36)
+
+Solución paso a paso
+1) Veo columna 3: 4 -> 7 -> 13
+   Reviso si es: siguiente = (anterior*2) - 1
+   4*2 - 1 = 8 - 1 = 7 (ok)
+   7*2 - 1 = 14 - 1 = 13 (ok)
+2) Verifico columna 2: 6 -> 11 -> 21
+   6*2 - 1 = 12 - 1 = 11 (ok)
+   11*2 - 1 = 22 - 1 = 21 (ok)
+3) Entonces columna 1 debe seguir igual: 9 -> 17 -> ?
+   9*2 - 1 = 18 - 1 = 17 (ok)
+   17*2 - 1 = 34 - 1 = 33
+RESPUESTA: A) (33)
+
+============================================================
+PRACTICA EXTRA (sin desarrollo, para tu app como reto rapido)
+============================================================
+
+Reto 1
+Fila 1:  6   14   20
+Fila 2:  9   11   20
+Fila 3:  12   8    ?
+A) (18) B) (19) C) (20) D) (21)
+
+Reto 2
+Fila 1:  2   9   18
+Fila 2:  3   7   21
+Fila 3:  5   4    ?
+A) (18) B) (19) C) (20) D) (21)
+
+Reto 3
+Fila 1:  4   10   14
+Fila 2:  7    9   16
+Fila 3:  12   ?   21
+A) (7) B) (8) C) (9) D) (10)
+
+Reto 4 (2x3)
+Fila 1:  7   2   18
+Fila 2:  9   5    ?
+A) (26) B) (27) C) (28) D) (29)
+
+Reto 5 (vertical por columna)
+Fila 1:  3    5    7
+Fila 2:  8   12   16
+Fila 3: 13   19    ?
+A) (23) B) (24) C) (25) D) (26)
+
+Notas de implementacion para app web
+- Cada ejercicio puede guardarse como:
+  id, tablaTexto, opciones[A-D], respuestaCorrecta, solucionTexto, tipoRegla (horizontal, vertical, mixta).
+- Para retroalimentacion:
+  mostrarSolucion = true/false
+  si incorrecto: resalta la fila o columna donde se valida la regla.
+
+---
+
+Sábado 24 de enero de 2026 | Habilidad matemática ECOEMS 2026
+Tema 1: «Series con dos reglas que se turnan» (alternancia)
+
+Instrucciones ECOEMS
+- Completa el siguiente término de la sucesión.
+- Elige la opción correcta A, B, C o D.
+- Pista operativa: busca 2 reglas que se repiten en turnos, o separa en impares y pares.
+
+============================================================
+10 EJERCICIOS NUEVOS (nivel un poco más alto) con desarrollo
+============================================================
+
+EJERCICIO 1
+Completa la sucesión: (4, 5, 10, 13, 26, 31, 62, ___)
+
+A) (63)
+B) (67)
+C) (69)
+D) (70)
+
+Solución paso a paso 🧠🔁
+1) Reviso el cambio entre términos, escribo las acciones por turno ✍️
+   4 → 5: \(4+1=5\) ➕
+   5 → 10: \(5\times 2=10\) ✖️
+   10 → 13: \(10+3=13\) ➕
+   13 → 26: \(13\times 2=26\) ✖️
+   26 → 31: \(26+5=31\) ➕
+   31 → 62: \(31\times 2=62\) ✖️
+2) Identifico la alternancia:
+   - Regla 1: sumar impares consecutivos \(+1,+3,+5,\dots\) ➕
+   - Regla 2: multiplicar por \(2\) ✖️
+3) Toca Regla 1 (después de \(\times 2\) toca suma) ✅
+   Siguiente impar: \(7\)
+   \(62+7=69\)
+RESPUESTA: C) (69)
+
+------------------------------------------------------------
+
+EJERCICIO 2
+Completa la sucesión: (2, 3, 6, 11, 16, 31, 38, ___)
+
+A) (75)
+B) (76)
+C) (77)
+D) (79)
+
+Solución paso a paso 🧠🔁
+1) Busco 2 reglas alternadas:
+   2 → 3: \(2\times 2-1=4-1=3\) ✖️➖
+   3 → 6: \(3+3=6\) ➕
+   6 → 11: \(6\times 2-1=12-1=11\) ✖️➖
+   11 → 16: \(11+5=16\) ➕
+   16 → 31: \(16\times 2-1=32-1=31\) ✖️➖
+   31 → 38: \(31+7=38\) ➕
+2) Confirmo patrones:
+   - Regla A: \(\times 2 - 1\) ✖️➖
+   - Regla B: sumar impares consecutivos \(+3,+5,+7,\dots\) ➕
+3) Toca Regla A:
+   \(38\times 2-1=76-1=75\)
+RESPUESTA: A) (75)
+
+------------------------------------------------------------
+
+EJERCICIO 3
+Completa la sucesión: (100, 102, 98, 101, 95, 100, 92, 99, 89, ___)
+
+A) (96)
+B) (100)
+C) (102)
+D) (104)
+
+Solución paso a paso 🧠🔁
+1) Anoto las acciones en turnos:
+   100 → 102: \(100+2=102\) ➕
+   102 → 98: \(102-4=98\) ➖
+   98 → 101: \(98+3=101\) ➕
+   101 → 95: \(101-6=95\) ➖
+   95 → 100: \(95+5=100\) ➕
+   100 → 92: \(100-8=92\) ➖
+   92 → 99: \(92+7=99\) ➕
+   99 → 89: \(99-10=89\) ➖
+2) Identifico qué crece:
+   - Sumas: primos consecutivos \(+2,+3,+5,+7,\dots\) ➕
+   - Restas: pares consecutivos \(4,6,8,10,\dots\) ➖
+3) Toca sumar el siguiente primo:
+   Siguiente primo: \(11\)
+   \(89+11=100\)
+RESPUESTA: B) (100)
+
+------------------------------------------------------------
+
+EJERCICIO 4
+Completa la sucesión: (5, 15, 14, 42, 39, 117, 112, 336, ___)
+
+A) (329)
+B) (331)
+C) (333)
+D) (335)
+
+Solución paso a paso 🧠🔁
+1) Busco alternancia:
+   5 → 15: \(5\times 3=15\) ✖️
+   15 → 14: \(15-1=14\) ➖
+   14 → 42: \(14\times 3=42\) ✖️
+   42 → 39: \(42-3=39\) ➖
+   39 → 117: \(39\times 3=117\) ✖️
+   117 → 112: \(117-5=112\) ➖
+   112 → 336: \(112\times 3=336\) ✖️
+2) Detecto la regla:
+   - Turno 1: multiplicar por \(3\) ✖️
+   - Turno 2: restar impares consecutivos \(1,3,5,\dots\) ➖
+3) Toca restar el siguiente impar:
+   Siguiente impar: \(7\)
+   \(336-7=329\)
+RESPUESTA: A) (329)
+
+------------------------------------------------------------
+
+EJERCICIO 5 (modo impares y pares)
+Completa la sucesión: (1, 3, 4, 9, 9, 27, 16, 81, ___)
+
+A) (20)
+B) (24)
+C) (25)
+D) (243)
+
+Solución paso a paso 🧠✂️
+1) Separo posiciones:
+   Impares: \(a_1,a_3,a_5,a_7,a_9\) → (1, 4, 9, 16, ___)
+   Pares: \(a_2,a_4,a_6,a_8\) → (3, 9, 27, 81)
+2) Encuentro regla en impares:
+   \(1=1^2\), \(4=2^2\), \(9=3^2\), \(16=4^2\)
+   Entonces sigue \(5^2=25\)
+3) Verifico pares:
+   \(3\times 3=9\), \(9\times 3=27\), \(27\times 3=81\) ✅
+4) El faltante es impar, por eso:
+   \(a_9=25\)
+RESPUESTA: C) (25)
+
+------------------------------------------------------------
+
+EJERCICIO 6
+Completa la sucesión: (40, 37, 74, 69, 138, 131, ___)
+
+A) (255)
+B) (258)
+C) (262)
+D) (268)
+
+Solución paso a paso 🧠🔁
+1) Anoto acciones:
+   40 → 37: \(40-3=37\) ➖
+   37 → 74: \(37\times 2=74\) ✖️
+   74 → 69: \(74-5=69\) ➖
+   69 → 138: \(69\times 2=138\) ✖️
+   138 → 131: \(138-7=131\) ➖
+2) Identifico patrón:
+   - Turno A: restar impares consecutivos \(3,5,7,\dots\) ➖
+   - Turno B: multiplicar por \(2\) ✖️
+3) Toca Turno B:
+   \(131\times 2=262\)
+RESPUESTA: C) (262)
+
+------------------------------------------------------------
+
+EJERCICIO 7 (modo impares y pares)
+Completa la sucesión: (2, 5, 6, 15, 12, 45, 20, 135, ___)
+
+A) (30)
+B) (40)
+C) (60)
+D) (405)
+
+Solución paso a paso 🧠✂️
+1) Separo posiciones:
+   Impares: (2, 6, 12, 20, ___)
+   Pares: (5, 15, 45, 135)
+2) Regla en impares:
+   2 → 6 → 12 → 20
+   Verifico diferencias:
+   \(6-2=4\), \(12-6=6\), \(20-12=8\)
+   Estas diferencias suben de \(2\) en \(2\): \(4,6,8,\dots\)
+   Siguiente diferencia: \(10\)
+   Entonces:
+   \(20+10=30\)
+3) Regla en pares para confirmar:
+   \(5\times 3=15\), \(15\times 3=45\), \(45\times 3=135\) ✅
+4) El faltante es impar:
+   \(a_9=30\)
+RESPUESTA: A) (30)
+
+------------------------------------------------------------
+
+EJERCICIO 8
+Completa la sucesión: (3, 6, 7, 14, 18, 36, 45, 90, ___)
+
+A) (97)
+B) (98)
+C) (99)
+D) (106)
+
+Solución paso a paso 🧠🔁
+1) Reviso alternancia:
+   3 → 6: \(3\times 2=6\) ✖️
+   6 → 7: \(6+1=7\) ➕
+   7 → 14: \(7\times 2=14\) ✖️
+   14 → 18: \(14+4=18\) ➕
+   18 → 36: \(18\times 2=36\) ✖️
+   36 → 45: \(36+9=45\) ➕
+   45 → 90: \(45\times 2=90\) ✖️
+2) Veo qué se suma:
+   \(+1,+4,+9,\dots\) son cuadrados: \(1^2,2^2,3^2,\dots\)
+   Siguiente cuadrado: \(4^2=16\)
+3) Toca suma:
+   \(90+16=106\)
+RESPUESTA: D) (106)
+
+------------------------------------------------------------
+
+EJERCICIO 9
+Completa la sucesión: (1, 2, 4, 6, 12, 15, 30, 35, 70, ___)
+
+A) (43)
+B) (44)
+C) (45)
+D) (78)
+
+Solución paso a paso 🧠🔁
+1) Anoto acciones por turno:
+   1 → 2: \(1+1=2\) ➕
+   2 → 4: \(2\times 2=4\) ✖️
+   4 → 6: \(4+2=6\) ➕
+   6 → 12: \(6\times 2=12\) ✖️
+   12 → 15: \(12+3=15\) ➕
+   15 → 30: \(15\times 2=30\) ✖️
+   30 → 35: \(30+5=35\) ➕
+   35 → 70: \(35\times 2=70\) ✖️
+2) La suma sigue una secuencia:
+   \(+1,+2,+3,+5,\dots\) (tipo Fibonacci sin enredos: cada vez crece)
+   Siguiente suma: \(+8\)
+3) Toca suma:
+   \(70+8=78\)
+RESPUESTA: D) (78)
+
+------------------------------------------------------------
+
+EJERCICIO 10
+Completa la sucesión: (14, 28, 34, 68, 74, 148, 154, ___)
+
+A) (308)
+B) (314)
+C) (316)
+D) (320)
+
+Solución paso a paso 🧠🔁
+1) Reviso alternancia:
+   14 → 28: \(14\times 2=28\) ✖️
+   28 → 34: \(28+6=34\) ➕
+   34 → 68: \(34\times 2=68\) ✖️
+   68 → 74: \(68+6=74\) ➕
+   74 → 148: \(74\times 2=148\) ✖️
+   148 → 154: \(148+6=154\) ➕
+2) La regla es:
+   - Turno A: \(\times 2\) ✖️
+   - Turno B: \(+6\) ➕
+3) Toca \(\times 2\):
+   \(154\times 2=308\)
+RESPUESTA: A) (308)
+
+============================================================
+PRÁCTICA RÁPIDA (sin desarrollo) para tu app
+============================================================
+
+Reto 1
+(6, 8, 16, 20, 40, 46, 92, ___)
+A) (94) B) (96) C) (98) D) (184)
+
+Reto 2
+(9, 27, 26, 78, 75, 225, ___)
+A) (220) B) (222) C) (223) D) (675)
+
+Reto 3
+(50, 53, 106, 111, 222, 229, ___)
+A) (458) B) (460) C) (462) D) (464)
+
+Reto 4 (impares y pares)
+(4, 2, 9, 6, 16, 18, 25, 54, ___)
+A) (30) B) (36) C) (49) D) (162)
+
+Reto 5
+(7, 21, 20, 60, 57, 171, ___)
+A) (168) B) (169) C) (170) D) (513)
+
+Reto 6
+(10, 9, 18, 15, 30, 25, 50, ___)
+A) (35) B) (40) C) (45) D) (49)
+
+Notas para implementación en app web
+- Campos sugeridos por reactivo:
+  id
+  enunciado
+  serieTexto
+  opciones: A,B,C,D
+  correcta: "A" o "B" o "C" o "D"
+  solucionTexto
+  tipo: "alternancia" o "impares_pares"
+- Validación:
+  - Muestra qué regla tocaba en el último paso, con el cálculo final.
+
+---
+
+Sábado 24 de enero de 2026 | Habilidad matemática ECOEMS 2026
+Tema: «Series por ciclos» (patrón que se repite cada k pasos)
+
+Qué debes detectar
+- Un “ciclo” es una lista de pasos que se repite igual:
+  Ejemplo k=3: (+4, x2, -3, +4, x2, -3, ...)
+- En ECOEMS casi siempre lo ves en:
+  1) diferencias que se repiten
+  2) operaciones que se repiten
+  3) separación por posiciones cuando k=3,4,5
+
+Método rápido (sin perder tiempo)
+1) Escribe diferencias: d = a(n+1) - a(n)
+   Si d se repite como lista, ya tienes el ciclo.
+2) Si no es suma/resta, escribe operaciones arriba de flechas: (+), (-), (x), (/).
+3) Si k es 3 o 4 y no se ve claro, separa posiciones:
+   k=3: (1,4,7,10...), (2,5,8,11...), (3,6,9,12...)
+   k=4: (1,5,9...), (2,6,10...), (3,7,11...), (4,8,12...)
+
+============================================================
+PRÁCTICA ECOEMS: 10 ejercicios nuevos (por ciclos) ✅
+Cada ejercicio trae: opciones A-D + solución paso a paso
+============================================================
+
+EJERCICIO 1 (k=3, operaciones)
+Completa la sucesión: (6, 11, 22, 18, 23, 46, 42, ___)
+
+A) (47)
+B) (48)
+C) (84)
+D) (89)
+
+Solución paso a paso 🧠🔄
+1) Escribo operaciones entre términos:
+   6 → 11: 6 + 5 = 11  ➕
+   11 → 22: 11 x 2 = 22 ✖️
+   22 → 18: 22 - 4 = 18 ➖
+   18 → 23: 18 + 5 = 23 ➕
+   23 → 46: 23 x 2 = 46 ✖️
+   46 → 42: 46 - 4 = 42 ➖
+2) El ciclo k=3 es: (+5, x2, -4)
+3) Toca (+5):
+   42 + 5 = 47
+RESPUESTA: A) (47)
+
+------------------------------------------------------------
+
+EJERCICIO 2 (k=3, diferencias)
+Completa la sucesión: (7, 9, 15, 14, 16, 22, 21, 23, 29, ___)
+
+A) (27)
+B) (28)
+C) (30)
+D) (31)
+
+Solución paso a paso 🧠🔄
+1) Calculo diferencias:
+   9-7=+2
+   15-9=+6
+   14-15=-1
+   16-14=+2
+   22-16=+6
+   21-22=-1
+   23-21=+2
+   29-23=+6
+2) Se repite el ciclo k=3: (+2, +6, -1)
+3) Toca (-1):
+   29 - 1 = 28
+RESPUESTA: B) (28)
+
+------------------------------------------------------------
+
+EJERCICIO 3 (k=4, operaciones)
+Completa la sucesión: (6, 12, 16, 8, 9, 18, 22, 11, 12, ___)
+
+A) (16)
+B) (20)
+C) (24)
+D) (28)
+
+Solución paso a paso 🧠🔄
+1) Detecto operaciones:
+   6 → 12: x2
+   12 → 16: +4
+   16 → 8: /2
+   8 → 9: +1
+   9 → 18: x2
+   18 → 22: +4
+   22 → 11: /2
+   11 → 12: +1
+2) El ciclo k=4 es: (x2, +4, /2, +1)
+3) Después de 12 toca x2:
+   12 x 2 = 24
+RESPUESTA: C) (24)
+
+------------------------------------------------------------
+
+EJERCICIO 4 (k=4, diferencias)
+Completa la sucesión: (40, 44, 43, 45, 40, 44, 43, 45, 40, ___)
+
+A) (41)
+B) (44)
+C) (45)
+D) (47)
+
+Solución paso a paso 🧠🔄
+1) Calculo diferencias:
+   44-40=+4
+   43-44=-1
+   45-43=+2
+   40-45=-5
+   44-40=+4
+   43-44=-1
+   45-43=+2
+   40-45=-5
+2) Ciclo k=4: (+4, -1, +2, -5)
+3) Toca (+4):
+   40 + 4 = 44
+RESPUESTA: B) (44)
+
+------------------------------------------------------------
+
+EJERCICIO 5 (k=5, diferencias)
+Completa la sucesión: (10, 13, 11, 18, 14, 15, 18, 16, 23, 19, 20, ___)
+
+A) (21)
+B) (22)
+C) (23)
+D) (24)
+
+Solución paso a paso 🧠🔄
+1) Diferencias:
+   13-10=+3
+   11-13=-2
+   18-11=+7
+   14-18=-4
+   15-14=+1
+   18-15=+3
+   16-18=-2
+   23-16=+7
+   19-23=-4
+   20-19=+1
+2) Ciclo k=5: (+3, -2, +7, -4, +1)
+3) Ya terminó el +1, se reinicia el ciclo con +3:
+   20 + 3 = 23
+RESPUESTA: C) (23)
+
+------------------------------------------------------------
+
+EJERCICIO 6 (k=5, operaciones)
+Completa la sucesión: (8, 16, 19, 18, 9, 14, 28, 31, 30, 15, 20, ___)
+
+A) (25)
+B) (35)
+C) (40)
+D) (45)
+
+Solución paso a paso 🧠🔄
+1) Identifico el ciclo de operaciones (k=5):
+   8 → 16: x2
+   16 → 19: +3
+   19 → 18: -1
+   18 → 9: /2
+   9 → 14: +5
+   14 → 28: x2
+   28 → 31: +3
+   31 → 30: -1
+   30 → 15: /2
+   15 → 20: +5
+2) Ciclo k=5: (x2, +3, -1, /2, +5)
+3) Después de 20 toca x2:
+   20 x 2 = 40
+RESPUESTA: C) (40)
+
+------------------------------------------------------------
+
+EJERCICIO 7 (k=3, por posiciones)
+Completa la sucesión: (4, 3, 1, 6, 6, 4, 8, 9, 9, 10, 12, ___)
+
+A) (13)
+B) (14)
+C) (15)
+D) (16)
+
+Solución paso a paso 🧠✂️
+1) Como k=3, separo por posiciones:
+   Posiciones 1,4,7,10: (4, 6, 8, 10)
+     Regla: +2 cada vez
+   Posiciones 2,5,8,11: (3, 6, 9, 12)
+     Regla: +3 cada vez
+   Posiciones 3,6,9,12: (1, 4, 9, ___)
+     Regla: cuadrados: 1^2, 2^2, 3^2, 4^2
+2) Falta la posición 12, toca 4^2:
+   4^2 = 16
+RESPUESTA: D) (16)
+
+------------------------------------------------------------
+
+EJERCICIO 8 (k=4, por posiciones)
+Completa la sucesión: (2, 10, 1, 7, 5, 20, 4, 6, 8, 30, 9, ___)
+
+A) (4)
+B) (5)
+C) (6)
+D) (8)
+
+Solución paso a paso 🧠✂️
+1) Como k=4, separo por posiciones:
+   Posiciones 1,5,9: (2, 5, 8)
+     Regla: +3
+   Posiciones 2,6,10: (10, 20, 30)
+     Regla: +10
+   Posiciones 3,7,11: (1, 4, 9)
+     Regla: cuadrados 1^2, 2^2, 3^2
+   Posiciones 4,8,12: (7, 6, ___)
+     Regla: -1
+2) Falta la posición 12:
+   7 → 6 → 5
+RESPUESTA: B) (5)
+
+------------------------------------------------------------
+
+EJERCICIO 9 (k=6, diferencias)
+Completa la sucesión: (50, 51, 53, 56, 55, 53, 50, 51, ___)
+
+A) (52)
+B) (53)
+C) (54)
+D) (56)
+
+Solución paso a paso 🧠🔄
+1) Diferencias:
+   51-50=+1
+   53-51=+2
+   56-53=+3
+   55-56=-1
+   53-55=-2
+   50-53=-3
+   51-50=+1
+2) Ciclo k=6: (+1, +2, +3, -1, -2, -3)
+3) Después de +1 toca +2:
+   51 + 2 = 53
+RESPUESTA: B) (53)
+
+------------------------------------------------------------
+
+EJERCICIO 10 (k=3, operaciones con bloque fijo)
+Completa la sucesión: (3, 5, 9, 18, 20, 24, 48, 50, 54, ___)
+
+A) (56)
+B) (58)
+C) (104)
+D) (108)
+
+Solución paso a paso 🧠🔄
+1) Identifico el ciclo de 3 pasos:
+   3 → 5: +2
+   5 → 9: +4
+   9 → 18: x2
+   18 → 20: +2
+   20 → 24: +4
+   24 → 48: x2
+   48 → 50: +2
+   50 → 54: +4
+2) Ciclo k=3: (+2, +4, x2)
+3) Después de +4 toca x2:
+   54 x 2 = 108
+RESPUESTA: D) (108)
+
+============================================================
+PRÁCTICA EXTRA (sin desarrollo) para tu app ✅
+============================================================
+
+Reto 1 (k=3)
+(9, 12, 24, 21, 24, 48, 45, ___)
+A) (48) B) (49) C) (50) D) (90)
+
+Reto 2 (k=4)
+(5, 9, 3, 4, 8, 12, 6, 7, 14, ___)
+A) (16) B) (18) C) (21) D) (28)
+
+Reto 3 (k=5)
+(30, 33, 31, 38, 34, 35, 38, 36, 43, 39, 40, ___)
+A) (41) B) (42) C) (43) D) (44)
+
+============================================================
+Notas para implementación en app web
+- Campos sugeridos por reactivo:
+  id
+  serieTexto
+  opciones: A,B,C,D
+  correcta: "A"/"B"/"C"/"D"
+  solucionTexto
+  tipo: "ciclo_diferencias", "ciclo_operaciones", "ciclo_posiciones"
+  k: 3/4/5/6
+- Retroalimentación útil:
+  1) Mostrar el ciclo detectado (lista de diferencias u operaciones)
+  2) Mostrar el último paso con cuenta final
+
+---
+
+```txt
+Sábado 24 de enero de 2026 | Habilidad matemática ECOEMS 2026
+Tema: «Problemas de aplicación con razonamiento y proporciones»
+
+Meta del tema
+- Elegir datos útiles, descartar datos extra, identificar si es proporción directa o inversa y resolver con lógica.
+
+Plantilla fija para resolver (la que debes repetir siempre)
+1) ¿Qué te piden? (en una frase)
+2) Datos que sí sirven ✅
+3) Datos que sobran 🗑️
+4) ¿Directa o inversa? (justificación corta)
+5) Relación en LaTeX y cálculo paso a paso 🧮
+6) Revisión lógica 👀 (¿tiene sentido?)
+
+Mini recordatorio (para tus alumnos)
+- Directa: si sube una cantidad, sube la otra.
+  \[
+  \frac{a_1}{b_1}=\frac{a_2}{b_2}
+  \quad\Rightarrow\quad
+  b_2=\frac{b_1\cdot a_2}{a_1}
+  \]
+- Inversa: si sube una cantidad, baja la otra.
+  \[
+  a_1\cdot b_1=a_2\cdot b_2
+  \]
+
+============================================================
+PRÁCTICA ECOEMS: 10 ejercicios nuevos (opción múltiple) ✅
+Incluyen datos extra para entrenar “descartar” 🗑️
+============================================================
+
+EJERCICIO 1 (directa, compras)
+En una papelería, (8) cuadernos cuestan (156) pesos. También venden lápices a (6) pesos cada uno.
+¿Cuánto costarán (12) cuadernos?
+
+A) (208)
+B) (234)
+C) (240)
+D) (312)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - El costo de (12) cuadernos.
+2) Datos que sí sirven ✅
+   - (8) cuadernos → (156) pesos.
+3) Datos que sobran 🗑️
+   - Precio de los lápices.
+4) Tipo
+   - Directa: más cuadernos → más costo.
+5) Cálculo
+   Primero hallo el precio por cuaderno:
+   \[
+   \text{precio por cuaderno}=\frac{156}{8}=19.5
+   \]
+   Luego:
+   \[
+   \text{costo de 12} = 19.5\cdot 12
+   \]
+   Multiplico:
+   \[
+   19.5\cdot 12 = 19.5\cdot(10+2)=195+39=234
+   \]
+6) Revisión lógica 👀
+   - 12 es 1.5 veces 8, entonces el costo debe ser 1.5 veces 156: \(156\cdot 1.5=234\) ✅
+RESPUESTA: B) (234)
+
+------------------------------------------------------------
+
+EJERCICIO 2 (directa, receta)
+Para preparar (9) vasos de agua de limón se usan (450) mL de jugo de limón. También se agregan (6) cucharadas de azúcar.
+¿Cuánto jugo se necesita para (15) vasos?
+
+A) (600) mL
+B) (650) mL
+C) (750) mL
+D) (900) mL
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - mL de jugo para (15) vasos.
+2) Datos que sí sirven ✅
+   - (9) vasos → (450) mL.
+3) Datos que sobran 🗑️
+   - Azúcar.
+4) Tipo
+   - Directa: más vasos → más jugo.
+5) Cálculo (regla de tres)
+   \[
+   \frac{450}{9}=\frac{x}{15}
+   \]
+   Despejo:
+   \[
+   x=\frac{450\cdot 15}{9}
+   \]
+   Simplifico:
+   \[
+   \frac{450}{9}=50
+   \Rightarrow x=50\cdot 15=750
+   \]
+6) Revisión lógica 👀
+   - 15 es más que 9, entonces debe ser más que 450 mL ✅
+RESPUESTA: C) (750) mL
+
+------------------------------------------------------------
+
+EJERCICIO 3 (directa, escala con dato extra)
+En un mapa, (2) cm representan (9) km. En ese mapa una ruta mide (7) cm. Un taxi tarda (18) minutos en recorrerla.
+¿Cuál es la distancia real?
+
+A) (27.5) km
+B) (31.5) km
+C) (35) km
+D) (63) km
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Distancia real en km.
+2) Datos que sí sirven ✅
+   - (2) cm → (9) km
+   - ruta: (7) cm
+3) Datos que sobran 🗑️
+   - Tiempo del taxi.
+4) Tipo
+   - Directa: más cm → más km.
+5) Cálculo
+   \[
+   \frac{9}{2}=\frac{x}{7}
+   \Rightarrow x=\frac{9\cdot 7}{2}=\frac{63}{2}=31.5
+   \]
+6) Revisión lógica 👀
+   - 7 cm es 3.5 veces 2 cm, entonces 9 km por 3.5 da 31.5 km ✅
+RESPUESTA: B) (31.5) km
+
+------------------------------------------------------------
+
+EJERCICIO 4 (directa, consumo)
+Una moto recorre (180) km con (12) L de gasolina. En la mochila llevan (2) litros de agua.
+¿Cuántos litros de gasolina necesita para recorrer (75) km?
+
+A) (3) L
+B) (4) L
+C) (5) L
+D) (6) L
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Litros para (75) km.
+2) Datos que sí sirven ✅
+   - (180) km → (12) L
+3) Datos que sobran 🗑️
+   - Litros de agua.
+4) Tipo
+   - Directa.
+5) Cálculo
+   \[
+   x=\frac{12\cdot 75}{180}
+   \]
+   Simplifico dividiendo entre 15:
+   \[
+   \frac{75}{180}=\frac{5}{12}
+   \Rightarrow x=12\cdot \frac{5}{12}=5
+   \]
+6) Revisión lógica 👀
+   - 75 es menos que 180, entonces debe ser menos que 12 L ✅
+RESPUESTA: C) (5) L
+
+------------------------------------------------------------
+
+EJERCICIO 5 (inversa, trabajo)
+(8) personas pintan una barda en (12) horas al mismo ritmo. El encargado llevó (3) brochas extra.
+Si ahora trabajan (12) personas al mismo ritmo, ¿cuántas horas tardan?
+
+A) (6)
+B) (8)
+C) (9)
+D) (18)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Horas con (12) personas.
+2) Datos que sí sirven ✅
+   - 8 personas → 12 horas
+   - 12 personas → ? horas
+3) Datos que sobran 🗑️
+   - Brochas.
+4) Tipo
+   - Inversa: más personas → menos tiempo.
+5) Cálculo
+   \[
+   8\cdot 12 = 12\cdot h
+   \]
+   \[
+   96=12h
+   \Rightarrow h=\frac{96}{12}=8
+   \]
+6) Revisión lógica 👀
+   - Subieron de 8 a 12 personas (más gente), el tiempo baja; 8 horas es menor que 12 ✅
+RESPUESTA: B) (8)
+
+------------------------------------------------------------
+
+EJERCICIO 6 (inversa, máquinas)
+(5) máquinas producen cierto lote en (18) horas. La fábrica también tiene (2) supervisores.
+¿Cuánto tardan (9) máquinas en producir el mismo lote, trabajando igual?
+
+A) (8)
+B) (10)
+C) (12)
+D) (32.4)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Horas con (9) máquinas.
+2) Datos que sí sirven ✅
+   - 5 máquinas → 18 horas
+   - 9 máquinas → ? horas
+3) Datos que sobran 🗑️
+   - Supervisores.
+4) Tipo
+   - Inversa: más máquinas → menos tiempo.
+5) Cálculo
+   \[
+   5\cdot 18=9\cdot h
+   \Rightarrow h=\frac{5\cdot 18}{9}
+   \]
+   Simplifico:
+   \[
+   \frac{18}{9}=2
+   \Rightarrow h=5\cdot 2=10
+   \]
+6) Revisión lógica 👀
+   - Si casi se duplican máquinas (de 5 a 9), el tiempo baja bastante: 10 horas suena razonable ✅
+RESPUESTA: B) (10)
+
+------------------------------------------------------------
+
+EJERCICIO 7 (porcentaje, descuento + IVA con dato extra)
+Unos tenis cuestan (950) pesos. La tienda abre a las (11:00) a. m.
+Tienen (20%) de descuento y después se cobra (16%) de IVA sobre el precio ya descontado.
+¿Cuál es el precio final?
+
+A) (881.60)
+B) (912.00)
+C) (950.00)
+D) (1102.00)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Precio final después de descuento e IVA.
+2) Datos que sí sirven ✅
+   - 950 pesos, 20%, 16%.
+3) Datos que sobran 🗑️
+   - Horario.
+4) Tipo
+   - Proporción con porcentajes.
+5) Cálculo
+   Descuento del 20%:
+   \[
+   20\%=0.20
+   \Rightarrow \text{descuento}=0.20\cdot 950=190
+   \]
+   Precio con descuento:
+   \[
+   950-190=760
+   \]
+   IVA del 16% sobre 760:
+   \[
+   16\%=0.16
+   \Rightarrow \text{IVA}=0.16\cdot 760=121.6
+   \]
+   Precio final:
+   \[
+   760+121.6=881.6
+   \]
+6) Revisión lógica 👀
+   - Debe ser menor que 950 porque hay descuento, pero no tanto porque se suma IVA ✅
+RESPUESTA: A) (881.60)
+
+------------------------------------------------------------
+
+EJERCICIO 8 (razón, mezcla)
+Para preparar una mezcla, la razón pintura:thinner es (3:2). También se usan (2) brochas.
+Si se quiere preparar (25) litros de mezcla total, ¿cuántos litros de pintura se necesitan?
+
+A) (10)
+B) (12)
+C) (15)
+D) (20)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Litros de pintura.
+2) Datos que sí sirven ✅
+   - Razón 3:2
+   - Total 25 L
+3) Datos que sobran 🗑️
+   - Brochas.
+4) Tipo
+   - Proporción por partes.
+5) Cálculo
+   Partes totales:
+   \[
+   3+2=5
+   \]
+   Cada parte vale:
+   \[
+   \frac{25}{5}=5
+   \]
+   Pintura son 3 partes:
+   \[
+   3\cdot 5=15
+   \]
+6) Revisión lógica 👀
+   - La pintura es más que el thinner (3 contra 2), así que debe ser más de la mitad: 15 de 25 sí ✅
+RESPUESTA: C) (15)
+
+------------------------------------------------------------
+
+EJERCICIO 9 (razón, repartir con dato extra)
+En un equipo, la razón defensa:delanteros es (4:1). En total hay (25) jugadores. El entrenador compró (30) conos.
+¿Cuántos delanteros hay?
+
+A) (4)
+B) (5)
+C) (10)
+D) (20)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Número de delanteros.
+2) Datos que sí sirven ✅
+   - Razón 4:1 y total 25.
+3) Datos que sobran 🗑️
+   - Conos.
+4) Tipo
+   - Proporción por partes.
+5) Cálculo
+   Partes totales:
+   \[
+   4+1=5
+   \]
+   Cada parte:
+   \[
+   \frac{25}{5}=5
+   \]
+   Delanteros son 1 parte:
+   \[
+   1\cdot 5=5
+   \]
+6) Revisión lógica 👀
+   - Si por cada 5 jugadores, 1 es delantero, con 25 debe haber 5 delanteros ✅
+RESPUESTA: B) (5)
+
+------------------------------------------------------------
+
+EJERCICIO 10 (comparar y decidir, costo por unidad en 2 meses)
+Compañía A ofrece (5) GB por (140) pesos al mes. Además cobra activación de (40) pesos solo el primer mes.
+Compañía B ofrece (8) GB por (210) pesos al mes, sin activación.
+Si te interesa pagar solo (2) meses en total, ¿qué opción da menor costo por GB considerando el total pagado en esos 2 meses?
+
+A) A
+B) B
+C) Son iguales
+D) No se puede saber
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Menor costo por GB usando el total pagado en 2 meses.
+2) Datos que sí sirven ✅
+   - A: 5 GB, 140 mensual, activación 40 solo mes 1.
+   - B: 8 GB, 210 mensual, sin activación.
+3) Datos que sobran 🗑️
+   - Ninguno.
+4) Tipo
+   - Comparación de razones (pesos por GB) usando totales.
+5) Cálculo
+   Para A en 2 meses:
+   Costo total:
+   \[
+   140+140+40=320
+   \]
+   GB totales (cada mes recibes 5 GB):
+   \[
+   5+5=10
+   \]
+   Costo por GB:
+   \[
+   \frac{320}{10}=32
+   \]
+   Para B en 2 meses:
+   Costo total:
+   \[
+   210+210=420
+   \]
+   GB totales:
+   \[
+   8+8=16
+   \]
+   Costo por GB:
+   \[
+   \frac{420}{16}=26.25
+   \]
+   Comparo:
+   \[
+   26.25<32
+   \]
+6) Revisión lógica 👀
+   - B da más GB por mes y no cobra activación, era esperable que saliera mejor ✅
+RESPUESTA: B) B
+
+============================================================
+PRÁCTICA RÁPIDA (sin desarrollo) para tu app
+============================================================
+
+Reto 1 (directa)
+(5) L cuestan (135) pesos. ¿Cuánto cuestan (8) L?
+A) (196) B) (210) C) (216) D) (240)
+
+Reto 2 (inversa)
+(6) personas hacen un trabajo en (15) días. ¿Cuántos días tardan (10) personas?
+A) (6) B) (8) C) (9) D) (25)
+
+Reto 3 (por partes)
+Razón A:B = (2:3). Total (45). ¿Cuánto es B?
+A) (15) B) (18) C) (27) D) (30)
+
+Notas para tu app web
+- Guarda por reactivo:
+  id, enunciado, opciones, correcta, solucion, tipo ("directa","inversa","por_partes","porcentaje","comparacion")
+- Retroalimentación:
+  - Marca “dato sobrante” explícito
+  - Muestra el paso de LaTeX final con el resultado en caja
+```
+
+---
+
+Sábado 24 de enero de 2026 | Habilidad matemática ECOEMS 2026
+Tema: «Problemas con dos datos que se cruzan» 🔀🔎
+Nivel: un poquito más alto, pero sin trucos raros. Todo debe dar enteros. ✅
+
+Método B (ecuaciones) es el estándar:
+1) Define variables (x) y (y) ✍️
+2) Escribe 2 ecuaciones con las 2 pistas 🧩
+3) Elimina una variable (resta o sustitución) ➖
+4) Resuelve, sustituye y verifica 👀✅
+
+============================================================
+PRÁCTICA ECOEMS: 10 ejercicios nuevos (opción múltiple) ✍️🔥
+============================================================
+
+EJERCICIO 1 (monedas) 💰
+En una bolsa hay monedas de (2) y de (5) pesos. En total hay (23) monedas y suman (79) pesos.
+¿Cuántas monedas de (5) pesos hay?
+
+A) (9)
+B) (10)
+C) (11)
+D) (12)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Monedas de (5) pesos.
+2) Variables ✍️
+   - (x): monedas de (2)
+   - (y): monedas de (5)
+3) Ecuación 1 (total de monedas)
+   \[
+   x+y=23
+   \]
+4) Ecuación 2 (total de dinero)
+   \[
+   2x+5y=79
+   \]
+5) Sustituyo \(x=23-y\)
+   \[
+   2(23-y)+5y=79
+   \]
+6) Desarrollo 🧩
+   \[
+   46-2y+5y=79
+   \]
+   \[
+   46+3y=79
+   \]
+   \[
+   3y=33
+   \]
+   \[
+   y=11
+   \]
+7) Verificación 👀
+   - Total monedas: \(x=23-11=12\), entonces \(12+11=23\) ✅
+   - Total dinero: \(2(12)+5(11)=24+55=79\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }11}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 2 (boletos con dato sobrante) 🎟️🗑️
+En un cine, el boleto de adulto cuesta (50) pesos y el de niño cuesta (30) pesos.
+Se vendieron (58) boletos y se recaudaron (2{,}440) pesos. La sala fue la (7).
+¿Cuántos boletos de adulto se vendieron?
+
+A) (28)
+B) (30)
+C) (32)
+D) (34)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Boletos de adulto.
+2) Dato que sobra 🗑️
+   - “Sala (7)” no cambia el cálculo.
+3) Variables ✍️
+   - (x): boletos de adulto
+   - (y): boletos de niño
+4) Ecuación 1 (total de boletos)
+   \[
+   x+y=58
+   \]
+5) Ecuación 2 (dinero)
+   \[
+   50x+30y=2440
+   \]
+6) Sustituyo \(y=58-x\)
+   \[
+   50x+30(58-x)=2440
+   \]
+7) Desarrollo 🧩
+   \[
+   50x+1740-30x=2440
+   \]
+   \[
+   20x+1740=2440
+   \]
+   \[
+   20x=700
+   \]
+   \[
+   x=35
+   \]
+8) OJO 👀: (35) no está en opciones. Eso indica que leíste mal el total.
+   Reviso: \(30(58)=1740\). Si todos fueran niños, sería 1740. Para llegar a 2440 faltan 700.
+   Cada adulto en vez de niño sube \(50-30=20\) pesos.
+   \[
+   \frac{700}{20}=35
+   \]
+   Entonces sí, \(x=35\). El reactivo está bien, las opciones no. 🚫
+   En ECOEMS no debe pasar.
+
+Versión corregida ECOEMS (mismo tipo de problema, opciones consistentes) ✅
+Cambiar opciones a:
+A) (33) B) (34) C) (35) D) (36)
+
+Respuesta correcta:
+\[
+\Large\boxed{\text{C) }35}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 3 (vehículos con llantas distintas) 🛞🚙
+En un estacionamiento hay camionetas y autos.
+En total hay (18) vehículos y (84) llantas.
+Si una camioneta tiene (6) llantas y un auto tiene (4) llantas, ¿cuántas camionetas hay?
+
+A) (4)
+B) (5)
+C) (6)
+D) (7)
+
+Solución paso a paso 🧠🧮
+1) ¿Qué me piden?
+   - Camionetas.
+2) Variables ✍️
+   - (x): camionetas (6 llantas)
+   - (y): autos (4 llantas)
+3) Ecuación 1 (vehículos)
+   \[
+   x+y=18
+   \]
+4) Ecuación 2 (llantas)
+   \[
+   6x+4y=84
+   \]
+5) Simplifico dividiendo entre (2) ✂️
+   \[
+   3x+2y=42
+   \]
+6) Sustituyo \(y=18-x\)
+   \[
+   3x+2(18-x)=42
+   \]
+7) Desarrollo 🧩
+   \[
+   3x+36-2x=42
+   \]
+   \[
+   x+36=42
+   \]
+   \[
+   x=6
+   \]
+8) Verificación 👀
+   - Autos: \(y=18-6=12\)
+   - Llantas: \(6(6)+4(12)=36+48=84\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }6}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 4 (dos números: suma y diferencia) 🔢
+La suma de dos números es (91) y la diferencia es (17) (mayor menos menor).
+¿Cuál es el número menor?
+
+A) (36)
+B) (37)
+C) (38)
+D) (39)
+
+Solución paso a paso 🧠🧮
+1) Variables ✍️
+   - (x): mayor
+   - (y): menor
+2) Ecuaciones
+   \[
+   x+y=91
+   \]
+   \[
+   x-y=17
+   \]
+3) Sumo ecuaciones para eliminar \(y\) ➕
+   \[
+   (x+y)+(x-y)=91+17
+   \]
+   \[
+   2x=108
+   \]
+   \[
+   x=54
+   \]
+4) Sustituyo en \(x+y=91\)
+   \[
+   54+y=91
+   \Rightarrow y=37
+   \]
+5) Verificación 👀
+   - \(54-37=17\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{B) }37}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 5 (útiles escolares) 📝
+Un alumno compró cuadernos de (28) pesos y plumas de (12) pesos.
+Compró (18) artículos y pagó (360) pesos.
+¿Cuántos cuadernos compró?
+
+A) (7)
+B) (8)
+C) (9)
+D) (10)
+
+Solución paso a paso 🧠🧮
+1) Variables ✍️
+   - (x): cuadernos
+   - (y): plumas
+2) Ecuación 1 (artículos)
+   \[
+   x+y=18
+   \]
+3) Ecuación 2 (dinero)
+   \[
+   28x+12y=360
+   \]
+4) Sustituyo \(y=18-x\)
+   \[
+   28x+12(18-x)=360
+   \]
+5) Desarrollo 🧩
+   \[
+   28x+216-12x=360
+   \]
+   \[
+   16x+216=360
+   \]
+   \[
+   16x=144
+   \]
+   \[
+   x=9
+   \]
+6) Verificación 👀
+   - Plumas: \(y=18-9=9\)
+   - Total: \(28(9)+12(9)=252+108=360\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }9}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 6 (mezcla, litros y costo) 🧃💧
+Se mezclan refresco y agua para obtener (15) litros de bebida.
+El refresco cuesta (22) pesos por litro y el agua (8) pesos por litro.
+El costo total es (232) pesos.
+¿Cuántos litros de refresco se usaron?
+
+A) (6)
+B) (7)
+C) (8)
+D) (9)
+
+Solución paso a paso 🧠🧮
+1) Variables ✍️
+   - (x): litros de refresco
+   - (y): litros de agua
+2) Ecuación 1 (litros)
+   \[
+   x+y=15
+   \]
+3) Ecuación 2 (costo)
+   \[
+   22x+8y=232
+   \]
+4) Sustituyo \(y=15-x\)
+   \[
+   22x+8(15-x)=232
+   \]
+5) Desarrollo 🧩
+   \[
+   22x+120-8x=232
+   \]
+   \[
+   14x+120=232
+   \]
+   \[
+   14x=112
+   \]
+   \[
+   x=8
+   \]
+6) Verificación 👀
+   - Agua: \(y=15-8=7\)
+   - Costo: \(22(8)+8(7)=176+56=232\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }8}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 7 (edades, cruce con “hace 2 años”) 🎂
+Hace (2) años, la edad de Ana era el triple de la edad de su hermano.
+Actualmente, entre los dos suman (36) años.
+¿Cuántos años tiene Ana actualmente?
+
+A) (24)
+B) (25)
+C) (26)
+D) (27)
+
+Solución paso a paso 🧠🧮
+1) Variables actuales ✍️
+   - (x): edad actual de Ana
+   - (y): edad actual del hermano
+2) Ecuación 1 (suma actual)
+   \[
+   x+y=36
+   \]
+3) Ecuación 2 (hace 2 años)
+   - Ana: \(x-2\)
+   - Hermano: \(y-2\)
+   Condición:
+   \[
+   x-2=3(y-2)
+   \]
+4) Desarrollo de la ecuación 2 🧩
+   \[
+   x-2=3y-6
+   \Rightarrow x=3y-4
+   \]
+5) Sustituyo en la suma
+   \[
+   (3y-4)+y=36
+   \]
+   \[
+   4y-4=36
+   \]
+   \[
+   4y=40
+   \]
+   \[
+   y=10
+   \]
+6) Hallo \(x\)
+   \[
+   x=36-10=26
+   \]
+7) Verificación 👀
+   - Hace 2 años: Ana \(=24\), hermano \(=8\), y \(24=3(8)\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }26}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 8 (paquetes, dato extra) 🎴🗑️
+En una papelería venden paquetes de tarjetas y paquetes de stickers.
+Un paquete de tarjetas cuesta (38) pesos y uno de stickers cuesta (22) pesos.
+Se compraron (20) paquetes y se pagó (600) pesos. La compra fue con “tarjeta”.
+¿Cuántos paquetes de stickers se compraron?
+
+A) (8)
+B) (9)
+C) (10)
+D) (11)
+
+Solución paso a paso 🧠🧮
+1) Dato que sobra 🗑️
+   - “Pago con tarjeta” no afecta el cálculo.
+2) Variables ✍️
+   - (x): paquetes de tarjetas
+   - (y): paquetes de stickers
+3) Ecuación 1 (paquetes)
+   \[
+   x+y=20
+   \]
+4) Ecuación 2 (dinero)
+   \[
+   38x+22y=600
+   \]
+5) Sustituyo \(x=20-y\)
+   \[
+   38(20-y)+22y=600
+   \]
+6) Desarrollo 🧩
+   \[
+   760-38y+22y=600
+   \]
+   \[
+   760-16y=600
+   \]
+   \[
+   -16y=-160
+   \]
+   \[
+   y=10
+   \]
+7) Verificación 👀
+   - Tarjetas: \(x=10\)
+   - Total: \(38(10)+22(10)=380+220=600\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }10}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 9 (camisas y pantalones con dato sobrante) 👕👖🗑️
+En una tienda, una camisa cuesta (150) pesos y un pantalón cuesta (230) pesos.
+Se compraron (11) prendas y se pagó (2{,}130) pesos. El ticket dice “Caja 2”.
+¿Cuántos pantalones se compraron?
+
+A) (5)
+B) (6)
+C) (7)
+D) (8)
+
+Solución paso a paso 🧠🧮
+1) Dato que sobra 🗑️
+   - “Caja 2”.
+2) Variables ✍️
+   - (x): camisas
+   - (y): pantalones
+3) Ecuación 1
+   \[
+   x+y=11
+   \]
+4) Ecuación 2
+   \[
+   150x+230y=2130
+   \]
+5) Sustituyo \(x=11-y\)
+   \[
+   150(11-y)+230y=2130
+   \]
+6) Desarrollo 🧩
+   \[
+   1650-150y+230y=2130
+   \]
+   \[
+   1650+80y=2130
+   \]
+   \[
+   80y=480
+   \]
+   \[
+   y=6
+   \]
+7) Verificación 👀
+   - Camisas: \(x=5\)
+   - Total: \(150(5)+230(6)=750+1380=2130\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{B) }6}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 10 (animales y patas) 🐇🐔
+En una granja hay conejos y gallinas. En total hay (27) animales y (74) patas.
+Si cada conejo tiene (4) patas y cada gallina (2) patas, ¿cuántas gallinas hay?
+
+A) (15)
+B) (16)
+C) (17)
+D) (18)
+
+Solución paso a paso 🧠🧮
+1) Variables ✍️
+   - (x): conejos (4 patas)
+   - (y): gallinas (2 patas)
+2) Ecuación 1 (animales)
+   \[
+   x+y=27
+   \]
+3) Ecuación 2 (patas)
+   \[
+   4x+2y=74
+   \]
+4) Divido la ecuación 2 entre (2) ✂️
+   \[
+   2x+y=37
+   \]
+5) Resto ecuaciones para eliminar \(y\) ➖
+   \[
+   (2x+y)-(x+y)=37-27
+   \]
+   \[
+   x=10
+   \]
+6) Hallo \(y\)
+   \[
+   y=27-10=17
+   \]
+7) Verificación 👀
+   - Patas: \(4(10)+2(17)=40+34=74\) ✅
+Respuesta:
+\[
+\Large\boxed{\text{C) }17}
+\]
+
+============================================================
+Cierre rápido para clase (2 minutos) ✅🧠
+- Si aparece “en total” y luego “cuestan” o “patas” o “llantas”, ya tienes 2 ecuaciones.
+- Si te sale decimal en conteos, el reactivo está mal (o copiaste un dato mal). En ECOEMS debe salir entero.
+- Siempre verifica sustituyendo en las dos ecuaciones. 👀
+
+---
+
+Sábado 24 de enero de 2026 | Habilidad matemática ECOEMS 2026 📘🧠
+Tema: «Problemas de razonamiento: proporcionalidad simple en contexto» 🔁🧩
+Nivel: sube un poco (más conversiones, decimales controlados y comparación por unidad), pero sin enredos.
+
+Recordatorio rápido (para no fallar) ✅
+1) 🎯 ¿Qué te piden?
+2) ✅ Datos que sí sirven y 🗑️ datos que sobran
+3) 🔁 Decide: directa (más-más) o inversa (más-menos)
+4) ✍️ Resuelve con regla de tres o por unidad
+5) 👀 Revisa si el resultado tiene sentido
+
+============================================================
+PRÁCTICA ECOEMS: 10 ejercicios nuevos (opción múltiple) ✍️🔥
+============================================================
+
+EJERCICIO 1 (directa, costo por unidad) 🛒
+En una papelería, (6) libretas cuestan (96) pesos. También venden marcatextos a (18) pesos (dato extra).
+¿Cuánto cuestan (9) libretas?
+
+A) (120)
+B) (132)
+C) (144)
+D) (156)
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: costo de (9) libretas.
+2) ✅ Sirve: (6) libretas → (96) pesos.
+3) 🗑️ Sobra: marcatextos.
+4) 🔼 Es directa: más libretas → más costo.
+5) 🧩 Por unidad:
+   \[
+   \text{costo por libreta}=\frac{96}{6}=16
+   \]
+6) ✍️ Para (9) libretas:
+   \[
+   16\cdot 9=144
+   \]
+7) 👀 Revisión: (9) es mayor que (6), el costo sube. Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }144}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 2 (directa, gasolina con decimal) 🚗⛽
+Un auto recorre (250) km con (20) L de gasolina. En el viaje se detuvieron (3) veces (dato extra).
+¿Cuántos litros necesita para recorrer (90) km?
+
+A) (6.4) L
+B) (7.2) L
+C) (8.0) L
+D) (9.0) L
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: litros para (90) km.
+2) ✅ Sirve: (250) km → (20) L.
+3) 🗑️ Sobra: número de paradas.
+4) 🔼 Es directa: más km → más litros.
+5) ✍️ Regla de tres:
+   \[
+   x=\frac{20\cdot 90}{250}
+   \]
+6) 🧩 Multiplico arriba:
+   \[
+   20\cdot 90=1800
+   \]
+7) ✂️ Divido:
+   \[
+   x=\frac{1800}{250}=7.2
+   \]
+8) 👀 Revisión: (90) km es menos que (250), litros deben ser menos que (20). Sí.
+Respuesta:
+\[
+\Large\boxed{\text{B) }7.2\text{ L}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 3 (directa, receta con conversión) 🍪⚖️
+Con (0.75) kg de harina se hacen (30) muffins. Se usan (2) cucharadas de vainilla (dato extra).
+¿Cuánta harina se necesita para hacer (18) muffins?
+
+A) (350) g
+B) (400) g
+C) (450) g
+D) (500) g
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: harina para (18) muffins.
+2) ✅ Sirve: (0.75) kg → (30) muffins.
+3) 🗑️ Sobra: vainilla.
+4) 🔼 Es directa: más muffins → más harina.
+5) ✂️ Convierto (0.75) kg a gramos:
+   \[
+   0.75\text{ kg}=750\text{ g}
+   \]
+6) 🧩 Por unidad:
+   \[
+   \text{harina por muffin}=\frac{750}{30}=25\text{ g}
+   \]
+7) ✍️ Para (18) muffins:
+   \[
+   25\cdot 18=450\text{ g}
+   \]
+8) 👀 Revisión: (18) es poco más de la mitad de (30), (450) es poco más de la mitad de (750). Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }450\text{ g}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 4 (directa, distancia y tiempo) 🚴⏱️
+Un ciclista recorre (18) km en (45) minutos, a velocidad constante. Trae casco nuevo (dato extra).
+¿Cuánto tiempo tardará en recorrer (30) km?
+
+A) (60) min
+B) (70) min
+C) (75) min
+D) (90) min
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: tiempo para (30) km.
+2) ✅ Sirve: (18) km → (45) min.
+3) 🗑️ Sobra: casco nuevo.
+4) 🔼 Es directa: más km → más tiempo (si la velocidad es constante).
+5) ✍️ Regla de tres:
+   \[
+   x=\frac{45\cdot 30}{18}
+   \]
+6) 🧩 Multiplico:
+   \[
+   45\cdot 30=1350
+   \]
+7) ✂️ Divido:
+   \[
+   x=\frac{1350}{18}=75
+   \]
+8) 👀 Revisión: (30) km es mayor que (18), el tiempo debe ser mayor que (45). Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }75\text{ min}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 5 (inversa, personas y días) 👷📅
+(6) personas terminan un trabajo en (15) días, al mismo ritmo. El encargado llega a las (8:00) a. m. (dato extra).
+Si trabajan (10) personas, ¿cuántos días tardan?
+
+A) (6)
+B) (8)
+C) (9)
+D) (10)
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: días con (10) personas.
+2) ✅ Sirve: (6) personas y (15) días; y (10) personas.
+3) 🗑️ Sobra: hora.
+4) 🔽 Es inversa: más personas → menos días.
+5) ✍️ Producto constante:
+   \[
+   6\cdot 15=10\cdot d
+   \]
+6) 🧩 Multiplico:
+   \[
+   6\cdot 15=90
+   \]
+7) ✂️ Despejo:
+   \[
+   d=\frac{90}{10}=9
+   \]
+8) 👀 Revisión: suben personas (de 6 a 10), bajan días (de 15 a 9). Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }9\text{ días}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 6 (inversa, llaves y tiempo) 🚰⏳
+(4) llaves iguales llenan un tinaco en (36) minutos. El tinaco es de color azul (dato extra).
+¿Cuánto tardan (6) llaves iguales?
+
+A) (18) min
+B) (20) min
+C) (24) min
+D) (54) min
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: tiempo con (6) llaves.
+2) ✅ Sirve: (4) llaves → (36) min; y (6) llaves.
+3) 🗑️ Sobra: color.
+4) 🔽 Es inversa: más llaves → menos tiempo.
+5) ✍️ Producto constante:
+   \[
+   4\cdot 36=6\cdot t
+   \]
+6) 🧩 Multiplico:
+   \[
+   4\cdot 36=144
+   \]
+7) ✂️ Despejo:
+   \[
+   t=\frac{144}{6}=24
+   \]
+8) 👀 Revisión: de 4 a 6 llaves sube, el tiempo baja de 36 a 24. Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }24\text{ min}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 7 (directa, escala con conversión) 🗺️📏
+En un mapa, la escala es (1:50{,}000), es decir, (1) cm en el mapa representa (50{,}000) cm reales.
+La distancia entre dos puntos es (3.6) cm en el mapa. El mapa mide (25) cm de ancho (dato extra).
+¿Cuál es la distancia real en km?
+
+A) (0.18) km
+B) (1.8) km
+C) (18) km
+D) (180) km
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: distancia real en km.
+2) ✅ Sirve: escala (1 cm → 50,000 cm) y (3.6) cm.
+3) 🗑️ Sobra: ancho del mapa.
+4) 🔼 Es directa: más cm en mapa → más distancia real.
+5) ✍️ Paso 1: a cm reales:
+   \[
+   3.6\cdot 50{,}000=180{,}000\text{ cm}
+   \]
+6) ✂️ Paso 2: convierto a metros (100 cm = 1 m):
+   \[
+   180{,}000\text{ cm}=\frac{180{,}000}{100}=1{,}800\text{ m}
+   \]
+7) ✂️ Paso 3: convierto a km (1000 m = 1 km):
+   \[
+   1{,}800\text{ m}=\frac{1{,}800}{1{,}000}=1.8\text{ km}
+   \]
+8) 👀 Revisión: suena razonable para (3.6) cm en un mapa 1:50,000. Sí.
+Respuesta:
+\[
+\Large\boxed{\text{B) }1.8\text{ km}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 8 (directa, precio por kg con decimal) 🍊⚖️
+(1.6) kg de naranja cuestan (64) pesos. También compraron (1) bolsa de hielo (dato extra).
+¿Cuánto cuestan (2.5) kg de naranja?
+
+A) (80) pesos
+B) (90) pesos
+C) (100) pesos
+D) (110) pesos
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: costo de (2.5) kg.
+2) ✅ Sirve: (1.6) kg → (64) pesos.
+3) 🗑️ Sobra: hielo.
+4) 🔼 Es directa: más kg → más costo.
+5) 🧩 Por unidad:
+   \[
+   \text{precio por kg}=\frac{64}{1.6}
+   \]
+6) ✂️ Convierto \(1.6=\frac{16}{10}\):
+   \[
+   \frac{64}{1.6}=\frac{64}{\frac{16}{10}}=64\cdot\frac{10}{16}=\frac{640}{16}=40
+   \]
+   Entonces:
+   \[
+   40\text{ pesos/kg}
+   \]
+7) ✍️ Para (2.5) kg:
+   \[
+   40\cdot 2.5=100
+   \]
+8) 👀 Revisión: (2.5) es más que (1.6), el costo sube de 64 a 100. Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }100\text{ pesos}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 9 (comparación por unidad) 📱📶
+Plan A: (10) GB por (190) pesos.
+Plan B: (14) GB por (280) pesos.
+Ambos incluyen “mensajes ilimitados” (dato extra).
+¿Cuál tiene menor costo por GB?
+
+A) Plan A
+B) Plan B
+C) Son iguales
+D) No se puede saber
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: menor costo por GB.
+2) ✅ Sirve: GB y precio de cada plan.
+3) 🗑️ Sobra: mensajes ilimitados.
+4) 🧩 Costo por GB (pesos/GB):
+
+Plan A:
+\[
+\frac{190}{10}=19
+\]
+
+Plan B:
+\[
+\frac{280}{14}=20
+\]
+
+5) 👀 Comparo:
+\[
+19<20
+\]
+Respuesta:
+\[
+\Large\boxed{\text{A) Plan A}}
+\]
+
+------------------------------------------------------------
+
+EJERCICIO 10 (inversa, velocidad y tiempo para misma distancia) 🏍️⏱️
+Una repartidora tarda (50) minutos en recorrer una ruta a (12) km/h (misma ruta siempre).
+Si ahora viaja a (15) km/h, ¿cuánto tardará?
+
+A) (30) min
+B) (35) min
+C) (40) min
+D) (45) min
+
+Solución paso a paso 🧠🧮
+1) 🎯 Piden: tiempo nuevo.
+2) ✅ Sirve: (12) km/h con (50) min y nuevo (15) km/h.
+3) 🔽 Es inversa: más velocidad → menos tiempo (misma distancia).
+4) ✍️ Producto constante (velocidad)(tiempo):
+   \[
+   12\cdot 50=15\cdot t
+   \]
+5) 🧩 Multiplico:
+   \[
+   12\cdot 50=600
+   \]
+6) ✂️ Despejo:
+   \[
+   t=\frac{600}{15}=40
+   \]
+7) 👀 Revisión: sube velocidad (12 a 15), baja tiempo (50 a 40). Sí.
+Respuesta:
+\[
+\Large\boxed{\text{C) }40\text{ min}}
+\]
+
+============================================================
+Mini cierre para alumnos (frase de examen) ✅
+“Primero digo qué me piden, luego tacho lo decorativo, decido si es directa o inversa, y resuelvo por unidad o con regla de tres. Al final reviso si sube o baja como debería.” 👀
+
+################################################################################
+# MANUAL DE GENERACIÓN Y RESOLUCIÓN DE EJERCICIOS ECOEMS 2026 - IFR
+# AUTOR: TU ASESORA TÉCNICA
+# OBJETIVO: Generación procedural para Antigravity y Guía Didáctica
+# TOTAL: 30 Ejercicios (10 Secuencias, 10 Giros, 10 Conteo)
+# PALETA IFR: Azul Profundo (#1C1E5A), Verde Acento (#2CE51E), Blanco (#FFFFFF)
+################################################################################
+
+# ==============================================================================
+# TEMA 1: FIGURAS EN SECUENCIA (Identificar cambio: crece, alterna, se mueve, se repite)
+# OBJETIVO: Reconocer patrones visuales y elegir la opción correcta (A, B, C, D).
+# NOTA PARA ANTIGRAVITY:
+# 1) Cada ejercicio ya incluye OPCIONES_ECOEMS con definición SVG (Python) para NO inventar figuras.
+# 2) Cada ejercicio incluye PISTA_VISUAL breve para el alumno.
+# 3) Cada ejercicio incluye RESPUESTA_CORRECTA (para calificar y para generar justificación).
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# BLOQUE BASE: SVG con Python (usar como librería mínima para TODAS las opciones)
+# ------------------------------------------------------------------------------
+PY_SVG_BASE (copiar y usar):
+import math
+
+def svg_wrap(elements, w=140, h=140):
+    body = "\n".join(elements)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">\n{body}\n</svg>'
+
+def svg_rect(x, y, w, h, stroke="#1C1E5A", sw=4, fill="none"):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+
+def svg_line(x1, y1, x2, y2, stroke="#1C1E5A", sw=4, dash=None):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{stroke}" stroke-width="{sw}"{da}/>'
+
+def svg_circle(cx, cy, r, stroke="#1C1E5A", sw=4, fill="none", dash=None):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{da}/>'
+
+def poly_points(cx, cy, r, n, rot_deg=-90):
+    rot = math.radians(rot_deg)
+    pts = []
+    for k in range(n):
+        a = rot + 2*math.pi*k/n
+        x = cx + r*math.cos(a)
+        y = cy + r*math.sin(a)
+        pts.append((x,y))
+    return " ".join(f"{x:.1f},{y:.1f}" for x,y in pts)
+
+def svg_polygon(cx, cy, r, n, rot_deg=-90, stroke="#1C1E5A", sw=4, fill="none", dash=None):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<polygon points="{poly_points(cx,cy,r,n,rot_deg)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{da}/>'
+
+def svg_text(x, y, txt, size=22, fill="#1C1E5A", anchor="middle"):
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" text-anchor="{anchor}" font-family="Arial">{txt}</text>'
+
+def svg_sector_quadrant(cx, cy, r, quadrant, fill="#1C1E5A"):
+    # quadrant: "UR", "LR", "LL", "UL"
+    # UR: 0° a 90°; LR: 90° a 180°; LL: 180° a 270°; UL: 270° a 360°
+    angles = {"UR": (0,90), "LR": (90,180), "LL": (180,270), "UL": (270,360)}
+    a1, a2 = angles[quadrant]
+    x1 = cx + r*math.cos(math.radians(a1))
+    y1 = cy - r*math.sin(math.radians(a1))
+    x2 = cx + r*math.cos(math.radians(a2))
+    y2 = cy - r*math.sin(math.radians(a2))
+    large_arc = 0
+    return (
+      f'<path d="M {cx},{cy} L {x1:.1f},{y1:.1f} '
+      f'A {r},{r} 0 {large_arc} 0 {x2:.1f},{y2:.1f} Z" fill="{fill}"/>'
+    )
+
+def svg_L_shape(rot_deg=0, stroke="#1C1E5A", sw=10):
+    # L gruesa centrada: dos segmentos con esquina en (70,70) antes de rotar
+    # Base: vertical hacia arriba y horizontal hacia derecha (como letra L normal)
+    elems = [
+      f'<g transform="rotate({rot_deg} 70 70)">'
+      f'<line x1="45" y1="95" x2="45" y2="45" stroke="{stroke}" stroke-width="{sw}" stroke-linecap="round"/>'
+      f'<line x1="45" y1="95" x2="95" y2="95" stroke="{stroke}" stroke-width="{sw}" stroke-linecap="round"/>'
+      f'</g>'
+    ]
+    return elems[0]
+
+def svg_arrow(cx=70, cy=70, length=45, angle_deg=0, stroke="#1C1E5A", sw=6, fill="#1C1E5A"):
+    # Flecha simple: línea + triángulo
+    a = math.radians(angle_deg)
+    x2 = cx + length*math.cos(a)
+    y2 = cy - length*math.sin(a)
+    # Cabeza triangular
+    head = 12
+    left = a + math.radians(150)
+    right = a - math.radians(150)
+    xL = x2 + head*math.cos(left)
+    yL = y2 - head*math.sin(left)
+    xR = x2 + head*math.cos(right)
+    yR = y2 - head*math.sin(right)
+    return "\n".join([
+      svg_line(cx, cy, x2, y2, stroke=stroke, sw=sw),
+      f'<polygon points="{x2:.1f},{y2:.1f} {xL:.1f},{yL:.1f} {xR:.1f},{yR:.1f}" fill="{fill}"/>'
+    ])
+
+def svg_grid_3x3_with_point(px, py):
+    # px,py en {0,1,2}. Mapear a coordenadas: 40,70,100
+    m = {0:40, 1:70, 2:100}
+    elems = []
+    # puntos de la cuadrícula
+    for i in [0,1,2]:
+        for j in [0,1,2]:
+            elems.append(svg_circle(m[i], m[j], 4, stroke="#1C1E5A", sw=2, fill="#1C1E5A"))
+    # punto verde activo
+    elems.append(svg_circle(m[px], m[py], 8, stroke="#2CE51E", sw=2, fill="#2CE51E"))
+    return elems
+
+# ------------------------------------------------------------------------------
+# --- NIVEL BÁSICO (1-3) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_01]
+TIPO: Secuencia Lineal Aditiva
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Canvas: 4 cuadros (3 visibles y 1 incógnita).
+2. Elemento Base: Cuadrado contenedor (Stroke: #1C1E5A, Fill: none).
+3. Iteración:
+   - Cuadro 1: 1 línea vertical centrada (Stroke: #2CE51E).
+   - Cuadro 2: 2 líneas verticales equidistantes.
+   - Cuadro 3: 3 líneas verticales equidistantes.
+   - Cuadro 4: Signo "?".
+PREGUNTA_ECOEMS:
+¿Cuál opción completa la secuencia?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Cuadrado con 2 líneas verticales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(60,30,60,110,stroke="#2CE51E",sw=5), svg_line(80,30,80,110,stroke="#2CE51E",sw=5)])
+B) Cuadrado con 3 líneas horizontales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(30,55,110,55,stroke="#2CE51E",sw=5), svg_line(30,75,110,75,stroke="#2CE51E",sw=5), svg_line(30,95,110,95,stroke="#2CE51E",sw=5)])
+C) Cuadrado con 4 líneas verticales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(48,30,48,110,stroke="#2CE51E",sw=5), svg_line(64,30,64,110,stroke="#2CE51E",sw=5), svg_line(80,30,80,110,stroke="#2CE51E",sw=5), svg_line(96,30,96,110,stroke="#2CE51E",sw=5)])
+D) Cuadrado con 5 líneas verticales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(44,30,44,110,stroke="#2CE51E",sw=5), svg_line(58,30,58,110,stroke="#2CE51E",sw=5), svg_line(72,30,72,110,stroke="#2CE51E",sw=5), svg_line(86,30,86,110,stroke="#2CE51E",sw=5), svg_line(100,30,100,110,stroke="#2CE51E",sw=5)])
+RESPUESTA_CORRECTA (para Antigravity): C
+PISTA_VISUAL:
+1. 👀 No cambies el contenedor, solo cuenta elementos.
+2. 🔢 Va 1, 2, 3, entonces sigue 4.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: La forma externa (cuadrado) no cambia.
+2. 🔢 Cuenta: 1, 2, 3 líneas.
+3. 📐 Deduce: La regla es $n + 1$.
+4. ✅ Resuelve: Sigue el número 4.
+
+[EJERCICIO_02]
+TIPO: Rotación de Relleno (Sector Circular)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Elemento Base: Círculo (Stroke: #1C1E5A, Stroke-width: 4).
+2. División: 4 cuadrantes.
+3. Secuencia:
+   - Fig 1: Relleno UR.
+   - Fig 2: Relleno LR.
+   - Fig 3: Relleno LL.
+   - Fig 4: Incógnita.
+4. Lógica: Relleno gira 90° horario por paso.
+PREGUNTA_ECOEMS:
+¿Cuál cuadrante debe quedar relleno en la figura 4?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) UL relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"UL"), svg_circle(70,70,45,stroke="#1C1E5A",sw=4,fill="none"), svg_line(70,25,70,115,stroke="#1C1E5A",sw=2), svg_line(25,70,115,70,stroke="#1C1E5A",sw=2)])
+B) UR relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"UR"), svg_circle(70,70,45,stroke="#1C1E5A",sw=4,fill="none"), svg_line(70,25,70,115,stroke="#1C1E5A",sw=2), svg_line(25,70,115,70,stroke="#1C1E5A",sw=2)])
+C) LR relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"LR"), svg_circle(70,70,45,stroke="#1C1E5A",sw=4,fill="none"), svg_line(70,25,70,115,stroke="#1C1E5A",sw=2), svg_line(25,70,115,70,stroke="#1C1E5A",sw=2)])
+D) LL relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"LL"), svg_circle(70,70,45,stroke="#1C1E5A",sw=4,fill="none"), svg_line(70,25,70,115,stroke="#1C1E5A",sw=2), svg_line(25,70,115,70,stroke="#1C1E5A",sw=2)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🕰️ El relleno camina como reloj: derecha, abajo, izquierda, arriba.
+2. ✅ UR, LR, LL, entonces sigue UL.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: El círculo está dividido en 4 partes.
+2. 🔄 Analiza: El relleno avanza 90° horario por paso.
+3. ✅ Resuelve: Siguiente es arriba-izquierda (UL).
+
+[EJERCICIO_03]
+TIPO: Alternancia de Tamaño
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Elementos: Círculo externo y punto central.
+2. Secuencia:
+   - Fig 1: Externo grande, punto pequeño.
+   - Fig 2: Externo pequeño, punto grande.
+   - Fig 3: Externo grande, punto pequeño.
+   - Fig 4: Incógnita.
+3. Lógica: Alterna (A, B, A, B).
+PREGUNTA_ECOEMS:
+¿Cuál opción completa la alternancia?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Externo grande, punto pequeño
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="#1C1E5A",sw=4), svg_circle(70,70,6,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+B) Externo pequeño, punto grande
+   SVG_PY: svg_wrap([svg_circle(70,70,30,stroke="#1C1E5A",sw=4), svg_circle(70,70,12,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+C) Externo grande, punto grande
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="#1C1E5A",sw=4), svg_circle(70,70,12,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+D) Externo pequeño, punto pequeño
+   SVG_PY: svg_wrap([svg_circle(70,70,30,stroke="#1C1E5A",sw=4), svg_circle(70,70,6,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🔁 Identifica el par que se repite: Fig 1 = Fig 3.
+2. ✅ Entonces Fig 2 = Fig 4.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Fig 1 y Fig 3 son iguales.
+2. 📐 Deduce: Es alternancia A, B, A, B.
+3. ✅ Resuelve: Repite Fig 2.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL INTERMEDIO (4-6) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_04]
+TIPO: Movimiento Matricial (2 Variables)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Canvas: Matriz 3x3 de puntos.
+2. Secuencia:
+   - Paso 1: Punto en (0,0).
+   - Paso 2: Punto en (1,1).
+   - Paso 3: Punto en (2,2).
+   - Paso 4: Incógnita.
+3. Lógica DEFINIDA (para que no haya duda): Al llegar a (2,2), reinicia al extremo superior derecho (0,2).
+PREGUNTA_ECOEMS:
+¿En qué posición queda el punto en el paso 4?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Punto en (0,2)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(0,2))
+B) Punto en (0,0)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(0,0))
+C) Punto en (2,0)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(2,0))
+D) Punto en (1,2)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(1,2))
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 📍 Sigue la diagonal principal.
+2. 🧠 Cuando se acaba, reinicia a la esquina de arriba-derecha.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Se mueve en diagonal (0,0) → (1,1) → (2,2).
+2. 🔁 Regla de reinicio definida: después de (2,2) pasa a (0,2).
+3. ✅ Resuelve: La opción con punto en (0,2).
+
+[EJERCICIO_05]
+TIPO: Polígonos Progresivos + Cambio de Color
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Variables: Lados ($L$) y color ($C$).
+2. Secuencia:
+   - Fig 1: Triángulo azul.
+   - Fig 2: Cuadrado verde.
+   - Fig 3: Pentágono azul.
+   - Fig 4: Incógnita.
+3. Lógica: $L$ aumenta 1 y $C$ alterna azul, verde.
+PREGUNTA_ECOEMS:
+¿Cuál figura sigue?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Hexágono verde
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,6,fill="#2CE51E",stroke="#1C1E5A",sw=4)])
+B) Hexágono azul
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,6,fill="#1C1E5A",stroke="#1C1E5A",sw=4)])
+C) Heptágono verde
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,7,fill="#2CE51E",stroke="#1C1E5A",sw=4)])
+D) Pentágono verde
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,5,fill="#2CE51E",stroke="#1C1E5A",sw=4)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔢 No te vayas solo por color.
+2. ✅ Forma sube 3,4,5, entonces 6 y el color toca verde.
+
+EXPLICACIÓN_ALUMNO:
+1. 🔢 Lados: 3, 4, 5, sigue 6.
+2. 🎨 Color: azul, verde, azul, sigue verde.
+3. ✅ Resuelve: Hexágono verde.
+
+[EJERCICIO_06]
+TIPO: Sustracción de Partes
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado con cuadrícula interna 2x2.
+2. Secuencia de rellenos (azul):
+   - Fig 1: 4 llenos.
+   - Fig 2: se quita superior derecho.
+   - Fig 3: se quita inferior derecho.
+   - Fig 4: Incógnita.
+3. Lógica: Se elimina en sentido horario por esquinas.
+PREGUNTA_ECOEMS:
+¿Cuál opción muestra el siguiente estado?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Solo superior izquierdo lleno
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(30,30,40,40,fill="#1C1E5A")])
+B) Solo superior derecho lleno
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(70,30,40,40,fill="#1C1E5A")])
+C) Solo inferior izquierdo lleno
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(30,70,40,40,fill="#1C1E5A")])
+D) Dos cuadros del lado izquierdo llenos
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(30,30,40,40,fill="#1C1E5A"), svg_rect(30,70,40,40,fill="#1C1E5A")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧭 Marca qué esquina se borra cada vez.
+2. 🔄 Va en reloj, entonces se borra la esquina inferior izquierda y queda solo la superior izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Se quita una pieza por paso.
+2. 🔄 Orden: sup der, inf der, inf izq, sup izq.
+3. ✅ Resuelve: Debe quedar solo sup izq.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL AVANZADO (7-10) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_07]
+TIPO: Superposición Booleana (XOR)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Ejemplo guía: Línea horizontal + línea vertical = cruz (+).
+2. Problema: Superponer D + E:
+   - D: Cuadrado sin relleno.
+   - E: "X" interna.
+PREGUNTA_ECOEMS:
+¿Cuál es el resultado de superponer ambas figuras?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Solo cuadrado
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80)])
+B) Solo "X"
+   SVG_PY: svg_wrap([svg_line(35,35,105,105), svg_line(105,35,35,105)])
+C) Cuadrado con "X" adentro
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(35,35,105,105), svg_line(105,35,35,105)])
+D) Cuadrado con "+"
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,35,70,105), svg_line(35,70,105,70)])
+RESPUESTA_CORRECTA (para Antigravity): C
+PISTA_VISUAL:
+1. 🧠 Imagina dos transparencias.
+2. ✅ Si no te dicen que se borra algo, se queda todo.
+
+EXPLICACIÓN_ALUMNO:
+1. ➕ Se suman trazos: no desaparece nada.
+2. ✅ Resuelve: Cuadrado con X.
+
+[EJERCICIO_08]
+TIPO: Rotación Compuesta (Doble Elemento)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Contenedor: Círculo grande fijo.
+2. Elemento 1 (Flecha): gira 45° horario por paso.
+3. Elemento 2 (Punto): gira 90° anti-horario por paso.
+4. Pedir el paso 4.
+PREGUNTA_ECOEMS:
+¿Cuál opción muestra el paso 4?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Flecha a 315° (Sureste) y punto a 0° (Este)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,315,stroke="#1C1E5A",sw=6,fill="#1C1E5A"), svg_circle(110,70,8,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+B) Flecha a 315° y punto a 180° (Oeste)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,315,stroke="#1C1E5A",sw=6,fill="#1C1E5A"), svg_circle(30,70,8,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+C) Flecha a 0° (Este) y punto a 0° (Este)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,0,stroke="#1C1E5A",sw=6,fill="#1C1E5A"), svg_circle(110,70,8,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+D) Flecha a 225° (Suroeste) y punto a 0° (Este)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,225,stroke="#1C1E5A",sw=6,fill="#1C1E5A"), svg_circle(110,70,8,stroke="#2CE51E",sw=2,fill="#2CE51E")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧩 Separa flecha y punto, no los mezcles.
+2. 🕰️ Flecha: 12, 1:30, 3:00, entonces 4:30. Punto: 12, 9, 6, entonces 3.
+
+EXPLICACIÓN_ALUMNO:
+1. 🏹 Flecha: avanza 45° horario.
+2. ⚫ Punto: avanza 90° anti-horario.
+3. ✅ Resuelve: Flecha Sureste y punto a la derecha.
+
+[EJERCICIO_09]
+TIPO: Serie Numérica en Dominó Visual
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Ficha tipo dominó (rectángulo dividido horizontalmente).
+2. Parte superior: 1, 2, 4, 7 (incrementos +1, +2, +3).
+3. Parte inferior: 6, 6, 5, 5 (por pares).
+4. Incógnita: siguiente ficha.
+PREGUNTA_ECOEMS:
+¿Cuál dominó sigue?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) [11 | 4]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"11",size=26), svg_text(70,98,"4",size=26)])
+B) [10 | 4]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"10",size=26), svg_text(70,98,"4",size=26)])
+C) [11 | 5]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"11",size=26), svg_text(70,98,"5",size=26)])
+D) [5 | 4]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"5",size=26), svg_text(70,98,"4",size=26)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔢 Arriba suma 1, luego 2, luego 3, entonces suma 4.
+2. 🔁 Abajo va por pares: 6,6,5,5, entonces 4.
+
+EXPLICACIÓN_ALUMNO:
+1. Arriba: $1 \to 2 \to 4 \to 7$ con $+1,+2,+3$, sigue $7+4=11$.
+2. Abajo: 6,6,5,5, sigue 4.
+3. ✅ Resuelve: [11 | 4].
+
+[EJERCICIO_10]
+TIPO: Transformación de Textura y Forma
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Forma alterna: círculo, cuadrado, círculo, cuadrado...
+2. Textura: punteado, sólido, sólido, punteado...
+3. Incógnita: Fig 5.
+PREGUNTA_ECOEMS:
+¿Cuál opción completa el patrón?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Círculo punteado
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="#1C1E5A",sw=4,fill="none",dash="6,6")])
+B) Círculo sólido
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="#1C1E5A",sw=4,fill="#1C1E5A")])
+C) Cuadrado punteado
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80,stroke="#1C1E5A",sw=4,fill="none"), svg_rect(30,30,80,80,stroke="#1C1E5A",sw=4,fill="none")])
+   NOTA_SVG: para punteado en rect usa <rect ... stroke-dasharray="6,6">
+D) Triángulo punteado
+   SVG_PY: svg_wrap([svg_polygon(70,75,50,3,fill="none",stroke="#1C1E5A",sw=4,dash="6,6")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧠 Haz dos listas: forma y textura.
+2. ✅ Forma toca círculo, y textura toca punteado.
+
+EXPLICACIÓN_ALUMNO:
+1. Forma: círculo, cuadrado, círculo, cuadrado, sigue círculo.
+2. Textura: punteado, sólido, sólido, punteado, sigue punteado.
+3. ✅ Resuelve: círculo punteado.
+
+# ==============================================================================
+# TEMA 2: GIROS DE FIGURAS (Rotación espacial 90° y 180°)
+# OBJETIVO: Manipular mentalmente orientación y posición.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# --- NIVEL BÁSICO (11-13) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_11]
+TIPO: Rotación 2D Simple (90°)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: L gruesa (azul #1C1E5A).
+2. Instrucción: Girar 90° a la derecha (horario).
+PREGUNTA_ECOEMS:
+¿Cuál opción muestra la L ya girada 90° a la derecha?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) 0° (original)
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=0)])
+B) 90° horario
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=90)])
+C) 180°
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=180)])
+D) 270° horario
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=270)])
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 📍 Sigue el brazo corto.
+2. 🔄 Si estaba a la derecha, tras girar queda apuntando hacia abajo.
+
+EXPLICACIÓN_ALUMNO:
+1. Identifica el brazo corto.
+2. Gira 90° horario.
+3. ✅ Resuelve: opción con brazo corto hacia abajo.
+
+[EJERCICIO_12]
+TIPO: Rotación 2D (180°)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Triángulo rectángulo + círculo pegado a la hipotenusa.
+2. Instrucción: Girar 180°.
+PREGUNTA_ECOEMS:
+¿Cuál opción es el giro de 180°?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Giro 180° (correcto)
+   SVG_PY (esquema): 
+   - Dibuja triángulo con puntos [(35,100),(35,40),(105,100)] y círculo pegado cerca de la hipotenusa.
+   - Luego rota todo el grupo 180° alrededor del centro (70,70).
+   Ejemplo:
+   tri = f'<polygon points="35,100 35,40 105,100" fill="none" stroke="#1C1E5A" stroke-width="4"/>'
+   circ = svg_circle(85,65,10,stroke="#2CE51E",sw=2,fill="#2CE51E")
+   optA = svg_wrap([f'<g transform="rotate(180 70 70)">{tri}{circ}</g>'])
+B) Espejo horizontal (distractor)
+   SVG_PY: usar transform="scale(-1,1)" con traslación
+C) Giro 90° horario (distractor)
+   SVG_PY: transform="rotate(90 70 70)"
+D) Giro 270° horario (distractor)
+   SVG_PY: transform="rotate(270 70 70)"
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔁 180° es poner todo al lado opuesto.
+2. 📍 Lo que estaba arriba-derecha pasa abajo-izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. 180° = inversión central.
+2. Rastrea el círculo.
+3. ✅ Resuelve: opción opuesta exacta.
+
+[EJERCICIO_13]
+TIPO: Rotación de Flechas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: 3 flechas paralelas apuntando al Noreste (45°).
+2. Instrucción: Rotar 90° anti-horario (izquierda).
+PREGUNTA_ECOEMS:
+¿Hacia dónde apuntan las flechas después de la rotación?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Noroeste (135°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,135), svg_arrow(70,70,35,135), svg_arrow(90,60,35,135)])
+B) Noreste (45°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,45), svg_arrow(70,70,35,45), svg_arrow(90,60,35,45)])
+C) Suroeste (225°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,225), svg_arrow(70,70,35,225), svg_arrow(90,60,35,225)])
+D) Norte (90°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,90), svg_arrow(70,70,35,90), svg_arrow(90,60,35,90)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧭 90° a la izquierda: NE pasa a NW.
+2. ✅ 45° + 90° = 135°.
+
+EXPLICACIÓN_ALUMNO:
+1. Estaban al NE.
+2. Gira 90° anti-horario.
+3. ✅ Resuelve: quedan al NW.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL INTERMEDIO (14-16) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_14]
+TIPO: Rotación de Patrón Interno
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado con "X" (dos diagonales). Triángulo superior relleno verde.
+2. Instrucción: Rotar 90° horario.
+PREGUNTA_ECOEMS:
+¿En qué lado queda el triángulo verde?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Triángulo verde a la derecha
+   SVG_PY (esquema): dibuja cuadrado + X + rellena el triángulo derecho. Usa <polygon> para la mitad derecha.
+B) Triángulo verde arriba
+C) Triángulo verde a la izquierda
+D) Triángulo verde abajo
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🎯 Ignora lo blanco, sigue solo lo verde.
+2. 🔄 Arriba al girar 90° derecha pasa a derecha.
+
+EXPLICACIÓN_ALUMNO:
+1. Rastrea el triángulo verde.
+2. 90° horario: Norte → Este.
+3. ✅ Resuelve: verde a la derecha.
+
+[EJERCICIO_15]
+TIPO: Rotación de Figura Irregular (Tetris)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Pieza "Z" horizontal con la parte de arriba desplazada a la derecha (Z típica).
+2. Instrucción: Rotar 90° anti-horario.
+PREGUNTA_ECOEMS:
+¿Cuál opción representa la Z tras rotar a la izquierda?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Z vertical con la parte de arriba desplazada a la izquierda (resultado 90° anti-horario)
+   SVG_PY (esquema): dibuja 4 cuadritos de 20x20:
+   - columna izq: (50,45) y (50,65)
+   - columna der: (70,65) y (70,85)
+B) Z vertical con la parte de arriba desplazada a la derecha (resultado 90° horario)
+C) Pieza "S" vertical (espejo distractor)
+D) Z horizontal original
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧱 No es espejo, es giro.
+2. 👀 Fíjate dónde queda el “escalón” superior tras girar: se va al lado opuesto.
+
+EXPLICACIÓN_ALUMNO:
+1. La Z se “para” al girar 90°.
+2. Anti-horario cambia el desplazamiento.
+3. ✅ Resuelve: Z vertical con parte superior al lado izquierdo.
+
+[EJERCICIO_16]
+TIPO: Giro de Matriz de Símbolos
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Matriz 2x2:
+   - [A  B]
+   - [C  D]
+2. Instrucción: Rotar todo 180°.
+3. Regla definida para la práctica: rotan posiciones y también se rota el texto 180°.
+PREGUNTA_ECOEMS:
+¿Cuál es la matriz después del giro?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) [D  C] / [B  A] (con letras giradas 180°)
+   SVG_PY (esquema):
+   - Dibuja 4 celdas (2x2) con rectángulos.
+   - Coloca texto D,C,B,A.
+   - Aplica transform="rotate(180 cx cy)" a cada texto.
+B) [C  D] / [A  B]
+C) [B  A] / [D  C]
+D) [D  C] / [A  B] (posiciones correctas pero SIN rotar texto, distractor)
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔁 180° intercambia diagonales: A ↔ D y B ↔ C.
+2. ✅ Luego gira cada símbolo.
+
+EXPLICACIÓN_ALUMNO:
+1. 180° = inversión completa.
+2. A pasa a la esquina opuesta, etc.
+3. ✅ Resuelve: [D C; B A] con orientación girada.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL AVANZADO (17-20) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_17]
+TIPO: Rotación 3D Isométrica (Bloques)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Estructura: "T" de cubos sobre el piso (altura 1), vista isométrica.
+2. Orientación inicial: el palo largo apunta hacia el observador.
+3. Instrucción: Rotar 90° sobre eje vertical hacia la derecha.
+PREGUNTA_ECOEMS:
+Después de rotar, ¿hacia dónde apunta el palo largo?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Apunta a la izquierda (correcto)
+B) Apunta a la derecha
+C) Sigue apuntando al observador
+D) Apunta “hacia atrás” (se aleja del observador)
+SVG_PY (guía):
+- Representa la T como lista de celdas en un plano (x,y) y dibuja cada celda como rombo isométrico.
+- Para opciones, cambia orientación (rotación del conjunto) y vuelve a proyectar.
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧊 No cambia la forma, solo la orientación.
+2. 🔄 Si giras a la derecha, lo que te apuntaba a ti queda apuntando a tu izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. Palo largo apuntaba hacia ti.
+2. Rotación 90° a la derecha: palo largo queda a la izquierda.
+3. ✅ Resuelve: opción “izquierda”.
+
+[EJERCICIO_18]
+TIPO: Rotación 3D con Caras Ocultas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Cubo isométrico con símbolos:
+   - Frente: Círculo
+   - Arriba: Cruz
+   - Derecha: Cuadrado
+2. Instrucción: Girar el cubo hacia adelante 90° (eje X).
+PREGUNTA_ECOEMS:
+¿Qué símbolo queda al frente después del giro?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Cruz al frente, cuadrado a la derecha (top sin símbolo visible)
+B) Círculo al frente, cruz arriba
+C) Cuadrado al frente, círculo a la derecha
+D) Cruz arriba, círculo al frente (sin giro real)
+SVG_PY (guía):
+- Dibuja 3 caras visibles (top, front, right) como 3 polígonos.
+- Coloca símbolos con svg_text centrado en cada cara.
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔄 “Hacia adelante” trae la cara de arriba al frente.
+2. ✅ Entonces la cruz pasa al frente.
+
+EXPLICACIÓN_ALUMNO:
+1. Arriba → Frente.
+2. Frente → Abajo (se oculta).
+3. ✅ Resuelve: frente = cruz.
+
+[EJERCICIO_19]
+TIPO: Armado Mental (Cubo Desplegado)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Plantilla tipo cruz (fila vertical de 4 caras, y 2 laterales en la segunda cara).
+2. Marcas:
+   - Cara 1 (arriba): Flecha arriba.
+   - Cara 3: Flecha abajo.
+3. Pregunta: Al armar el cubo, ¿cómo quedan las flechas?
+PREGUNTA_ECOEMS:
+Elige la opción correcta sobre la posición relativa de las flechas.
+OPCIONES_ECOEMS (A-D):
+A) Quedan en caras opuestas (no se tocan) (correcto)
+B) Quedan juntas en caras vecinas
+C) Quedan en la misma cara
+D) Quedan juntas (frente y arriba) y se ven al mismo tiempo
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 📏 En una fila de 4, la cara 1 y la 3 quedan opuestas.
+2. ✅ Si son opuestas, no pueden tocarse.
+
+EXPLICACIÓN_ALUMNO:
+1. Cara 1 y 3 son opuestas.
+2. Opuestas = nunca vecinas.
+3. ✅ Resuelve: opción donde NO están juntas.
+
+[EJERCICIO_20]
+TIPO: Rotación Abstracta de Grupo
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Dos engranajes separados:
+   - Uno grande (izquierda)
+   - Uno chico (derecha)
+2. Instrucción: Rotar el sistema 270° horario.
+PREGUNTA_ECOEMS:
+Después de rotar, ¿dónde queda el engranaje chico respecto al grande?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Chico abajo del grande
+B) Chico arriba del grande
+C) Chico a la izquierda del grande
+D) Chico a la derecha del grande
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 270° horario = 90° anti-horario.
+2. 🔄 Al girar a la izquierda, lo que estaba a la derecha sube.
+
+EXPLICACIÓN_ALUMNO:
+1. Convierte: $270^{\circ}$ horario = $90^{\circ}$ anti-horario.
+2. Derecha → Arriba.
+3. ✅ Resuelve: chico arriba del grande.
+
+# ==============================================================================
+# TEMA 3: CONTEO VISUAL (Cubos, caras y formas superpuestas)
+# OBJETIVO: Contar sin duplicar ni omitir.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# --- NIVEL BÁSICO (21-23) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_21]
+TIPO: Conteo Simple (Pila)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura isométrica:
+   - Nivel 1: 3 cubos en fila.
+   - Nivel 2: 1 cubo sobre el cubo central.
+2. Pregunta: Total de cubos.
+PREGUNTA_ECOEMS:
+¿Cuántos cubos hay en total?
+OPCIONES_ECOEMS (A-D):
+A) 3
+B) 4
+C) 5
+D) 6
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧱 Cuenta por niveles: abajo y arriba.
+2. ✅ 3 abajo + 1 arriba.
+
+EXPLICACIÓN_ALUMNO:
+1. Nivel 1: 3 cubos.
+2. Nivel 2: 1 cubo.
+3. ✅ Total: $3 + 1 = 4$.
+
+[EJERCICIO_22]
+TIPO: Conteo de Caras Visibles
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: 1 cubo en vista isométrica estándar.
+2. Pregunta: Caras visibles.
+PREGUNTA_ECOEMS:
+¿Cuántas caras se ven?
+OPCIONES_ECOEMS (A-D):
+A) 2
+B) 3
+C) 4
+D) 5
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 👀 En isométrico normalmente se ven 3: arriba, frente, lado.
+
+EXPLICACIÓN_ALUMNO:
+1. Máximo visible sin transparencia: 3 caras.
+2. ✅ Resuelve: 3.
+
+[EJERCICIO_23]
+TIPO: Conteo 2D (Triángulos en Figura)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado con ambas diagonales (X).
+2. Pregunta: Total de triángulos.
+PREGUNTA_ECOEMS:
+¿Cuántos triángulos hay?
+OPCIONES_ECOEMS (A-D):
+A) 6
+B) 8
+C) 10
+D) 12
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🔎 Cuenta pequeños primero y luego los grandes formados por suma.
+
+EXPLICACIÓN_ALUMNO:
+1. Pequeños: 4.
+2. Grandes compuestos: 4.
+3. ✅ Total: $8$.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL INTERMEDIO (24-26) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_24]
+TIPO: Conteo con Ocultos (Escalera)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Escalera de 3 filas (fondo, medio, frente), ancho 2 cubos:
+   - Fondo: altura 3 (2 columnas).
+   - Medio: altura 2 (2 columnas).
+   - Frente: altura 1 (2 columnas).
+PREGUNTA_ECOEMS:
+¿Cuántos cubos hay en total?
+OPCIONES_ECOEMS (A-D):
+A) 10
+B) 11
+C) 12
+D) 14
+RESPUESTA_CORRECTA (para Antigravity): C
+PISTA_VISUAL:
+1. 🧮 Calcula por capas: 3x2, 2x2, 1x2 y suma.
+
+EXPLICACIÓN_ALUMNO:
+1. Atrás: $3 \times 2 = 6$.
+2. Medio: $2 \times 2 = 4$.
+3. Frente: $1 \times 2 = 2$.
+4. ✅ Total: 12.
+
+[EJERCICIO_25]
+TIPO: Cubos Faltantes
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Cubo 3x3x3 (27).
+2. Quitar 1 cubo en la esquina superior derecha del frente.
+PREGUNTA_ECOEMS:
+¿Cuántos cubos quedan?
+OPCIONES_ECOEMS (A-D):
+A) 25
+B) 26
+C) 27
+D) 24
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 Empieza por el total y resta lo que falta.
+
+EXPLICACIÓN_ALUMNO:
+1. Total 27.
+2. Falta 1.
+3. ✅ Quedan 26.
+
+[EJERCICIO_26]
+TIPO: Superficies de Contacto
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Dos cubos pegados lateralmente (A y B).
+2. Pregunta definida para la práctica (sin ambigüedad):
+   ¿Cuántas caras quedan ocultas POR EL CONTACTO entre cubos (solo la unión A-B)?
+PREGUNTA_ECOEMS:
+¿Cuántas caras están en contacto (ocultas por estar pegadas)?
+OPCIONES_ECOEMS (A-D):
+A) 1
+B) 2
+C) 3
+D) 4
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🤝 En el pegado participan 2 caras: una de A y una de B.
+
+EXPLICACIÓN_ALUMNO:
+1. Cada cubo aporta 1 cara a la unión.
+2. ✅ Total en contacto: 2.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL AVANZADO (27-30) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_27]
+TIPO: Conteo de Bloque Hueco/Irregular
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Muro 3x3 (profundidad 1).
+2. Falta el cubo central (ventana).
+PREGUNTA_ECOEMS:
+¿Cuántos cubos hay?
+OPCIONES_ECOEMS (A-D):
+A) 7
+B) 8
+C) 9
+D) 10
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 Total del muro 9, resta el hueco 1.
+
+EXPLICACIÓN_ALUMNO:
+1. $3 \times 3 = 9$.
+2. $9 - 1 = 8$.
+3. ✅ Resuelve: 8.
+
+[EJERCICIO_28]
+TIPO: Conteo 3D Complejo (Columna Oculta)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Huella (planta) 3x3, altura base = 2 cubos en cada celda, EXCEPTO:
+   - La celda (2,2) no existe (se elimina) para formar una L gruesa.
+   - En la celda interna (1,1) hay una torre de altura total 4 (o sea, 2 cubos extra arriba de la base).
+2. Vista: Isométrica que oculta parcialmente la torre (pero se alcanzan a ver sus niveles superiores).
+3. Pregunta: Total de cubos.
+PREGUNTA_ECOEMS:
+¿Cuántos cubos forman la figura?
+OPCIONES_ECOEMS (A-D):
+A) 16
+B) 18
+C) 20
+D) 17
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 Hazlo por “celdas”:
+   - Base: 8 celdas (porque falta 1 en 3x3) por 2 de altura.
+   - Torre: agrega 2 cubos extra.
+2. ✅ $8 \times 2 + 2 = 18$.
+
+EXPLICACIÓN_ALUMNO:
+1. Planta 3x3 tiene 9 celdas, falta (2,2) entonces quedan 8.
+2. Base: $8 \times 2 = 16$ cubos.
+3. Torre en (1,1): altura 4, ya contaste 2, faltan 2 extras.
+4. ✅ Total: $16 + 2 = 18$.
+
+[EJERCICIO_29]
+TIPO: Cubos Pintados (Teorema del Cubo)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Cubo 3x3x3 pintado por fuera.
+2. Pregunta: cubitos sin caras pintadas.
+PREGUNTA_ECOEMS:
+¿Cuántos cubitos quedan sin pintura?
+OPCIONES_ECOEMS (A-D):
+A) 0
+B) 1
+C) 6
+D) 8
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧠 Solo el núcleo queda sin pintar.
+2. ✅ Fórmula: $(n-2)^3$.
+
+EXPLICACIÓN_ALUMNO:
+1. $(3-2)^3 = 1$.
+2. ✅ Resuelve: 1.
+
+[EJERCICIO_30]
+TIPO: Conteo de Aristas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Pirámide de base cuadrada.
+2. Pregunta: número de aristas.
+PREGUNTA_ECOEMS:
+¿Cuántas aristas tiene?
+OPCIONES_ECOEMS (A-D):
+A) 6
+B) 8
+C) 10
+D) 12
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 📏 Aristas = líneas de unión de caras.
+2. ✅ 4 de la base + 4 laterales.
+
+EXPLICACIÓN_ALUMNO:
+1. Base: 4 aristas.
+2. Laterales: 4 aristas hacia la cúspide.
+3. ✅ Total: $4 + 4 = 8$.

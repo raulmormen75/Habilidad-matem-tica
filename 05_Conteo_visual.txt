@@ -1,0 +1,253 @@
+# ==============================================================================
+# TEMA 3: CONTEO VISUAL (Cubos, caras y formas superpuestas)
+# OBJETIVO: Contar sin duplicar ni omitir.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# --- NIVEL BÁSICO (21-23) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_21]
+TIPO: Conteo Simple (Pila)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura isométrica:
+   - Nivel 1: 3 cubos en fila.
+   - Nivel 2: 1 cubo sobre el cubo central.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_cube_iso(70, 90, 25), svg_cube_iso(70+21.65, 90+12.5, 25), svg_cube_iso(70-21.65, 90+12.5, 25), svg_cube_iso(70, 65, 25)])
+PREGUNTA_ECOEMS:
+¿Cuántos cubos hay en total?
+OPCIONES_ECOEMS (A-D):
+A) 3
+B) 4
+C) 5
+D) 6
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧱 Cuenta por niveles: abajo y arriba.
+2. ✅ 3 abajo + 1 arriba.
+
+EXPLICACIÓN_ALUMNO:
+1. Nivel 1: 3 cubos.
+2. Nivel 2: 1 cubo.
+3. ✅ Total: $3 + 1 = 4$.
+
+[EJERCICIO_22]
+TIPO: Conteo de Caras Visibles
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: 1 cubo en vista isométrica estándar.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_cube_iso(70, 70, 40)])
+PREGUNTA_ECOEMS:
+¿Cuántas caras se ven?
+OPCIONES_ECOEMS (A-D):
+A) 2
+B) 3
+C) 4
+D) 5
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 👀 En isométrico normalmente se ven 3: arriba, frente, lado.
+
+EXPLICACIÓN_ALUMNO:
+1. Máximo visible sin transparencia: 3 caras.
+2. ✅ Resuelve: 3.
+
+[EJERCICIO_23]
+TIPO: Conteo 2D (Triángulos en Figura)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado con ambas diagonales (X).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(30,30,110,110), svg_line(110,30,30,110)])
+PREGUNTA_ECOEMS:
+¿Cuántos triángulos hay?
+OPCIONES_ECOEMS (A-D):
+A) 6
+B) 8
+C) 10
+D) 12
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🔎 Cuenta pequeños primero y luego los grandes formados por suma.
+
+EXPLICACIÓN_ALUMNO:
+1. Pequeños: 4.
+2. Grandes compuestos: 4.
+3. ✅ Total: $8$.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL INTERMEDIO (24-26) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_24]
+TIPO: Conteo con Ocultos (Escalera)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Escalera de 3 niveles con vista explosionada para facilitar conteo.
+2. Capa 1: 3x2, Capa 2: 2x2, Capa 3: 1x2.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_staircase_exploded(70, 80, 20, 10)])
+PREGUNTA_ECOEMS:
+¿Cuántos cubos hay en total?
+OPCIONES_ECOEMS (A-D):
+A) 10
+B) 11
+C) 12
+D) 14
+RESPUESTA_CORRECTA (para Antigravity): C
+PISTA_VISUAL:
+1. 🧮 Calcula por capas: 3x2, 2x2, 1x2 y suma.
+
+EXPLICACIÓN_ALUMNO:
+1. Base (3x2): 6 cubos.
+2. Medio (2x2): 4 cubos.
+3. Arriba (1x2): 2 cubos.
+4. ✅ Total: 6 + 4 + 2 = 12.
+
+[EJERCICIO_25]
+TIPO: Cubos Faltantes
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Cubo 3x3x3 (27 total) con 1 cubo faltante en esquina.
+2. Esquina faltante: Frente-Derecha-Arriba (r=2, c=2, z=2).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rubik_missing(70, 75, 15, 3, missing_coords=[(2,2,2)])])
+PREGUNTA_ECOEMS:
+¿Cuántos cubos quedan?
+OPCIONES_ECOEMS (A-D):
+A) 25
+B) 26
+C) 27
+D) 24
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 Empieza por el total y resta lo que falta.
+
+EXPLICACIÓN_ALUMNO:
+1. Total 27.
+2. Falta 1.
+3. ✅ Quedan 26.
+
+[EJERCICIO_26]
+TIPO: Superficies de Contacto
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Dos cubos pegados lateralmente (A y B).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_cube_iso(50, 70, 30), svg_cube_iso(90, 70, 30)])
+PREGUNTA_ECOEMS:
+¿Cuántas caras están en contacto (ocultas por estar pegadas)?
+OPCIONES_ECOEMS (A-D):
+A) 1
+B) 2
+C) 3
+D) 4
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🤝 En el pegado participan 2 caras: una de A y una de B.
+
+EXPLICACIÓN_ALUMNO:
+1. Cada cubo aporta 1 cara a la unión.
+2. ✅ Total en contacto: 2.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL AVANZADO (27-30) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_27]
+TIPO: Conteo de Bloque Hueco/Irregular
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Muro de 3x3 cubos (1 capa de profundidad).
+2. Hueco en el centro (r=1, c=1).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rubik_missing(70, 75, 25, 3, missing_coords=[(1,1,0)] + [(r,c,z) for z in [1,2] for r in range(3) for c in range(3)])])
+PREGUNTA_ECOEMS:
+¿Cuántos cubos hay?
+OPCIONES_ECOEMS (A-D):
+A) 7
+B) 8
+C) 9
+D) 10
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 Es un muro de 3x3 (total 9) al que le falta el centro.
+
+EXPLICACIÓN_ALUMNO:
+1. $3 \times 3 = 9$.
+2. $9 - 1 = 8$.
+3. ✅ Resuelve: 8.
+
+[EJERCICIO_28]
+TIPO: Conteo 3D Complejo (Columna Oculta)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura irregular: Base 3x3 (falta 1 esquina) de 2 pisos + Torre central de 4 pisos.
+2. Total cubos: (8 columnas * 2) + (1 columna * 4) + falta 1 columna = 16 + 2 = 18.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rubik_missing(70, 80, 15, 3, nx=3, ny=3, nz=4, missing_coords=[(2,2,z) for z in range(4)] + [(r,c,z) for r in range(3) for c in range(3) for z in [2,3] if (r,c) != (1,1) and (r,c) != (2,2)])])
+PREGUNTA_ECOEMS:
+¿Cuántos cubos forman la figura?
+OPCIONES_ECOEMS (A-D):
+A) 16
+B) 18
+C) 20
+D) 17
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 Hazlo por “celdas”:
+   - Base: 8 celdas (porque falta 1 en 3x3) por 2 de altura.
+   - Torre: agrega 2 cubos extra.
+2. ✅ $8 \times 2 + 2 = 18$.
+
+EXPLICACIÓN_ALUMNO:
+1. Planta 3x3 tiene 9 celdas, falta una esquina (frente-der) quedan 8.
+2. Base general: 8 columnas de altura 2 = 16 cubos.
+3. Torre central: altura 4 (2 más que la base).
+4. ✅ Total: $16 + 2 = 18$.
+
+[EJERCICIO_29]
+TIPO: Cubos Pintados (Teorema del Cubo)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Cubo 3x3x3 explotado en 3 capas.
+2. Cubos exteriores en contorno (transparentes), cubo interior sólido ("pintado" para resaltar).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_painted_cube_exploded(75, 85, 14, 20)])
+PREGUNTA_ECOEMS:
+Se pinta por fuera un cubo de $3 \times 3 \times 3$. ¿Cuántos cubitos quedan sin pintura?
+OPCIONES_ECOEMS (A-D):
+A) 0
+B) 1
+C) 6
+D) 8
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🎨 Los cubos transparentes son el "cascarón" pintado.
+2. 🟡 El cubo sólido central es el único que NO toca el exterior (sin pintura).
+3. ✅ Fórmula general: $(n - 2)^3$. Para $n = 3$: $(3 - 2)^3 = 1$.
+
+EXPLICACIÓN_ALUMNO:
+1. Un cubo $3 \times 3 \times 3$ tiene $27$ cubitos.
+2. Capas Arriba y Abajo: Todos los cubos tocan el exterior → pintados.
+3. Capa Centro: Los 8 cubos del borde tocan el exterior → pintados.
+4. Solo el cubo central (resaltado) es interior puro → sin pintura.
+5. ✅ Respuesta: $1$ cubito.
+
+[EJERCICIO_30]
+TIPO: Conteo de Aristas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Rombo con una línea vertical central.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_polygon(70,70,40,4,rot_deg=-90), svg_line(70,30,70,110)])
+PREGUNTA_ECOEMS:
+¿Cuántas aristas tiene?
+OPCIONES_ECOEMS (A-D):
+A) 4
+B) 5
+C) 6
+D) 8
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🔷 4 aristas del contorno (lados del rombo).
+2. 🧍 1 arista interna (vertical).
+3. ✅ Total: $4 + 1 = 5$.
+
+EXPLICACIÓN_ALUMNO:
+1. Contorno externo: 4 líneas.
+2. Línea central vertical: 1 línea.
+3. ✅ Suma total: 5 aristas.

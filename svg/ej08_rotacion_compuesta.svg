@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <rect width="500" height="130" fill="#14143A"/>
+  <circle cx="70" cy="65" r="40" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="70" y1="65" x2="70.0" y2="35.0" stroke="#2CE51E" stroke-width="2"/>
+  <polygon points="70.0,35.0 74.0,41.92820323027551 66.0,41.928203230275514" fill="#2CE51E"/>
+  <circle cx="70.0" cy="25.0" r="6" fill="#1C1E5A"/>
+  <circle cx="185" cy="65" r="40" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="185" y1="65" x2="206.21320343559643" y2="43.78679656440357" stroke="#2CE51E" stroke-width="2"/>
+  <polygon points="206.21320343559643,43.78679656440357 204.14265107477627,51.51420317471612 198.48579682528387,45.85734892522374" fill="#2CE51E"/>
+  <circle cx="145.0" cy="65.0" r="6" fill="#1C1E5A"/>
+  <circle cx="300" cy="65" r="40" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <line x1="300" y1="65" x2="330.0" y2="65.0" stroke="#2CE51E" stroke-width="2"/>
+  <polygon points="330.0,65.0 323.0717967697245,69.0 323.0717967697245,61.0" fill="#2CE51E"/>
+  <circle cx="300.0" cy="105.0" r="6" fill="#1C1E5A"/>
+  <circle cx="415" cy="65" r="40" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="415" y="75" font-size="30" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+</svg>

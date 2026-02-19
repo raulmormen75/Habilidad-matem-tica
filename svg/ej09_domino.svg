@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 120">
+  <rect width="550" height="120" fill="#14143A"/>
+  <rect x="20" y="20" width="50" height="80" fill="none" stroke="#1C1E5A" stroke-width="2" rx="5"/>
+  <line x1="20" y1="60.0" x2="70" y2="60.0" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="45.0" y="48.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">1</text>
+  <text x="45.0" y="88.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">6</text>
+  <rect x="90" y="20" width="50" height="80" fill="none" stroke="#1C1E5A" stroke-width="2" rx="5"/>
+  <line x1="90" y1="60.0" x2="140" y2="60.0" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="115.0" y="48.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">2</text>
+  <text x="115.0" y="88.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">6</text>
+  <rect x="160" y="20" width="50" height="80" fill="none" stroke="#1C1E5A" stroke-width="2" rx="5"/>
+  <line x1="160" y1="60.0" x2="210" y2="60.0" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="185.0" y="48.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">4</text>
+  <text x="185.0" y="88.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">5</text>
+  <rect x="230" y="20" width="50" height="80" fill="none" stroke="#1C1E5A" stroke-width="2" rx="5"/>
+  <line x1="230" y1="60.0" x2="280" y2="60.0" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="255.0" y="48.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">7</text>
+  <text x="255.0" y="88.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">5</text>
+  <rect x="300" y="20" width="50" height="80" fill="none" stroke="#1C1E5A" stroke-width="2" rx="5"/>
+  <line x1="300" y1="60.0" x2="350" y2="60.0" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="325.0" y="48.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+  <text x="325.0" y="88.0" font-size="20" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+</svg>

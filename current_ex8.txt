@@ -1,0 +1,9 @@
+--- MATCH FOR: Identifica el tipo de proporción: si compras más litros ---
+(196) B) (210) C) (216) D) (240)\n\n💡 Pista\n\n1. Identifica el tipo de proporción: si compras más litros, ¿pagas más? (Directa).\n2. Calcula el costo de un solo litro: divide el total pagado entre los litros (\\( \\frac{135}{5} \\)).\n3. Multiplica 
+
+--- MATCH FOR: Identifica el tipo de proporción: si hay más personas ---
+s?\nA) (6) B) (8) C) (9) D) (25)\n\n💡 Pista\n\n1. Identifica el tipo de proporción: si hay más personas, ¿tardan menos o más? (Inversa).\n2. Calcula el trabajo total constante: multiplica personas por días (\\( 6 \\times 15 \\)).\n3. Divide ese total
+
+--- MATCH FOR: Suma las partes de la razón (2:3) ---
+nA) (15) B) (18) C) (27) D) (30)\n\n💡 Pista\n\n1. Suma las partes de la razón (2:3) para obtener el total de partes: \\( 2 + 3 \\).\n2. Divide el total (45) entre la suma de partes para encontrar el valor de una sola parte.\n3. Identifica cuántas par
+

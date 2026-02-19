@@ -1,0 +1,634 @@
+# ==============================================================================
+# TEMA 1: FIGURAS EN SECUENCIA (Identificar cambio: crece, alterna, se mueve, se repite)
+# OBJETIVO: Reconocer patrones visuales y elegir la opción correcta (A, B, C, D).
+# NOTA PARA ANTIGRAVITY:
+# 1) Cada ejercicio ya incluye OPCIONES_ECOEMS con definición SVG (Python) para NO inventar figuras.
+# 2) Cada ejercicio incluye PISTA_VISUAL breve para el alumno.
+# 3) Cada ejercicio incluye RESPUESTA_CORRECTA (para calificar y para generar justificación).
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# BLOQUE BASE: SVG con Python (usar como librería mínima para TODAS las opciones)
+# ------------------------------------------------------------------------------
+PY_SVG_BASE (copiar y usar):
+import math
+
+def svg_wrap(elements, w=140, h=140):
+    body = "\n".join(elements)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">\n{body}\n</svg>'
+
+def svg_rect(x, y, w, h, stroke="var(--fig-stroke)", sw=4, fill="none"):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+
+def svg_line(x1, y1, x2, y2, stroke="var(--fig-stroke)", sw=4, dash=None):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{stroke}" stroke-width="{sw}"{da}/>'
+
+def svg_circle(cx, cy, r, stroke="var(--fig-stroke)", sw=4, fill="none", dash=None):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{da}/>'
+
+def poly_points(cx, cy, r, n, rot_deg=-90):
+    rot = math.radians(rot_deg)
+    pts = []
+    for k in range(n):
+        a = rot + 2*math.pi*k/n
+        x = cx + r*math.cos(a)
+        y = cy + r*math.sin(a)
+        pts.append((x,y))
+    return " ".join(f"{x:.1f},{y:.1f}" for x,y in pts)
+
+def svg_polygon(cx, cy, r, n, rot_deg=-90, stroke="var(--fig-stroke)", sw=4, fill="none", dash=None):
+    da = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'<polygon points="{poly_points(cx,cy,r,n,rot_deg)}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"{da}/>'
+
+def svg_text(x, y, txt, size=22, fill="var(--fig-fill)", anchor="middle"):
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" text-anchor="{anchor}" font-family="Arial">{txt}</text>'
+
+def svg_sector_quadrant(cx, cy, r, quadrant, fill="var(--fig-fill)"):
+    # quadrant: "UR", "LR", "LL", "UL"
+    # UR: 0° a 90°; LR: 90° a 180°; LL: 180° a 270°; UL: 270° a 360°
+    angles = {"UR": (0,90), "LR": (90,180), "LL": (180,270), "UL": (270,360)}
+    a1, a2 = angles[quadrant]
+    x1 = cx + r*math.cos(math.radians(a1))
+    y1 = cy - r*math.sin(math.radians(a1))
+    x2 = cx + r*math.cos(math.radians(a2))
+    y2 = cy - r*math.sin(math.radians(a2))
+    large_arc = 0
+    return (
+      f'<path d="M {cx},{cy} L {x1:.1f},{y1:.1f} '
+      f'A {r},{r} 0 {large_arc} 0 {x2:.1f},{y2:.1f} Z" fill="{fill}"/>'
+    )
+
+def svg_L_shape(rot_deg=0, stroke="var(--fig-stroke)", sw=10):
+    # L gruesa centrada: dos segmentos con esquina en (70,70) antes de rotar
+    # Base: vertical hacia arriba y horizontal hacia derecha (como letra L normal)
+    elems = [
+      f'<g transform="rotate({rot_deg} 70 70)">'
+      f'<line x1="45" y1="95" x2="45" y2="45" stroke="{stroke}" stroke-width="{sw}" stroke-linecap="round"/>'
+      f'<line x1="45" y1="95" x2="95" y2="95" stroke="{stroke}" stroke-width="{sw}" stroke-linecap="round"/>'
+      f'</g>'
+    ]
+    return elems[0]
+
+def svg_arrow(cx=70, cy=70, length=45, angle_deg=0, stroke="var(--fig-stroke)", sw=6, fill="var(--fig-fill)"):
+    # Flecha simple: línea + triángulo
+    a = math.radians(angle_deg)
+    x2 = cx + length*math.cos(a)
+    y2 = cy - length*math.sin(a)
+    # Cabeza triangular
+    head = 12
+    left = a + math.radians(150)
+    right = a - math.radians(150)
+    xL = x2 + head*math.cos(left)
+    yL = y2 - head*math.sin(left)
+    xR = x2 + head*math.cos(right)
+    yR = y2 - head*math.sin(right)
+    return "\n".join([
+      svg_line(cx, cy, x2, y2, stroke=stroke, sw=sw),
+      f'<polygon points="{x2:.1f},{y2:.1f} {xL:.1f},{yL:.1f} {xR:.1f},{yR:.1f}" fill="{fill}"/>'
+    ])
+
+def svg_grid_3x3_with_point(px, py):
+    # px,py en {0,1,2}. Mapear a coordenadas: 40,70,100
+    m = {0:40, 1:70, 2:100}
+    elems = []
+    # puntos de la cuadrícula
+    for i in [0,1,2]:
+        for j in [0,1,2]:
+            elems.append(svg_circle(m[i], m[j], 4, stroke="var(--fig-stroke)", sw=2, fill="var(--fig-fill)"))
+    # punto verde activo
+    elems.append(svg_circle(m[px], m[py], 8, stroke="var(--fig-accent)", sw=2, fill="var(--fig-accent)"))
+    return elems
+
+# ------------------------------------------------------------------------------
+# --- NIVEL BÁSICO (1-3) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_01]
+TIPO: Secuencia Lineal Aditiva
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Canvas: 4 cuadros (3 visibles y 1 incógnita).
+2. Elemento Base: Cuadrado contenedor (Stroke: #1C1E5A, Fill: none).
+3. Iteración:
+   - Cuadro 1: 1 línea vertical centrada (Stroke: #2CE51E).
+   - Cuadro 2: 2 líneas verticales equidistantes.
+   - Cuadro 3: 3 líneas verticales equidistantes.
+   - Cuadro 4: Signo "?".
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+  <rect x="20" y="10" width="100" height="100" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="70.0" y1="20" x2="70.0" y2="100" stroke="var(--fig-accent)" stroke-width="3"/>
+  <rect x="135" y="10" width="100" height="100" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="168.33333333333334" y1="20" x2="168.33333333333334" y2="100" stroke="var(--fig-accent)" stroke-width="3"/>
+  <line x1="201.66666666666669" y1="20" x2="201.66666666666669" y2="100" stroke="var(--fig-accent)" stroke-width="3"/>
+  <rect x="250" y="10" width="100" height="100" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="275.0" y1="20" x2="275.0" y2="100" stroke="var(--fig-accent)" stroke-width="3"/>
+  <line x1="300.0" y1="20" x2="300.0" y2="100" stroke="var(--fig-accent)" stroke-width="3"/>
+  <line x1="325.0" y1="20" x2="325.0" y2="100" stroke="var(--fig-accent)" stroke-width="3"/>
+  <rect x="365" y="10" width="100" height="100" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <text x="415" y="70" font-size="40" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál opción completa la secuencia?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Cuadrado con 2 líneas verticales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(60,30,60,110,stroke="var(--fig-accent)",sw=5), svg_line(80,30,80,110,stroke="var(--fig-accent)",sw=5)])
+B) Cuadrado con 3 líneas horizontales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(30,55,110,55,stroke="var(--fig-accent)",sw=5), svg_line(30,75,110,75,stroke="var(--fig-accent)",sw=5), svg_line(30,95,110,95,stroke="var(--fig-accent)",sw=5)])
+C) Cuadrado con 4 líneas verticales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(48,30,48,110,stroke="var(--fig-accent)",sw=5), svg_line(64,30,64,110,stroke="var(--fig-accent)",sw=5), svg_line(80,30,80,110,stroke="var(--fig-accent)",sw=5), svg_line(96,30,96,110,stroke="var(--fig-accent)",sw=5)])
+D) Cuadrado con 5 líneas verticales
+   SVG_PY: svg_wrap([svg_rect(20,20,100,100), svg_line(44,30,44,110,stroke="var(--fig-accent)",sw=5), svg_line(58,30,58,110,stroke="var(--fig-accent)",sw=5), svg_line(72,30,72,110,stroke="var(--fig-accent)",sw=5), svg_line(86,30,86,110,stroke="var(--fig-accent)",sw=5), svg_line(100,30,100,110,stroke="var(--fig-accent)",sw=5)])
+RESPUESTA_CORRECTA (para Antigravity): C
+PISTA_VISUAL:
+1. 👀 No cambies el contenedor, solo cuenta elementos.
+2. 🔢 Va 1, 2, 3, entonces sigue 4.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: La forma externa (cuadrado) no cambia.
+2. 🔢 Cuenta: 1, 2, 3 líneas.
+3. 📐 Deduce: La regla es $n + 1$.
+4. ✅ Resuelve: Sigue el número 4.
+
+[EJERCICIO_02]
+TIPO: Rotación de Relleno (Sector Circular)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Elemento Base: Círculo (Stroke: #1C1E5A, Stroke-width: 4).
+2. División: 4 cuadrantes.
+3. Secuencia:
+   - Fig 1: Relleno UR.
+   - Fig 2: Relleno LR.
+   - Fig 3: Relleno LL.
+   - Fig 4: Incógnita.
+4. Lógica: Relleno gira 90° horario por paso.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+  <circle cx="70" cy="60" r="45" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="25" y1="60" x2="115" y2="60" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="70" y1="15" x2="70" y2="105" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <path d="M70,60 L115,60 A45,45 0 0 0 70,15 Z" fill="var(--fig-fill)"/>
+  <circle cx="185" cy="60" r="45" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="140" y1="60" x2="230" y2="60" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="185" y1="15" x2="185" y2="105" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <path d="M185,60 L185,105 A45,45 0 0 0 230,60 Z" fill="var(--fig-fill)"/>
+  <circle cx="300" cy="60" r="45" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="255" y1="60" x2="345" y2="60" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="300" y1="15" x2="300" y2="105" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <path d="M300,60 L255,60 A45,45 0 0 0 300,105 Z" fill="var(--fig-fill)"/>
+  <circle cx="415" cy="60" r="45" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="370" y1="60" x2="460" y2="60" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="415" y1="15" x2="415" y2="105" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="415" y="70" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál cuadrante debe quedar relleno en la figura 4?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) UL relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"UL"), svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4,fill="none"), svg_line(70,25,70,115,stroke="var(--fig-stroke)",sw=2), svg_line(25,70,115,70,stroke="var(--fig-stroke)",sw=2)])
+B) UR relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"UR"), svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4,fill="none"), svg_line(70,25,70,115,stroke="var(--fig-stroke)",sw=2), svg_line(25,70,115,70,stroke="var(--fig-stroke)",sw=2)])
+C) LR relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"LR"), svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4,fill="none"), svg_line(70,25,70,115,stroke="var(--fig-stroke)",sw=2), svg_line(25,70,115,70,stroke="var(--fig-stroke)",sw=2)])
+D) LL relleno
+   SVG_PY: svg_wrap([svg_sector_quadrant(70,70,45,"LL"), svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4,fill="none"), svg_line(70,25,70,115,stroke="var(--fig-stroke)",sw=2), svg_line(25,70,115,70,stroke="var(--fig-stroke)",sw=2)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🕰️ El relleno camina como reloj: derecha, abajo, izquierda, arriba.
+2. ✅ UR, LR, LL, entonces sigue UL.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: El círculo está dividido en 4 partes.
+2. 🔄 Analiza: El relleno avanza 90° horario por paso.
+3. ✅ Resuelve: Siguiente es arriba-izquierda (UL).
+
+[EJERCICIO_03]
+TIPO: Alternancia de Tamaño
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Elementos: Círculo externo y punto central.
+2. Secuencia:
+   - Fig 1: Externo grande, punto pequeño.
+   - Fig 2: Externo pequeño, punto grande.
+   - Fig 3: Externo grande, punto pequeño.
+   - Fig 4: Incógnita.
+3. Lógica: Alterna (A, B, A, B).
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+  <circle cx="70" cy="60" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <circle cx="70" cy="60" r="8" fill="var(--fig-accent)"/>
+  <circle cx="185" cy="60" r="25" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <circle cx="185" cy="60" r="15" fill="var(--fig-accent)"/>
+  <circle cx="300" cy="60" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <circle cx="300" cy="60" r="8" fill="var(--fig-accent)"/>
+  <circle cx="415" cy="60" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="3" stroke-dasharray="5,5"/>
+  <text x="415" y="70" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál opción completa la alternancia?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Externo grande, punto pequeño
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4), svg_circle(70,70,6,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+B) Externo pequeño, punto grande
+   SVG_PY: svg_wrap([svg_circle(70,70,30,stroke="var(--fig-stroke)",sw=4), svg_circle(70,70,12,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+C) Externo grande, punto grande
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4), svg_circle(70,70,12,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+D) Externo pequeño, punto pequeño
+   SVG_PY: svg_wrap([svg_circle(70,70,30,stroke="var(--fig-stroke)",sw=4), svg_circle(70,70,6,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🔁 Identifica el par que se repite: Fig 1 = Fig 3.
+2. ✅ Entonces Fig 2 = Fig 4.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Fig 1 y Fig 3 son iguales.
+2. 📐 Deduce: Es alternancia A, B, A, B.
+3. ✅ Resuelve: Repite Fig 2.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL INTERMEDIO (4-6) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_04]
+TIPO: Movimiento Matricial (2 Variables)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Canvas: Matriz 3x3 de puntos.
+2. Secuencia:
+   - Paso 1: Punto en (0,0).
+   - Paso 2: Punto en (1,1).
+   - Paso 3: Punto en (2,2).
+   - Paso 4: Incógnita.
+3. Lógica DEFINIDA (para que no haya duda): Al llegar a (2,2), reinicia al extremo superior derecho (0,2).
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <circle cx="45.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="75.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="105.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="45.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="75.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="105.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="45.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="75.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="105.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="45.0" cy="30.0" r="12" fill="var(--fig-accent)"/>
+  <circle cx="165.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="195.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="225.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="165.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="195.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="225.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="165.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="195.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="225.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="195.0" cy="60.0" r="12" fill="var(--fig-accent)"/>
+  <circle cx="285.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="315.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="345.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="285.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="315.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="345.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="285.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="315.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="345.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="345.0" cy="90.0" r="12" fill="var(--fig-accent)"/>
+  <circle cx="405.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="435.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="465.0" cy="30.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="405.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="435.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="465.0" cy="60.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="405.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="435.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <circle cx="465.0" cy="90.0" r="5" fill="var(--fig-muted)"/>
+  <text x="435.0" y="70.0" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿En qué posición queda el punto en el paso 4?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Punto en (0,2)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(0,2))
+B) Punto en (0,0)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(0,0))
+C) Punto en (2,0)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(2,0))
+D) Punto en (1,2)
+   SVG_PY: svg_wrap(svg_grid_3x3_with_point(1,2))
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 📍 Sigue la diagonal principal.
+2. 🧠 Cuando se acaba, reinicia a la esquina de arriba-derecha.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Se mueve en diagonal (0,0) → (1,1) → (2,2).
+2. 🔁 Regla de reinicio definida: después de (2,2) pasa a (0,2).
+3. ✅ Resuelve: La opción con punto en (0,2).
+
+[EJERCICIO_05]
+TIPO: Polígonos Progresivos + Cambio de Color
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Variables: Lados ($L$) y color ($C$).
+2. Secuencia:
+   - Fig 1: Triángulo azul.
+   - Fig 2: Cuadrado verde.
+   - Fig 3: Pentágono azul.
+   - Fig 4: Incógnita.
+3. Lógica: $L$ aumenta 1 y $C$ alterna azul, verde.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <polygon points="70.0,25.0 104.64101615137756,85.0 35.35898384862246,85.00000000000001" fill="var(--fig-fill)" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <polygon points="185.0,25.0 225.0,65.0 185.0,105.0 145.0,65.0" fill="var(--fig-accent)" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <polygon points="300.0,25.0 338.04226065180615,52.6393202250021 323.5114100916989,97.36067977499789 276.4885899083011,97.36067977499789 261.95773934819385,52.63932022500211" fill="var(--fig-fill)" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <circle cx="415" cy="65" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="415" y="75" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál figura sigue?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Hexágono verde
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,6,fill="var(--fig-accent)",stroke="var(--fig-stroke)",sw=4)])
+B) Hexágono azul
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,6,fill="var(--fig-fill)",stroke="var(--fig-stroke)",sw=4)])
+C) Heptágono verde
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,7,fill="var(--fig-accent)",stroke="var(--fig-stroke)",sw=4)])
+D) Pentágono verde
+   SVG_PY: svg_wrap([svg_polygon(70,70,45,5,fill="var(--fig-accent)",stroke="var(--fig-stroke)",sw=4)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔢 No te vayas solo por color.
+2. ✅ Forma sube 3,4,5, entonces 6 y el color toca verde.
+
+EXPLICACIÓN_ALUMNO:
+1. 🔢 Lados: 3, 4, 5, sigue 6.
+2. 🎨 Color: azul, verde, azul, sigue verde.
+3. ✅ Resuelve: Hexágono verde.
+
+[EJERCICIO_06]
+TIPO: Sustracción de Partes
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado con cuadrícula interna 2x2.
+2. Secuencia de rellenos (azul):
+   - Fig 1: 4 llenos.
+   - Fig 2: se quita superior derecho.
+   - Fig 3: se quita inferior derecho.
+   - Fig 4: Incógnita.
+3. Lógica: Se elimina en sentido horario por esquinas.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <rect x="30" y="25" width="80" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <rect x="32" y="27" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="72" y="27" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="32" y="67" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="72" y="67" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="145" y="25" width="80" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <rect x="147" y="27" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="147" y="67" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="187" y="67" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="260" y="25" width="80" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <rect x="262" y="27" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="262" y="67" width="36" height="36" fill="var(--fig-fill)"/>
+  <rect x="375" y="25" width="80" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="415" y="75" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál opción muestra el siguiente estado?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Solo superior izquierdo lleno
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(30,30,40,40,fill="var(--fig-fill)")])
+B) Solo superior derecho lleno
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(70,30,40,40,fill="var(--fig-fill)")])
+C) Solo inferior izquierdo lleno
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(30,70,40,40,fill="var(--fig-fill)")])
+D) Dos cuadros del lado izquierdo llenos
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,30,70,110,sw=2), svg_line(30,70,110,70,sw=2),
+                     svg_rect(30,30,40,40,fill="var(--fig-fill)"), svg_rect(30,70,40,40,fill="var(--fig-fill)")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧭 Marca qué esquina se borra cada vez.
+2. 🔄 Va en reloj, entonces se borra la esquina inferior izquierda y queda solo la superior izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Se quita una pieza por paso.
+2. 🔄 Orden: sup der, inf der, inf izq, sup izq.
+3. ✅ Resuelve: Debe quedar solo sup izq.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL AVANZADO (7-10) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_07]
+TIPO: Superposición Booleana (XOR)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Ejemplo guía: Línea horizontal + línea vertical = cruz (+).
+2. Problema: Superponer D + E:
+   - D: Cuadrado sin relleno.
+   - E: "X" interna.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 120">
+  <line x1="30" y1="60" x2="70" y2="60" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <text x="85" y="70" font-size="25" fill="var(--fig-accent)" font-family="Arial">+</text>
+  <line x1="110" y1="30" x2="110" y2="90" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <text x="135" y="70" font-size="25" fill="var(--fig-accent)" font-family="Arial">=</text>
+  <line x1="160" y1="60" x2="200" y2="60" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="180" y1="30" x2="180" y2="90" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="230" y1="10" x2="230" y2="110" stroke="var(--fig-accent)" stroke-width="1" stroke-dasharray="5,5"/>
+  <rect x="260" y="30" width="60" height="60" fill="none" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <text x="335" y="70" font-size="25" fill="var(--fig-accent)" font-family="Arial">+</text>
+  <line x1="360" y1="30" x2="420" y2="90" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <line x1="420" y1="30" x2="360" y2="90" stroke="var(--fig-stroke)" stroke-width="3"/>
+  <text x="445" y="70" font-size="25" fill="var(--fig-accent)" font-family="Arial">=</text>
+  <rect x="470" y="30" width="60" height="60" fill="none" stroke="var(--fig-stroke)" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="500" y="70" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál es el resultado de superponer ambas figuras?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Solo cuadrado
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80)])
+B) Solo "X"
+   SVG_PY: svg_wrap([svg_line(35,35,105,105), svg_line(105,35,35,105)])
+C) Cuadrado con "X" adentro
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(35,35,105,105), svg_line(105,35,35,105)])
+D) Cuadrado con "+"
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(70,35,70,105), svg_line(35,70,105,70)])
+RESPUESTA_CORRECTA (para Antigravity): C
+PISTA_VISUAL:
+1. 🧠 Imagina dos transparencias.
+2. ✅ Si no te dicen que se borra algo, se queda todo.
+
+EXPLICACIÓN_ALUMNO:
+1. ➕ Se suman trazos: no desaparece nada.
+2. ✅ Resuelve: Cuadrado con X.
+
+[EJERCICIO_08]
+TIPO: Rotación Compuesta (Doble Elemento)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Contenedor: Círculo grande fijo.
+2. Elemento 1 (Flecha): gira 45° horario por paso.
+3. Elemento 2 (Punto): gira 90° anti-horario por paso.
+4. Pedir el paso 4.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <circle cx="70" cy="65" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="70" y1="65" x2="70.0" y2="35.0" stroke="var(--fig-accent)" stroke-width="2"/>
+  <polygon points="70.0,35.0 74.0,41.92820323027551 66.0,41.928203230275514" fill="var(--fig-accent)"/>
+  <circle cx="70.0" cy="25.0" r="6" fill="var(--fig-fill)"/>
+  <circle cx="185" cy="65" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="185" y1="65" x2="206.21320343559643" y2="43.78679656440357" stroke="var(--fig-accent)" stroke-width="2"/>
+  <polygon points="206.21320343559643,43.78679656440357 204.14265107477627,51.51420317471612 198.48579682528387,45.85734892522374" fill="var(--fig-accent)"/>
+  <circle cx="145.0" cy="65.0" r="6" fill="var(--fig-fill)"/>
+  <circle cx="300" cy="65" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <line x1="300" y1="65" x2="330.0" y2="65.0" stroke="var(--fig-accent)" stroke-width="2"/>
+  <polygon points="330.0,65.0 323.0717967697245,69.0 323.0717967697245,61.0" fill="var(--fig-accent)"/>
+  <circle cx="300.0" cy="105.0" r="6" fill="var(--fig-fill)"/>
+  <circle cx="415" cy="65" r="40" fill="none" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="415" y="75" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál opción muestra el paso 4?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Flecha a 315° (Sureste) y punto a 0° (Este)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,315,stroke="var(--fig-stroke)",sw=6,fill="var(--fig-fill)"), svg_circle(110,70,8,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+B) Flecha a 315° y punto a 180° (Oeste)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,315,stroke="var(--fig-stroke)",sw=6,fill="var(--fig-fill)"), svg_circle(30,70,8,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+C) Flecha a 0° (Este) y punto a 0° (Este)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,0,stroke="var(--fig-stroke)",sw=6,fill="var(--fig-fill)"), svg_circle(110,70,8,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+D) Flecha a 225° (Suroeste) y punto a 0° (Este)
+   SVG_PY: svg_wrap([svg_circle(70,70,50), svg_arrow(70,70,45,225,stroke="var(--fig-stroke)",sw=6,fill="var(--fig-fill)"), svg_circle(110,70,8,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧩 Separa flecha y punto, no los mezcles.
+2. 🕰️ Flecha: 12, 1:30, 3:00, entonces 4:30. Punto: 12, 9, 6, entonces 3.
+
+EXPLICACIÓN_ALUMNO:
+1. 🏹 Flecha: avanza 45° horario.
+2. ⚫ Punto: avanza 90° anti-horario.
+3. ✅ Resuelve: Flecha Sureste y punto a la derecha.
+
+[EJERCICIO_09]
+TIPO: Serie Numérica en Dominó Visual
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Ficha tipo dominó (rectángulo dividido horizontalmente).
+2. Parte superior: 1, 2, 4, 7 (incrementos +1, +2, +3).
+3. Parte inferior: 6, 6, 5, 5 (por pares).
+4. Incógnita: siguiente ficha.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 120">
+  <rect x="20" y="20" width="50" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2" rx="5"/>
+  <line x1="20" y1="60.0" x2="70" y2="60.0" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="45.0" y="48.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">1</text>
+  <text x="45.0" y="88.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">6</text>
+  <rect x="90" y="20" width="50" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2" rx="5"/>
+  <line x1="90" y1="60.0" x2="140" y2="60.0" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="115.0" y="48.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">2</text>
+  <text x="115.0" y="88.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">6</text>
+  <rect x="160" y="20" width="50" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2" rx="5"/>
+  <line x1="160" y1="60.0" x2="210" y2="60.0" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="185.0" y="48.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">4</text>
+  <text x="185.0" y="88.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">5</text>
+  <rect x="230" y="20" width="50" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2" rx="5"/>
+  <line x1="230" y1="60.0" x2="280" y2="60.0" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="255.0" y="48.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">7</text>
+  <text x="255.0" y="88.0" font-size="20" fill="var(--fig-stroke)" text-anchor="middle" font-family="Arial">5</text>
+  <rect x="300" y="20" width="50" height="80" fill="none" stroke="var(--fig-stroke)" stroke-width="2" rx="5"/>
+  <line x1="300" y1="60.0" x2="350" y2="60.0" stroke="var(--fig-stroke)" stroke-width="2"/>
+  <text x="325.0" y="48.0" font-size="20" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+  <text x="325.0" y="88.0" font-size="20" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál dominó sigue?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) [11 | 4]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"11",size=26), svg_text(70,98,"4",size=26)])
+B) [10 | 4]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"10",size=26), svg_text(70,98,"4",size=26)])
+C) [11 | 5]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"11",size=26), svg_text(70,98,"5",size=26)])
+D) [5 | 4]
+   SVG_PY: svg_wrap([svg_rect(35,25,70,90), svg_line(35,70,105,70), svg_text(70,58,"5",size=26), svg_text(70,98,"4",size=26)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔢 Arriba suma 1, luego 2, luego 3, entonces suma 4.
+2. 🔁 Abajo va por pares: 6,6,5,5, entonces 4.
+
+EXPLICACIÓN_ALUMNO:
+1. Arriba: $1 \to 2 \to 4 \to 7$ con $+1,+2,+3$, sigue $7+4=11$.
+2. Abajo: 6,6,5,5, sigue 4.
+3. ✅ Resuelve: [11 | 4].
+
+[EJERCICIO_10]
+TIPO: Transformación de Textura y Forma
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Forma alterna: círculo, cuadrado, círculo, cuadrado...
+2. Textura: punteado, sólido, sólido, punteado...
+3. Incógnita: Fig 5.
+
+
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: '''
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120">
+  <circle cx="60" cy="60" r="35" fill="none" stroke="var(--fig-muted)" stroke-width="3" stroke-dasharray="5,5"/>
+  <rect x="140" y="25" width="70" height="70" fill="var(--fig-fill)" stroke="var(--fig-stroke)" stroke-width="3" stroke-dasharray="none"/>
+  <circle cx="290" cy="60" r="35" fill="var(--fig-fill)" stroke="var(--fig-stroke)" stroke-width="3" stroke-dasharray="none"/>
+  <rect x="370" y="25" width="70" height="70" fill="none" stroke="var(--fig-muted)" stroke-width="3" stroke-dasharray="5,5"/>
+  <circle cx="520" cy="60" r="35" fill="none" stroke="var(--fig-muted)" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="520" y="70" font-size="30" fill="var(--fig-accent)" text-anchor="middle" font-family="Arial">?</text>
+</svg>
+'''
+PREGUNTA_ECOEMS:
+¿Cuál opción completa el patrón?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Círculo punteado
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4,fill="none",dash="6,6")])
+B) Círculo sólido
+   SVG_PY: svg_wrap([svg_circle(70,70,45,stroke="var(--fig-stroke)",sw=4,fill="var(--fig-fill)")])
+C) Cuadrado punteado
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80,stroke="var(--fig-stroke)",sw=4,fill="none",dash="6,6")])
+D) Triángulo punteado
+   SVG_PY: svg_wrap([svg_polygon(70,75,50,3,fill="none",stroke="var(--fig-stroke)",sw=4,dash="6,6")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧠 Haz dos listas: forma y textura.
+2. ✅ Forma toca círculo, y textura toca punteado.
+
+EXPLICACIÓN_ALUMNO:
+1. Forma: círculo, cuadrado, círculo, cuadrado, sigue círculo.
+2. Textura: punteado, sólido, sólido, punteado, sigue punteado.
+3. ✅ Resuelve: círculo punteado.

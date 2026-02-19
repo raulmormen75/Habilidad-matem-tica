@@ -1,0 +1,423 @@
+################################################################################
+# MANUAL DE GENERACIÓN Y RESOLUCIÓN DE EJERCICIOS ECOEMS 2026 - IFR
+# AUTOR: TU ASESORA TÉCNICA
+# OBJETIVO: Generación procedural para Antigravity y Guía Didáctica
+# TOTAL: 30 Ejercicios (10 Secuencias, 10 Giros, 10 Conteo)
+# PALETA IFR: Azul Profundo (#1C1E5A), Verde Acento (#2CE51E), Blanco (#FFFFFF)
+################################################################################
+
+# ==============================================================================
+# TEMA 1: FIGURAS EN SECUENCIA (Cambios de forma, cantidad y textura)
+# OBJETIVO: Identificar la función f(n) que rige la evolución gráfica.
+# ==============================================================================
+
+# --- NIVEL BÁSICO (1-3) ---
+
+[EJERCICIO_01]
+TIPO: Secuencia Lineal Aditiva
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Canvas: Dividir en 4 secciones horizontales (3 visibles, 1 incógnita).
+2. Elemento Base: Un cuadrado contenedor (Stroke: #1C1E5A, Fill: None).
+3. Iteración:
+   - Cuadro 1: Dibujar 1 línea vertical centrada (Stroke: #2CE51E).
+   - Cuadro 2: Dibujar 2 líneas verticales equidistantes.
+   - Cuadro 3: Dibujar 3 líneas verticales equidistantes.
+   - Cuadro 4: Signo de interrogación "?".
+4. Opciones: A) 2 líneas, B) 3 horizontales, C) 4 verticales, D) 5 verticales.
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: La forma externa (cuadrado) no cambia.
+2. 🔢 Cuenta: En el primer cuadro hay 1 elemento; en el segundo, 2; en el tercero, 3.
+3. 📐 Deduce: La regla es n + 1.
+4. ✅ Resuelve: Sigue el número 4. Busca la opción con 4 líneas verticales.
+
+[EJERCICIO_02]
+TIPO: Rotación de Relleno (Sector Circular)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Elemento Base: Círculo (Stroke: #1C1E5A, Stroke-width: 3px).
+2. División: Dividir el círculo en 4 cuadrantes (ejes X e Y).
+3. Secuencia:
+   - Fig 1: Cuadrante Superior-Derecho relleno (#1C1E5A).
+   - Fig 2: Cuadrante Inferior-Derecho relleno.
+   - Fig 3: Cuadrante Inferior-Izquierdo relleno.
+   - Fig 4: Incógnita.
+4. Lógica: El relleno "viaja" 90° en sentido horario (Clockwise).
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: El círculo está dividido en 4 rebanadas de pastel.
+2. 🔄 Analiza: El color oscuro salta una posición a la derecha (como las manecillas del reloj) en cada paso.
+3. 📐 Deduce: Estaba arriba-derecha -> abajo-derecha -> abajo-izquierda.
+4. ✅ Resuelve: El siguiente salto es arriba-izquierda.
+
+[EJERCICIO_03]
+TIPO: Alternancia de Tamaño
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Elementos: Círculos concéntricos (#1C1E5A) y Puntos centrales (#2CE51E).
+2. Secuencia:
+   - Fig 1: Círculo Grande, Punto Pequeño.
+   - Fig 2: Círculo Pequeño, Punto Grande.
+   - Fig 3: Círculo Grande, Punto Pequeño.
+   - Fig 4: Incógnita.
+3. Lógica: Toggle de radios r_ext y r_int.
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Hay dos elementos, uno externo y uno interno.
+2. ↔️ Compara: Figura 1 y Figura 3 son idénticas.
+3. 📐 Deduce: Es una serie alterna (A, B, A, B...).
+4. ✅ Resuelve: Toca repetir la Figura 2 (Círculo pequeño con punto grande).
+
+# --- NIVEL INTERMEDIO (4-6) ---
+
+[EJERCICIO_04]
+TIPO: Movimiento Matricial (2 Variables)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Canvas: Matriz de 3x3 puntos (Grid).
+2. Elemento: Un punto verde (#2CE51E) que se mueve.
+3. Secuencia:
+   - Paso 1: Punto en (0,0).
+   - Paso 2: Punto en (1,1).
+   - Paso 3: Punto en (2,2).
+   - Paso 4: Incógnita.
+4. Lógica: Movimiento diagonal descendente + Reinicio cíclico.
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: El punto avanza en diagonal hacia abajo y a la derecha.
+2. 📍 Coordenadas: (1,1) -> (2,2) -> (3,3).
+3. 📐 Deduce: Si se acaba la cuadrícula, la lógica de series suele reiniciar o rebotar. Si no hay opción de rebote, busca el inicio de una nueva diagonal o patrón cíclico. (En este caso, asumir reinicio a (0,2) o fin de serie). *Nota: Si la opción muestra reinicio, esa es la correcta.*
+
+[EJERCICIO_05]
+TIPO: Polígonos Progresivos + Cambio de Color
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Secuencia de formas geométricas.
+2. Variables: Número de lados (L) y Color (C).
+3. Iteración:
+   - Fig 1: Triángulo (L=3), Azul (#1C1E5A).
+   - Fig 2: Cuadrado (L=4), Verde (#2CE51E).
+   - Fig 3: Pentágono (L=5), Azul (#1C1E5A).
+   - Fig 4: Incógnita.
+EXPLICACIÓN_ALUMNO:
+1. 🔢 Variable 1 (Forma): 3 lados, 4 lados, 5 lados. Sigue figura de 6 lados (Hexágono).
+2. 🎨 Variable 2 (Color): Azul, Verde, Azul. Sigue Verde.
+3. ✅ Resuelve: Busca un Hexágono Verde. No te conformes solo con la forma.
+
+[EJERCICIO_06]
+TIPO: Sustracción de Partes
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura Base: Un cuadrado dividido en una cuadrícula de 2x2 interna.
+2. Estado Inicial: Los 4 sub-cuadrados están rellenos (#1C1E5A).
+3. Secuencia:
+   - Fig 1: 4 rellenos.
+   - Fig 2: 3 rellenos (se quita el superior derecho).
+   - Fig 3: 2 rellenos (se quita el inferior derecho).
+   - Fig 4: Incógnita.
+4. Lógica: Desaparición en sentido horario.
+EXPLICACIÓN_ALUMNO:
+1. 🧐 Observa: Empezamos con todo lleno y vamos perdiendo piezas.
+2. 🔄 Rastrea: Se pierde primero la esquina de arriba, luego la de abajo (lado derecho).
+3. 📐 Deduce: El patrón de eliminación es sentido horario.
+4. ✅ Resuelve: Toca eliminar el inferior izquierdo. Solo debe quedar el cuadro superior izquierdo lleno.
+
+# --- NIVEL AVANZADO (7-10) ---
+
+[EJERCICIO_07]
+TIPO: Superposición Booleana (XOR)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Formato: A + B = C.
+2. Fig A: Línea horizontal (#1C1E5A).
+3. Fig B: Línea vertical (#1C1E5A).
+4. Fig C: Cruz (+).
+5. Problema:
+   - Fig D: Cuadrado sin relleno.
+   - Fig E: "X" interna.
+   - Incógnita: Resultado de superponer D + E.
+EXPLICACIÓN_ALUMNO:
+1. 🧠 Lógica: Esto es una suma visual.
+2. ➕ Opera: Imagina que imprimes una figura sobre la otra en una transparencia.
+3. ✅ Resuelve: El resultado es un cuadrado con una "X" adentro (como una caja cerrada o un sobre). Ninguna línea desaparece.
+
+[EJERCICIO_08]
+TIPO: Rotación Compuesta (Doble Elemento)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Contenedor: Círculo grande fijo.
+2. Elemento 1 (Flecha): Gira 45° horario por paso.
+3. Elemento 2 (Punto): Gira 90° anti-horario por paso.
+4. Secuencia: Mostrar pasos 1, 2, 3. Pedir 4.
+EXPLICACIÓN_ALUMNO:
+1. 🕵️ Separa: No trates de ver todo junto. Analiza por partes.
+2. 🏹 Flecha: Estaba a las 12, luego 1:30, luego 3:00. Sigue a las 4:30 (Sureste).
+3. ⚫ Punto: Estaba a las 12, luego 9, luego 6. Sigue a las 3:00 (Este).
+4. ✅ Resuelve: Busca la combinación exacta: Flecha Sureste + Punto a la Derecha.
+
+[EJERCICIO_09]
+TIPO: Serie Numérica en Dominó Visual
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Fichas de dominó horizontales divididas a la mitad.
+2. Parte Superior: 1, 2, 4, 7... (Patrón: +1, +2, +3...).
+3. Parte Inferior: 6, 6, 5, 5... (Patrón: repetición pares A, A, B, B...).
+4. Incógnita: La siguiente ficha completa.
+EXPLICACIÓN_ALUMNO:
+1. 🔢 Serie Arriba: Del 1 al 2 va 1; del 2 al 4 van 2; del 4 al 7 van 3. Sigue sumar 4. 7 + 4 = 11 (En dominó lógico, esto puede ser cíclico o representación numérica, usaremos módulo 6 o valor directo si es abstracto). Asumiremos valor directo: 11.
+2. 🔢 Serie Abajo: 6, 6, 5, 5... Sigue 4.
+3. ✅ Resuelve: Ficha [11 | 4].
+
+[EJERCICIO_10]
+TIPO: Transformación de Textura y Forma
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Fig 1: Círculo punteado (Stroke-dasharray).
+2. Fig 2: Cuadrado sólido (#1C1E5A).
+3. Fig 3: Círculo sólido (#1C1E5A).
+4. Fig 4: Cuadrado punteado.
+5. Fig 5: Incógnita.
+EXPLICACIÓN_ALUMNO:
+1. 📊 Tabla de Verdad:
+   - Forma: Círculo, Cuadrado, Círculo, Cuadrado... (Sigue Círculo).
+   - Textura: Punteado, Sólido, Sólido, Punteado... (Patrón simétrico A, B, B, A o reinicio).
+   - Análisis Profundo: Alterna 1 punteada, 2 sólidas, 1 punteada... Sigue Punteada.
+2. ✅ Resuelve: Círculo Punteado.
+
+# ==============================================================================
+# TEMA 2: GIROS DE FIGURAS (Rotación espacial 90° y 180°)
+# OBJETIVO: Habilidad visuoespacial para manipular objetos mentalmente.
+# ==============================================================================
+
+# --- NIVEL BÁSICO (11-13) ---
+
+[EJERCICIO_11]
+TIPO: Rotación 2D Simple (90°)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Letra "L" mayúscula gruesa (Color #1C1E5A).
+2. Instrucción: Girar 90° a la derecha (Sentido Horario).
+3. Opciones: 4 rotaciones distintas.
+EXPLICACIÓN_ALUMNO:
+1. 📍 Ancla: Fíjate en el palito corto de la L. Apunta a la derecha.
+2. 🔄 Gira: Si giras 90° a la derecha, ese palito ahora apuntará hacia abajo.
+3. ✅ Resuelve: Busca la figura que parece una pistola apuntando al suelo.
+
+[EJERCICIO_12]
+TIPO: Rotación 2D (180°)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Triángulo rectángulo con un círculo pegado a la hipotenusa.
+2. Instrucción: Girar 180°.
+EXPLICACIÓN_ALUMNO:
+1. 🧠 Concepto: 180° es poner la figura completamente de cabeza (reflejo central).
+2. 📍 Rastreo: Si el círculo estaba arriba-derecha, ahora debe estar abajo-izquierda.
+3. ✅ Resuelve: La figura debe ser exactamente inversa a la original.
+
+[EJERCICIO_13]
+TIPO: Rotación de Flechas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Grupo de 3 flechas paralelas apuntando al Noreste (45°).
+2. Instrucción: Rotar 90° anti-horario (Izquierda).
+EXPLICACIÓN_ALUMNO:
+1. 🧭 Brújula: Apuntan al Noreste.
+2. 🔄 Gira: Regresa 45° (quedan al Norte) y otros 45° (quedan al Noroeste).
+3. ✅ Resuelve: Las flechas deben apuntar arriba a la izquierda.
+
+# --- NIVEL INTERMEDIO (14-16) ---
+
+[EJERCICIO_14]
+TIPO: Rotación de Patrón Interno
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado dividido en X. Triángulo superior (#2CE51E), resto blanco.
+2. Instrucción: Rotar 90° horario.
+EXPLICACIÓN_ALUMNO:
+1. 📍 Foco: Sigue solo el triángulo verde. Está arriba (Norte).
+2. 🔄 Acción: Al girar 90° derecha, el Norte pasa al Este.
+3. ✅ Resuelve: El triángulo verde debe estar en el lado derecho.
+
+[EJERCICIO_15]
+TIPO: Rotación de Figura Irregular (Tetris)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Pieza "Z" de Tetris. Horizontal.
+2. Instrucción: Rotar 90° anti-horario.
+EXPLICACIÓN_ALUMNO:
+1. 🧠 Visualiza: La pieza está "acostada".
+2. 🔄 Acción: Al girar a la izquierda, se "para".
+3. 📐 Detalle: Fíjate en la "cabeza" de la Z. Si estaba arriba-izquierda, al girar izquierda bajará a izquierda-abajo.
+4. ✅ Resuelve: La Z debe estar vertical.
+
+[EJERCICIO_16]
+TIPO: Giro de Matriz de Símbolos
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Matriz 2x2.
+   - [A  B]
+   - [C  D]
+2. Instrucción: Rotar todo el conjunto 180°.
+EXPLICACIÓN_ALUMNO:
+1. 🔄 Lógica Global: Todo cambia de lugar cruzado.
+2. 📍 Posiciones: La 'A' (arriba-izq) pasa a ser la última (abajo-der). La 'D' pasa al inicio.
+3. ⚠️ Ojo: Las letras también pueden rotar sobre sí mismas dependiendo la instrucción. En ECOEMS usualmente rotan de posición Y de orientación. La 'A' quedaría de cabeza en la esquina opuesta.
+
+# --- NIVEL AVANZADO (17-20) ---
+
+[EJERCICIO_17]
+TIPO: Rotación 3D Isométrica (Bloques)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Generar grid isométrico (30°).
+2. Dibujar estructura: Una "T" 3D acostada en el suelo.
+3. Instrucción: Rotar 90° sobre el eje vertical (Y) hacia la derecha.
+EXPLICACIÓN_ALUMNO:
+1. 🧊 Mentaliza: Tienes una T en el suelo. El palo largo te apunta a ti.
+2. 🔄 Gira: Empujas la estructura para que gire a la derecha.
+3. 📍 Resultado: Ahora el palo largo apunta a tu izquierda. La forma no cambia, solo su orientación en el espacio.
+
+[EJERCICIO_18]
+TIPO: Rotación 3D con Caras Ocultas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cubo.
+   Cara Frontal = Círculo. Cara Superior = Cruz. Cara Derecha = Cuadrado.
+2. Instrucción: Si giramos el cubo hacia adelante (eje X) 90°. ¿Qué se ve?
+EXPLICACIÓN_ALUMNO:
+1. 🔄 Movimiento: Girar "hacia adelante" significa que la cara de arriba se viene al frente.
+2. 📍 Rastreo:
+   - La Cruz (arriba) pasa a estar al Frente.
+   - El Círculo (frente) se va Abajo (oculto).
+   - El Cuadrado (derecha) sigue a la derecha pero rotado (aunque un cuadrado rotado 90° se ve igual).
+3. ✅ Resuelve: Debes ver la Cruz al frente.
+
+[EJERCICIO_19]
+TIPO: Armado Mental (Cubo Desplegado)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Plantilla de cubo en forma de cruz ("T" larga).
+2. Caras: 4 en fila vertical, 2 laterales en el segundo bloque.
+3. Marcas: Cara 1 (superior) = Flecha Arriba. Cara 3 = Flecha Abajo.
+4. Instrucción: Al armar, ¿cómo quedan las flechas?
+EXPLICACIÓN_ALUMNO:
+1. 📏 Regla de Alternos: En una fila de 4, la cara 1 y la 3 son opuestas (nunca se tocan). La 2 y la 4 son opuestas.
+2. 🧊 Conclusión: Si la Cara 1 tiene flecha y la Cara 3 tiene flecha, estarán en lados opuestos del cubo.
+3. ✅ Resuelve: Jamás elijas una opción donde se vean las dos flechas juntas.
+
+[EJERCICIO_20]
+TIPO: Rotación Abstracta de Grupo
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Dos engranajes separados. Uno grande izq, uno chico der.
+2. Instrucción: Rotar el sistema 270° sentido horario.
+EXPLICACIÓN_ALUMNO:
+1. 🧮 Simplifica: 270° horario = 90° anti-horario (izquierda).
+2. 🔄 Acción: Gira todo el papel a la izquierda.
+3. 📍 Posición: El engranaje grande estaba a la izquierda -> pasa abajo. El chico estaba a la derecha -> pasa arriba.
+4. ✅ Resuelve: Engranaje chico arriba del grande.
+
+# ==============================================================================
+# TEMA 3: CONTEO VISUAL (Cubos, caras y formas superpuestas)
+# OBJETIVO: Pensamiento tridimensional y estimación de volúmenes ocultos.
+# ==============================================================================
+
+# --- NIVEL BÁSICO (21-23) ---
+
+[EJERCICIO_21]
+TIPO: Conteo Simple (Pila)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Dibujar isométrico:
+   - Nivel 1 (Suelo): 3 cubos en fila.
+   - Nivel 2: 1 cubo sobre el central del Nivel 1.
+2. Pregunta: Total de cubos.
+EXPLICACIÓN_ALUMNO:
+1. 🏢 Pisos: Cuenta lo que ves y lo que sostiene.
+2. Nivel 1: Ves 3 cubos. (3)
+3. Nivel 2: Ves 1 cubo. Para que ese cubo esté ahí, debe haber uno abajo (ya contado en el paso anterior).
+4. ✅ Suma: 3 + 1 = 4 cubos.
+
+[EJERCICIO_22]
+TIPO: Conteo de Caras Visibles
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Un solo cubo flotando en perspectiva isométrica.
+2. Pregunta: ¿Cuántas caras son visibles?
+EXPLICACIÓN_ALUMNO:
+1. 🧊 Regla de Oro: En una vista isométrica estándar (sin transparencia), el máximo de caras que puedes ver de un cubo al mismo tiempo son 3 (Superior, Frontal, Lateral).
+2. ✅ Resuelve: 3 caras.
+
+[EJERCICIO_23]
+TIPO: Conteo 2D (Triángulos en Figura)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Un cuadrado con ambas diagonales trazadas ("X").
+2. Pregunta: ¿Cuántos triángulos hay en total?
+EXPLICACIÓN_ALUMNO:
+1. 🤏 Pequeños: Los 4 triángulos formados por la X. (4)
+2. 🤝 Compuestos: Junta dos pequeños. La mitad superior es un triángulo, la inferior otro, la izquierda otro, la derecha otro. (+4)
+3. ✅ Suma: 4 + 4 = 8 triángulos.
+
+# --- NIVEL INTERMEDIO (24-26) ---
+
+[EJERCICIO_24]
+TIPO: Conteo con Ocultos (Escalera)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Escalera de 3 peldaños de ancho 2 cubos.
+   - Fila fondo: 3 de altura (2 columnas).
+   - Fila media: 2 de altura (2 columnas).
+   - Fila frente: 1 de altura (2 columnas).
+EXPLICACIÓN_ALUMNO:
+1. 🔢 Por Columnas:
+   - Atrás: 3x2 columnas = 6 cubos.
+   - Medio: 2x2 columnas = 4 cubos.
+   - Frente: 1x2 columnas = 2 cubos.
+2. ✅ Suma: 6 + 4 + 2 = 12 cubos.
+
+[EJERCICIO_25]
+TIPO: Cubos Faltantes
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura Base: Cubo de 3x3x3 (Total 27).
+2. Acción: Eliminar el cubo de la esquina superior derecha del frente.
+3. Pregunta: ¿Cuántos cubos conforman la figura?
+EXPLICACIÓN_ALUMNO:
+1. 🧮 Método de Resta: Es más fácil contar lo que falta que lo que hay.
+2. Total Teórico: 3x3x3 = 27.
+3. Faltantes: Solo 1 (la esquina).
+4. ✅ Resta: 27 - 1 = 26 cubos.
+
+[EJERCICIO_26]
+TIPO: Superficies de Contacto
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Dos cubos (A y B) pegados lateralmente.
+2. Pregunta: ¿Cuántas caras NO son visibles en total (incluyendo las internas)?
+EXPLICACIÓN_ALUMNO:
+1. 🧠 Análisis:
+   - Caras totales teóricas: 6x2 = 12.
+   - Caras pegadas: La cara derecha de A y la izquierda de B están pegadas. Son 2 caras "internas".
+   - Caras apoyadas (suelo): La base de A y la base de B. Son 2 caras.
+2. ✅ Resuelve: Si la pregunta es "¿cuántas caras se tocan entre sí?", la respuesta es 2. Si es "¿cuántas no se ven desde el aire?", sumas las bases = 4. *En ECOEMS usualmente preguntan por las caras en contacto: 2.*
+
+# --- NIVEL AVANZADO (27-30) ---
+
+[EJERCICIO_27]
+TIPO: Conteo de Bloque Hueco/Irregular
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Un muro de 3x3 cubos, pero le falta el cubo central exacto (ventana).
+2. Grosor: 1 solo cubo de profundidad.
+EXPLICACIÓN_ALUMNO:
+1. 🧮 Cálculo:
+   - Matriz completa: 3x3 = 9.
+   - Hueco: 1 en el centro.
+2. ✅ Resuelve: 9 - 1 = 8 cubos.
+
+[EJERCICIO_28]
+TIPO: Conteo 3D Complejo (Columna Oculta)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Una estructura en "L" tridimensional de 3x3, pero con una torre de 4 cubos en la esquina interna (la que no se ve completa).
+2. Vista: Isométrica frontal que tapa la base de la torre.
+EXPLICACIÓN_ALUMNO:
+1. 🕵️ Detective: Tienes que inferir. Si ves que asoma una torre alta por detrás, esa torre tiene que llegar hasta el suelo. No existen los cubos flotantes en estos ejercicios (salvo que se indique).
+2. 📐 Altura: Si la torre asoma 2 cubos por encima de un muro de 2 cubos, la torre mide 4.
+3. ✅ Cuenta: Suma los visibles + los que "sostienen" a los altos.
+
+[EJERCICIO_29]
+TIPO: Cubos Pintados (Teorema del Cubo)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cubo de Rubik 3x3x3.
+2. Condición: "Se sumerge en pintura azul (#1C1E5A)".
+3. Pregunta: ¿Cuántos cubitos pequeños NO tienen ninguna cara pintada?
+EXPLICACIÓN_ALUMNO:
+1. 🧠 Lógica de Capas:
+   - La pintura cubre toda la capa exterior.
+   - Los cubos "vírgenes" son los del núcleo.
+2. 📉 Reducción: Si el cubo es de 3x3x3, quita una capa de arriba, una de abajo, una de cada lado.
+3. 📐 Fórmula: (n - 2)^3.
+4. Sustitución: (3 - 2)^3 = 1^3 = 1.
+5. ✅ Resuelve: Solo 1 cubo (el del centro absoluto) queda sin pintar.
+
+[EJERCICIO_30]
+TIPO: Conteo de Aristas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Pirámide de base cuadrada.
+2. Pregunta: ¿Cuántas aristas (líneas) tiene la figura?
+EXPLICACIÓN_ALUMNO:
+1. 📏 Define Arista: Son las líneas donde se juntan dos caras.
+2. Base: Un cuadrado tiene 4 aristas.
+3. Subida: De cada esquina del cuadrado sale una línea hacia la punta (cúspide). Son otras 4.
+4. ✅ Suma: 4 + 4 = 8 aristas.

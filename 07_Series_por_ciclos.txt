@@ -1,0 +1,669 @@
+================================================================================
+SECCIÓN 7: SERIES POR CICLOS
+Patrón qué se repite cada k pasos
+================================================================================
+
+CONTEO ESPERADO: 13
+CONTEO EXTRAÍDO: 13 (EJERCICIO 1-10 + Reto 1-3)
+
+================================================================================
+
+------------------------------------------------------------
+EJERCICIO 1 (k=3, operaciones)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (6, 11, 22, 18, 23, 46, 42, ___)
+
+A) (47)
+B) (48)
+C) (84)
+D) (89)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término identificando un ciclo de operaciones.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 6, 11, 22, 18, 23, 46, 42 \)
+- Ciclo de k=3 operaciones
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Escribe las operaciones entre términos.
+  \( 6 \to 11 \): \( 6 + 5 = 11 \) ➕
+  \( 11 \to 22 \): \( 11 \times 2 = 22 \) ✖️
+  \( 22 \to 18 \): \( 22 - 4 = 18 \) ➖
+  \( 18 \to 23 \): \( 18 + 5 = 23 \) ➕
+  \( 23 \to 46 \): \( 23 \times 2 = 46 \) ✖️
+  \( 46 \to 42 \): \( 46 - 4 = 42 \) ➖
+- Paso 2: Identifica el ciclo k=3.
+  Ciclo: \( (+5, \times 2, -4) \) se repite.
+- Paso 3: El siguiente pasó del ciclo es \( +5 \).
+  \( 42 + 5 = 47 \)
+
+RESULTADO FINAL ✅
+Opción A) 47
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo de 3 operaciones se repite: \( +5, \times 2, -4, +5, \times 2, -4, +5, \ldots \)
+- Después de \( -4 \), toca \( +5 \).
+
+Por qué las otras opciones NO son correctas:
+- B) 48: Sería sumar 6.
+- C) 84: Sería \( 42 \times 2 \), pero toca sumar.
+- D) 89: No corresponde.
+
+VERIFICACIÓN RÁPIDA 🧪
+Posición en ciclo: 7º pasó, \( 7 \mod 3 = 1 \) → primera operación del ciclo (+5) ✓
+
+ERRORES COMUNES 🚫
+- No detectar el ciclo de 3.
+- Multiplicar cuando toca sumar.
+- Perder la cuenta del ciclo.
+
+------------------------------------------------------------
+EJERCICIO 2 (k=3, diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (7, 9, 15, 14, 16, 22, 21, 23, 29, ___)
+
+A) (27)
+B) (28)
+C) (30)
+D) (31)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término con diferencias cíclicas.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 7, 9, 15, 14, 16, 22, 21, 23, 29 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias.
+  \( 9 - 7 = +2 \)
+  \( 15 - 9 = +6 \)
+  \( 14 - 15 = -1 \)
+  \( 16 - 14 = +2 \)
+  \( 22 - 16 = +6 \)
+  \( 21 - 22 = -1 \)
+  \( 23 - 21 = +2 \)
+  \( 29 - 23 = +6 \)
+- Paso 2: Ciclo k=3: \( (+2, +6, -1) \)
+- Paso 3: Siguiente diferencia: \( -1 \)
+  \( 29 - 1 = 28 \)
+
+RESULTADO FINAL ✅
+Opción B) 28
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo de diferencias \( +2, +6, -1 \) se repite.
+- Después de \( +6 \), toca \( -1 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 27: Sería restar 2.
+- C) 30: Sería sumar 1.
+- D) 31: Sería sumar 2.
+
+VERIFICACIÓN RÁPIDA 🧪
+Diferencias en orden: \( +2, +6, -1, +2, +6, -1, +2, +6, -1 \) ✓
+
+ERRORES COMUNES 🚫
+- No calcular todas las diferencias.
+- Confundir la posición en el ciclo.
+- Restar en vez de sumar o viceversa.
+
+------------------------------------------------------------
+EJERCICIO 3 (k=4, operaciones)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (6, 12, 16, 8, 9, 18, 22, 11, 12, ___)
+
+A) (16)
+B) (20)
+C) (24)
+D) (28)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término con ciclo de 4 operaciones.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 6, 12, 16, 8, 9, 18, 22, 11, 12 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Detecta las operaciones.
+  \( 6 \to 12 \): \( \times 2 \)
+  \( 12 \to 16 \): \( +4 \)
+  \( 16 \to 8 \): \( \div 2 \)
+  \( 8 \to 9 \): \( +1 \)
+  \( 9 \to 18 \): \( \times 2 \)
+  \( 18 \to 22 \): \( +4 \)
+  \( 22 \to 11 \): \( \div 2 \)
+  \( 11 \to 12 \): \( +1 \)
+- Paso 2: Ciclo k=4: \( (\times 2, +4, \div 2, +1) \)
+- Paso 3: Después del 12 (posición 9), toca \( \times 2 \).
+  \( 12 \times 2 = 24 \)
+
+RESULTADO FINAL ✅
+Opción C) 24
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo de 4 operaciones: \( \times 2, +4, \div 2, +1 \).
+- Posición 9 reinicia el ciclo: toca \( \times 2 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 16: Sería \( 12 + 4 \).
+- B) 20: No corresponde.
+- D) 28: No corresponde.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 8 \) operaciones completadas = 2 ciclos completos. Posición 9 = inicio de ciclo 3 ✓
+
+ERRORES COMUNES 🚫
+- Contar mal las posiciones.
+- Dividir cuando toca multiplicar.
+- No identificar el ciclo de 4.
+
+------------------------------------------------------------
+EJERCICIO 4 (k=4, diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (40, 44, 43, 45, 40, 44, 43, 45, 40, ___)
+
+A) (41)
+B) (44)
+C) (45)
+D) (47)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 40, 44, 43, 45, 40, 44, 43, 45, 40 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias.
+  \( 44 - 40 = +4 \)
+  \( 43 - 44 = -1 \)
+  \( 45 - 43 = +2 \)
+  \( 40 - 45 = -5 \)
+  \( 44 - 40 = +4 \)
+  \( 43 - 44 = -1 \)
+  \( 45 - 43 = +2 \)
+  \( 40 - 45 = -5 \)
+- Paso 2: Ciclo k=4: \( (+4, -1, +2, -5) \)
+- Paso 3: Después del 40 (posición 9), toca \( +4 \).
+  \( 40 + 4 = 44 \)
+
+RESULTADO FINAL ✅
+Opción B) 44
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo se repite perfectamente.
+- Después de \( -5 \), se reinicia con \( +4 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 41: Sería sumar 1.
+- C) 45: Sería sumar 5.
+- D) 47: Sería sumar 7.
+
+VERIFICACIÓN RÁPIDA 🧪
+El patrón de términos también se repite: \( 40, 44, 43, 45, 40, 44, 43, 45, 40, 44, \ldots \) ✓
+
+ERRORES COMUNES 🚫
+- No detectar la repetición exacta.
+- Aplicar una diferencia incorrecta.
+- No verificar el ciclo completo.
+
+------------------------------------------------------------
+EJERCICIO 5 (k=5, diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (10, 13, 11, 18, 14, 15, 18, 16, 23, 19, 20, ___)
+
+A) (21)
+B) (22)
+C) (23)
+D) (24)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término con ciclo de 5.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 10, 13, 11, 18, 14, 15, 18, 16, 23, 19, 20 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias.
+  \( +3, -2, +7, -4, +1, +3, -2, +7, -4, +1 \)
+- Paso 2: Ciclo k=5: \( (+3, -2, +7, -4, +1) \)
+- Paso 3: El término 11 es posición 11. \( 11 - 1 = 10 \), \( 10 \mod 5 = 0 \) (fin de ciclo).
+  Se reinicia con \( +3 \).
+  \( 20 + 3 = 23 \)
+
+RESULTADO FINAL ✅
+Opción C) 23
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Después del último \( +1 \) (posición 10 → 11), el ciclo reinicia.
+- Siguiente diferencia: \( +3 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 21: Sería sumar 1.
+- B) 22: Sería sumar 2.
+- D) 24: Sería sumar 4.
+
+VERIFICACIÓN RÁPIDA 🧪
+Diferencias: \( +3, -2, +7, -4, +1, +3, -2, +7, -4, +1, +3 \) ✓
+
+ERRORES COMUNES 🚫
+- Perder la cuenta en ciclos largos.
+- No verificar qué el ciclo es de 5.
+- Aplicar la diferencia incorrecta.
+
+------------------------------------------------------------
+EJERCICIO 6 (k=5, operaciones)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (8, 16, 19, 18, 9, 14, 28, 31, 30, 15, 20, ___)
+
+A) (25)
+B) (35)
+C) (40)
+D) (45)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 8, 16, 19, 18, 9, 14, 28, 31, 30, 15, 20 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Detecta las operaciones.
+  \( 8 \to 16 \): \( \times 2 \)
+  \( 16 \to 19 \): \( +3 \)
+  \( 19 \to 18 \): \( -1 \)
+  \( 18 \to 9 \): \( \div 2 \)
+  \( 9 \to 14 \): \( +5 \)
+  \( 14 \to 28 \): \( \times 2 \)
+  \( 28 \to 31 \): \( +3 \)
+  \( 31 \to 30 \): \( -1 \)
+  \( 30 \to 15 \): \( \div 2 \)
+  \( 15 \to 20 \): \( +5 \)
+- Paso 2: Ciclo k=5: \( (\times 2, +3, -1, \div 2, +5) \)
+- Paso 3: Después de \( +5 \), toca \( \times 2 \).
+  \( 20 \times 2 = 40 \)
+
+RESULTADO FINAL ✅
+Opción C) 40
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo de 5 operaciones se repite perfectamente.
+- Después de \( +5 \), reinicia con \( \times 2 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 25: Sería \( 20 + 5 \).
+- B) 35: No corresponde.
+- D) 45: Sería \( 20 + 25 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+2 ciclos completos + inicio del tercero: \( \times 2 \) ✓
+
+ERRORES COMUNES 🚫
+- No detectar el ciclo de 5.
+- Sumar cuando toca multiplicar.
+- Contar mal las posiciones.
+
+------------------------------------------------------------
+EJERCICIO 7 (k=3, por posiciones)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (4, 3, 1, 6, 6, 4, 8, 9, 9, 10, 12, ___)
+
+A) (13)
+B) (14)
+C) (15)
+D) (16)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término separando por posiciones.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 4, 3, 1, 6, 6, 4, 8, 9, 9, 10, 12 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones k=3.
+  Posiciones 1, 4, 7, 10: \( 4, 6, 8, 10 \) → regla: \( +2 \)
+  Posiciones 2, 5, 8, 11: \( 3, 6, 9, 12 \) → regla: \( +3 \)
+  Posiciones 3, 6, 9, 12: \( 1, 4, 9, ? \) → regla: cuadrados \( 1^2, 2^2, 3^2, 4^2 \)
+- Paso 2: Posición 12 pertenece al grupo 3.
+  Siguiente cuadrado: \( 4^2 = 16 \)
+
+RESULTADO FINAL ✅
+Opción D) 16
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La posición 12 pertenece a la subserie de cuadrados.
+- \( 4^2 = 16 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 13: Sería para otra subserie.
+- B) 14: No corresponde.
+- C) 15: Sería \( 3 \times 5 \), no es la regla.
+
+VERIFICACIÓN RÁPIDA 🧪
+Cuadrados: \( 1, 4, 9, 16 \) ✓
+
+ERRORES COMUNES 🚫
+- No separar por grupos de 3.
+- Confundir cuál subserie toca.
+- No reconocer los cuadrados.
+
+------------------------------------------------------------
+EJERCICIO 8 (k=4, por posiciones)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (2, 10, 1, 7, 5, 20, 4, 6, 8, 30, 9, ___)
+
+A) (4)
+B) (5)
+C) (6)
+D) (8)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 2, 10, 1, 7, 5, 20, 4, 6, 8, 30, 9 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Separa por posiciones k=4.
+  Posiciones 1, 5, 9: \( 2, 5, 8 \) → regla: \( +3 \)
+  Posiciones 2, 6, 10: \( 10, 20, 30 \) → regla: \( +10 \)
+  Posiciones 3, 7, 11: \( 1, 4, 9 \) → regla: cuadrados (1^2, 2^2, 3^2)
+  Posiciones 4, 8, 12: \( 7, 6, ? \) → regla: \( -1 \)
+- Paso 2: Posición 12 pertenece al grupo 4.
+  \( 6 - 1 = 5 \)
+
+RESULTADO FINAL ✅
+Opción B) 5
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- La subserie de posiciones 4, 8, 12 resta 1 cada vez.
+- \( 7 \to 6 \to 5 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 4: Sería restar 2.
+- C) 6: Repetiría el anterior.
+- D) 8: No corresponde.
+
+VERIFICACIÓN RÁPIDA 🧪
+Grupo 4: \( 7, 6, 5 \) (resta 1) ✓
+
+ERRORES COMUNES 🚫
+- No separar en 4 grupos.
+- Confundir las subseries.
+- Aplicar la regla incorrecta.
+
+------------------------------------------------------------
+EJERCICIO 9 (k=6, diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (50, 51, 53, 56, 55, 53, 50, 51, ___)
+
+A) (52)
+B) (53)
+C) (54)
+D) (56)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 50, 51, 53, 56, 55, 53, 50, 51 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias.
+  \( +1, +2, +3, -1, -2, -3, +1 \)
+- Paso 2: Ciclo k=6: \( (+1, +2, +3, -1, -2, -3) \)
+- Paso 3: Después de \( +1 \), toca \( +2 \).
+  \( 51 + 2 = 53 \)
+
+RESULTADO FINAL ✅
+Opción B) 53
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo alterna entre sumas y restas crecientes.
+- Después de \( -3 \) y \( +1 \), sigue \( +2 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 52: Sería sumar 1.
+- C) 54: Sería sumar 3.
+- D) 56: Sería sumar 5.
+
+VERIFICACIÓN RÁPIDA 🧪
+Ciclo: \( +1, +2, +3, -1, -2, -3, +1, +2 \) ✓
+
+ERRORES COMUNES 🚫
+- No detectar el ciclo de 6.
+- Confundir la posición en el ciclo.
+- Sumar en vez de restar o viceversa.
+
+------------------------------------------------------------
+EJERCICIO 10 (k=3, operaciones con bloque fijo)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (3, 5, 9, 18, 20, 24, 48, 50, 54, ___)
+
+A) (56)
+B) (58)
+C) (104)
+D) (108)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 3, 5, 9, 18, 20, 24, 48, 50, 54 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Detecta las operaciones.
+  \( 3 \to 5 \): \( +2 \)
+  \( 5 \to 9 \): \( +4 \)
+  \( 9 \to 18 \): \( \times 2 \)
+  \( 18 \to 20 \): \( +2 \)
+  \( 20 \to 24 \): \( +4 \)
+  \( 24 \to 48 \): \( \times 2 \)
+  \( 48 \to 50 \): \( +2 \)
+  \( 50 \to 54 \): \( +4 \)
+- Paso 2: Ciclo k=3: \( (+2, +4, \times 2) \)
+- Paso 3: Después de \( +4 \), toca \( \times 2 \).
+  \( 54 \times 2 = 108 \)
+
+RESULTADO FINAL ✅
+Opción D) 108
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo es claramente \( +2, +4, \times 2 \).
+- Toca multiplicar.
+
+Por qué las otras opciones NO son correctas:
+- A) 56: Sería \( 54 + 2 \).
+- B) 58: Sería \( 54 + 4 \).
+- C) 104: No corresponde.
+
+VERIFICACIÓN RÁPIDA 🧪
+3 ciclos completos, posición 10 = inicio de ciclo 4 (pero posición 9 ya hizo +4, toca ×2) ✓
+
+ERRORES COMUNES 🚫
+- No detectar el ciclo de 3.
+- Sumar cuando toca multiplicar.
+- Confundir el orden de las operaciones.
+
+================================================================================
+PRÁCTICA EXTRA (Retos sin desarrollo en el original)
+================================================================================
+
+------------------------------------------------------------
+EJERCICIO 11 (k=3, operaciones)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (9, 12, 24, 21, 24, 48, 45, ___)
+
+A) (48)
+B) (49)
+C) (50)
+D) (90)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 9, 12, 24, 21, 24, 48, 45 \)
+- Ciclo de 3 operaciones.
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Detecta el patrón de operaciones.
+  \( 9 + 3 = 12 \)
+  \( 12 \times 2 = 24 \)
+  \( 24 - 3 = 21 \)
+  \( 21 + 3 = 24 \)
+  \( 24 \times 2 = 48 \)
+  \( 48 - 3 = 45 \)
+- Paso 2: Define el ciclo k=3.
+  El patrón es \( (+3, \times 2, -3) \).
+- Paso 3: Aplica al último término.
+  Después de \( -3 \), toca \( +3 \).
+  \( 45 + 3 = 48 \)
+
+RESULTADO FINAL ✅
+Opción A) 48
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo \( +3, \times 2, -3 \) se repite constantemente.
+- \( 45 + 3 = 48 \).
+
+Por qué las otras opciones NO son correctas:
+- B) 49: Sería sumar 4.
+- C) 50: Sería sumar 5.
+- D) 90: Sería multiplicar por 2.
+
+VERIFICACIÓN RÁPIDA 🧪
+Ciclo completo 2 veces, inicia el tercero con suma. ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en lugar de sumar.
+
+------------------------------------------------------------
+EJERCICIO 12 (k=4, diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (5, 9, 3, 4, 8, 12, 6, 7, ___)
+
+A) (10)
+B) (11)
+C) (12)
+D) (14)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término siguiendo el patrón cíclico.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 5, 9, 3, 4, 8, 12, 6, 7 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias.
+  \( 5 \to 9 \) (+4)
+  \( 9 \to 3 \) (-6)
+  \( 3 \to 4 \) (+1)
+  \( 4 \to 8 \) (+4)
+  \( 8 \to 12 \) (+4)
+  \( 12 \to 6 \) (-6)
+  \( 6 \to 7 \) (+1)
+- Paso 2: Define el ciclo k=4.
+  El patrón de diferencias es \( (+4, -6, +1, +4) \).
+  Nota: La diferencia +4 aparece al inicio y al final del ciclo, creando el puente.
+  Patrón simple: \( +4, -6, +1, +4 \).
+- Paso 3: Aplica al último término.
+  La última diferencia fue \( +1 \).
+  Sigue la diferencia \( +4 \).
+  \( 7 + 4 = 11 \)
+
+RESULTADO FINAL ✅
+Opción B) 11
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Sigue el ciclo de diferencias establecido: \( +4, -6, +1, +4 \).
+- Toca sumar 4.
+
+Por qué las otras opciones NO son correctas:
+- A) 10: Sería sumar 3.
+- C) 12: Sería sumar 5.
+- D) 14: No sigue el patrón cíclico.
+
+VERIFICACIÓN RÁPIDA 🧪
+Secuencia de diffs: 4, -6, 1, 4... 4, -6, 1... sigue 4. ✓
+
+ERRORES COMUNES 🚫
+- No detectar el ciclo complejo.
+- Confundir el orden de las diferencias.
+
+------------------------------------------------------------
+EJERCICIO 13 (k=5, diferencias)
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Completa la sucesión: (30, 33, 31, 38, 34, 35, 38, 36, 43, 39, 40, ___)
+
+A) (41)
+B) (42)
+C) (43)
+D) (44)
+
+¿QUÉ TE PIDE? 👀
+Encontrar el siguiente término.
+
+DATOS Y VARIABLES 🧾
+- Términos: \( 30, 33, 31, 38, 34, 35, 38, 36, 43, 39, 40 \)
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Calcula las diferencias.
+  \( +3, -2, +7, -4, +1 \)
+  \( +3, -2, +7, -4, +1 \)
+- Paso 2: Define el ciclo k=5.
+  Patrón: \( (+3, -2, +7, -4, +1) \).
+- Paso 3: Aplica al último término.
+  El ciclo acaba de terminar con \( +1 \) (de 39 a 40).
+  Reinicia con \( +3 \).
+  \( 40 + 3 = 43 \)
+
+RESULTADO FINAL ✅
+Opción C) 43
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- El ciclo de 5 pasos se ha completado dos veces.
+- Corresponde iniciar el tercer ciclo con \( +3 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 41: Sería sumar 1 (repetir el pasò anterior).
+- B) 42: Sería sumar 2.
+- D) 44: Sería sumar 4.
+
+VERIFICACIÓN RÁPIDA 🧪
+Diferencias repiten exactamente el patrón de 5 números. ✓
+
+ERRORES COMUNES 🚫
+- Perder la cuenta en ciclos largos.
+
+================================================================================
+FIN DE SECCIÓN 7: SERIES POR CICLOS
+Total de ejercicios con guía completa: 13
+================================================================================

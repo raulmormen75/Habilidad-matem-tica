@@ -1,0 +1,1306 @@
+[
+    {
+        "id": "visual-series",
+        "title": "3. Figuras en secuencia",
+        "description": "Identificar la lógica de cambio en forma, cantidad o posición.",
+        "exercises": [
+            {
+                "id": "v-ex01",
+                "number": 1,
+                "question": "¿Qué figura completa la secuencia?",
+                "options": [
+                    "2 líneas",
+                    "3 líneas",
+                    "4 líneas",
+                    "5 líneas"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Cada figura agrega una línea vertical. 1, 2, 3, sigue 4.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "linear_lines",
+                    "config": {
+                        "sequence": [
+                            1,
+                            2,
+                            3
+                        ],
+                        "target": 4
+                    }
+                }
+            },
+            {
+                "id": "v-ex02",
+                "number": 2,
+                "question": "¿Qué figura sigue?",
+                "options": [
+                    "(A)",
+                    "(B)",
+                    "(C)",
+                    "(D)"
+                ],
+                "correctAnswer": 0,
+                "explanation": "El cuadrante gira 90° horario.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "quadrant_fill",
+                    "config": {
+                        "sequence": [
+                            0,
+                            1,
+                            2
+                        ],
+                        "target": 3
+                    },
+                    "optionsConfig": [
+                        {
+                            "sequence": [
+                                3
+                            ],
+                            "target": 3
+                        },
+                        {
+                            "sequence": [
+                                0
+                            ],
+                            "target": 0
+                        },
+                        {
+                            "sequence": [
+                                1
+                            ],
+                            "target": 1
+                        },
+                        {
+                            "sequence": [
+                                2
+                            ],
+                            "target": 2
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex03",
+                "number": 3,
+                "question": "¿Qué figura completa la secuencia?",
+                "options": [
+                    "4 líneas",
+                    "5 líneas",
+                    "6 líneas",
+                    "7 líneas"
+                ],
+                "correctAnswer": 1,
+                "explanation": "La secuencia es 2, 3, 4. Sigue 5.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "linear_lines",
+                    "config": {
+                        "sequence": [
+                            2,
+                            3,
+                            4
+                        ],
+                        "target": 5
+                    }
+                }
+            },
+            {
+                "id": "v-ex04",
+                "number": 4,
+                "question": "¿Qué figura sigue?",
+                "options": [
+                    "(A)",
+                    "(B)",
+                    "(C)",
+                    "(D)"
+                ],
+                "correctAnswer": 1,
+                "explanation": "El cuadrante gira anti-horario: 0(NE) -> 3(NW) -> 2(SW). Sigue 1(SE).",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "quadrant_fill",
+                    "config": {
+                        "sequence": [
+                            0,
+                            3,
+                            2
+                        ],
+                        "target": 1
+                    },
+                    "optionsConfig": [
+                        {
+                            "sequence": [
+                                0
+                            ],
+                            "target": 0
+                        },
+                        {
+                            "sequence": [
+                                1
+                            ],
+                            "target": 1
+                        },
+                        {
+                            "sequence": [
+                                2
+                            ],
+                            "target": 2
+                        },
+                        {
+                            "sequence": [
+                                3
+                            ],
+                            "target": 3
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex05",
+                "number": 5,
+                "question": "¿Qué sigue?",
+                "options": [
+                    "6",
+                    "7",
+                    "8",
+                    "9"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Saltan de dos en dos: 2, 4, 6. Sigue 8.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "linear_lines",
+                    "config": {
+                        "sequence": [
+                            2,
+                            4,
+                            6
+                        ],
+                        "target": 8
+                    }
+                }
+            },
+            {
+                "id": "v-ex06",
+                "number": 6,
+                "question": "¿Cuál falta?",
+                "options": [
+                    "(A)",
+                    "(B)",
+                    "(C)",
+                    "(D)"
+                ],
+                "correctAnswer": 3,
+                "explanation": "Secuencia alterna: NE, SW, NE... sigue SW(2).",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "quadrant_fill",
+                    "config": {
+                        "sequence": [
+                            0,
+                            2,
+                            0
+                        ],
+                        "target": 2
+                    },
+                    "optionsConfig": [
+                        {
+                            "sequence": [
+                                3
+                            ],
+                            "target": 3
+                        },
+                        {
+                            "sequence": [
+                                1
+                            ],
+                            "target": 1
+                        },
+                        {
+                            "sequence": [
+                                0
+                            ],
+                            "target": 0
+                        },
+                        {
+                            "sequence": [
+                                2
+                            ],
+                            "target": 2
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex07",
+                "number": 7,
+                "question": "Completa la serie.",
+                "options": [
+                    "3",
+                    "4",
+                    "5",
+                    "1"
+                ],
+                "correctAnswer": 3,
+                "explanation": "Ciclo: 1, 2, 3, 1, 2... sigue 1.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "linear_lines",
+                    "config": {
+                        "sequence": [
+                            1,
+                            2,
+                            3,
+                            1,
+                            2
+                        ],
+                        "target": 3
+                    }
+                }
+            },
+            {
+                "id": "v-ex08",
+                "number": 8,
+                "question": "¿Siguiente paso?",
+                "options": [
+                    "(A)",
+                    "(B)",
+                    "(C)",
+                    "(D)"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Giro horario doble paso: 0 -> 2 -> 0 -> 2.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "quadrant_fill",
+                    "config": {
+                        "sequence": [
+                            0,
+                            2,
+                            0
+                        ],
+                        "target": 2
+                    },
+                    "optionsConfig": [
+                        {
+                            "sequence": [
+                                1
+                            ],
+                            "target": 1
+                        },
+                        {
+                            "sequence": [
+                                3
+                            ],
+                            "target": 3
+                        },
+                        {
+                            "sequence": [
+                                2
+                            ],
+                            "target": 2
+                        },
+                        {
+                            "sequence": [
+                                0
+                            ],
+                            "target": 0
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex09",
+                "number": 9,
+                "question": "¿Cuántas líneas siguen?",
+                "options": [
+                    "5",
+                    "4",
+                    "3",
+                    "2"
+                ],
+                "correctAnswer": 0,
+                "explanation": "Fibonacci visual: 1, 1, 2, 3. Sigue 5.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "linear_lines",
+                    "config": {
+                        "sequence": [
+                            1,
+                            1,
+                            2,
+                            3
+                        ],
+                        "target": 5
+                    }
+                }
+            },
+            {
+                "id": "v-ex10",
+                "number": 10,
+                "question": "Último de la serie.",
+                "options": [
+                    "(A)",
+                    "(B)",
+                    "(C)",
+                    "(D)"
+                ],
+                "correctAnswer": 0,
+                "explanation": "Giro completo anti-horario.",
+                "visualParams": {
+                    "type": "sequence",
+                    "subType": "quadrant_fill",
+                    "config": {
+                        "sequence": [
+                            2,
+                            1,
+                            0
+                        ],
+                        "target": 3
+                    },
+                    "optionsConfig": [
+                        {
+                            "sequence": [
+                                3
+                            ],
+                            "target": 3
+                        },
+                        {
+                            "sequence": [
+                                0
+                            ],
+                            "target": 0
+                        },
+                        {
+                            "sequence": [
+                                1
+                            ],
+                            "target": 1
+                        },
+                        {
+                            "sequence": [
+                                2
+                            ],
+                            "target": 2
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id": "visual-giros",
+        "title": "4. Giros de figuras",
+        "description": "Rotación espacial 90° y 180°.",
+        "exercises": [
+            {
+                "id": "v-ex11",
+                "number": 1,
+                "question": "Girar 90° a la derecha (Horario).",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 1,
+                "explanation": "L original apunta derecha. 90° horario -> Apunta abajo.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "L_shape",
+                        "rotation": 90,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "L_shape",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex12",
+                "number": 2,
+                "question": "Girar 180°.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 2,
+                "explanation": "L original apunta derecha. 180° -> Apunta izquierda.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "L_shape",
+                        "rotation": 180,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "L_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 270
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 0
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex13",
+                "number": 3,
+                "question": "Girar 90° a la izquierda (Anti-horario).",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 3,
+                "explanation": "L apunta derecha. 90° anti-horario -> Apunta arriba.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "L_shape",
+                        "rotation": 90,
+                        "direction": "counter-clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "L_shape",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex14",
+                "number": 4,
+                "question": "Girar T 90° Horario.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 1,
+                "explanation": "T apunta arriba. 90° horario -> Apunta derecha.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "T_shape",
+                        "rotation": 90,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "T_shape",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex15",
+                "number": 5,
+                "question": "Girar T 180°.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 2,
+                "explanation": "T apunta arriba. 180° -> Apunta abajo.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "T_shape",
+                        "rotation": 180,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "T_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 270
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 0
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex16",
+                "number": 6,
+                "question": "Girar Flecha 90° Anti-horario.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 3,
+                "explanation": "Flecha al NE. -90° -> NW.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "arrow",
+                        "rotation": 90,
+                        "direction": "counter-clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "arrow",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex17",
+                "number": 7,
+                "question": "Girar Flecha 180°.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Flecha NE -> SW.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "arrow",
+                        "rotation": 180,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "arrow",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex18",
+                "number": 8,
+                "question": "Girar T 270° Horario.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 3,
+                "explanation": "T Arriba -> 270° -> Izquierda.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "T_shape",
+                        "rotation": 270,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "T_shape",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "T_shape",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex19",
+                "number": 9,
+                "question": "Girar L 270° Anti-horario.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 1,
+                "explanation": "L Derecha. 270° left -> L Abajo.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "L_shape",
+                        "rotation": 270,
+                        "direction": "counter-clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "L_shape",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "L_shape",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "v-ex20",
+                "number": 10,
+                "question": "Girar Flecha 360°.",
+                "options": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "correctAnswer": 0,
+                "explanation": "360° es vuelta completa, queda igual.",
+                "visualParams": {
+                    "type": "rotation",
+                    "config": {
+                        "shape": "arrow",
+                        "rotation": 360,
+                        "direction": "clockwise"
+                    },
+                    "optionsConfig": [
+                        {
+                            "shape": "arrow",
+                            "rotation": 0
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 90
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 180
+                        },
+                        {
+                            "shape": "arrow",
+                            "rotation": 270
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "id": "visual-conteo",
+        "title": "5. Conteo visual",
+        "description": "Pensamiento tridimensional y estimación.",
+        "exercises": [
+            {
+                "id": "v-ex21",
+                "number": 1,
+                "question": "¿Cuántos cubos hay?",
+                "options": [
+                    "3",
+                    "4",
+                    "5",
+                    "6"
+                ],
+                "correctAnswer": 1,
+                "explanation": "3 en la base, 1 arriba.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 1
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex22",
+                "number": 2,
+                "question": "¿Cuántos cubos hay?",
+                "options": [
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "correctAnswer": 1,
+                "explanation": "4 en base cuadrada, 1 arriba.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 1
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex23",
+                "number": 3,
+                "question": "Total de cubos.",
+                "options": [
+                    "3",
+                    "4",
+                    "5",
+                    "6"
+                ],
+                "correctAnswer": 0,
+                "explanation": "Una L acostada de 3 cubos.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex24",
+                "number": 4,
+                "question": "Cuenta los bloques.",
+                "options": [
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Escalera 1-2-3.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 1
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 1
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 2
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex25",
+                "number": 5,
+                "question": "¿Cuántos cubos?",
+                "options": [
+                    "8",
+                    "9",
+                    "10",
+                    "11"
+                ],
+                "correctAnswer": 0,
+                "explanation": "Cubo 2x2x2.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 1
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 1
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 1
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex26",
+                "number": 6,
+                "question": "Total de cubos.",
+                "options": [
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Pirámide pequeña.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 2,
+                                "z": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex27",
+                "number": 7,
+                "question": "¿Cuántos bloques?",
+                "options": [
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ],
+                "correctAnswer": 3,
+                "explanation": "Forma de U.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 2,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 2,
+                                "z": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex28",
+                "number": 8,
+                "question": "Cuenta.",
+                "options": [
+                    "3",
+                    "4",
+                    "5",
+                    "6"
+                ],
+                "correctAnswer": 2,
+                "explanation": "Cruz.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 2,
+                                "z": 0
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex29",
+                "number": 9,
+                "question": "¿Cuántos cubos?",
+                "options": [
+                    "6",
+                    "7",
+                    "8",
+                    "9"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Muro con hueco.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 1
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 1
+                            },
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 2
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 2
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 2
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "id": "v-ex30",
+                "number": 10,
+                "question": "¿Total?",
+                "options": [
+                    "9",
+                    "10",
+                    "11",
+                    "12"
+                ],
+                "correctAnswer": 1,
+                "explanation": "Torre central.",
+                "visualParams": {
+                    "type": "counting",
+                    "config": {
+                        "cubes": [
+                            {
+                                "x": 0,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 0,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 1,
+                                "z": 0
+                            },
+                            {
+                                "x": 0,
+                                "y": 2,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 2,
+                                "z": 0
+                            },
+                            {
+                                "x": 2,
+                                "y": 2,
+                                "z": 0
+                            },
+                            {
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+]

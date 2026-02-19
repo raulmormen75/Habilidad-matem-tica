@@ -1,0 +1,550 @@
+================================================================================
+SECCIÓN 9: PROBLEMAS CON DOS DATOS QUE SE CRUZAN
+Sistemas de ecuaciones: monedas, boletos, edades
+================================================================================
+
+CONTEO ESPERADO: 10
+CONTEO EXTRAÍDO: 10 (EJERCICIO 1-10)
+
+================================================================================
+
+------------------------------------------------------------
+EJERCICIO 1 (monedas) 💰
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En una bolsa hay monedas de (2) y de (5) pesos. En total hay (23) monedas y suman (79) pesos.
+¿Cuántas monedas de (5) pesos hay?
+
+A) (9)
+B) (10)
+C) (11)
+D) (12)
+
+¿QUÉ TE PIDE? 👀
+Cuántas monedas de 5 pesos hay.
+
+DATOS Y VARIABLES 🧾
+- \( x \): monedas de 2 pesos
+- \( y \): monedas de 5 pesos
+- Total monedas: 23
+- Total dinero: 79 pesos
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = monedas de 2 y \( y \) = monedas de 5.
+- Paso 2: Plantea el sistema:
+  \( x + y = 23 \), \( 2x + 5y = 79 \)
+- Paso 3: Sustituye \( x = 23 - y \) en la segunda ecuación y simplifica.
+- Paso 4: Resuelve \( y \) y revisa que \( x \) y \( y \) sean enteros positivos y cumplan ambas condiciones.
+
+🔎 Nota: Al simplificar te queda una ecuación con \( 3y \).
+
+RESULTADO FINAL ✅
+Opción C) 11
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Hay 11 monedas de 5 pesos y 12 de 2 pesos.
+- Total: \( 12 + 11 = 23 \) ✓
+- Dinero: \( 2(12) + 5(11) = 24 + 55 = 79 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 9: Daría \( 14 + 9 = 23 \) pero \( 2(14) + 5(9) = 28 + 45 = 73 \neq 79 \).
+- B) 10: Daría \( 13 + 10 = 23 \) pero \( 2(13) + 5(10) = 26 + 50 = 76 \neq 79 \).
+- D) 12: Daría \( 11 + 12 = 23 \) pero \( 2(11) + 5(12) = 22 + 60 = 82 \neq 79 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 12 + 11 = 23 \) ✓, \( 24 + 55 = 79 \) ✓
+
+ERRORES COMUNES 🚫
+- Plantear mal las ecuaciones.
+- Despejar incorrectamente.
+- Confundir cuál variable es la respuesta.
+
+------------------------------------------------------------
+EJERCICIO 2 (boletos con dato sobrante) 🎟️🗑️
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En un cine, el boleto de adulto cuesta (50) pesos y el de niño cuesta (30) pesos.
+Se vendieron (58) boletos y se recaudaron (2,440) pesos. La sala fue la (7).
+¿Cuántos boletos de adulto se vendieron?
+
+A) (33)
+B) (34)
+C) (35)
+D) (36)
+
+¿QUÉ TE PIDE? 👀
+Cuántos boletos de adulto se vendieron.
+
+DATOS Y VARIABLES 🧾
+- \( x \): boletos de adulto
+- \( y \): boletos de niño
+- Total boletos: 58
+- Total dinero: 2,440 pesos
+- Dato qué sobra: sala 7
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = boletos de adulto, \( y \) = boletos de niño.
+- Paso 2: Plantea:
+  \( x + y = 58 \), \( 50x + 30y = 2440 \)
+- Paso 3: Sustituye \( y = 58 - x \) en la segunda ecuación.
+- Paso 4: Simplifica y despeja \( x \). Verifica que \( x \) y \( y \) sean enteros y cumplan ambas condiciones.
+
+RESULTADO FINAL ✅
+Opción C) 35
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 35 adultos y 23 niños.
+- Total: \( 35 + 23 = 58 \) ✓
+- Dinero: \( 50(35) + 30(23) = 1750 + 690 = 2440 \) ✓
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 35 + 23 = 58 \) ✓, \( 1750 + 690 = 2440 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar el número de sala en los cálculos.
+- Error aritmético en la sustitución.
+- Confundir adultos con niños.
+
+------------------------------------------------------------
+EJERCICIO 3 (vehículos con llantas distintas) 🛞🚙
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En un estacionamiento hay camionetas y autos.
+En total hay (18) vehículos y (84) llantas.
+Si una camioneta tiene (6) llantas y un auto tiene (4) llantas, ¿cuántas camionetas hay?
+
+A) (4)
+B) (5)
+C) (6)
+D) (7)
+
+¿QUÉ TE PIDE? 👀
+Cuántas camionetas hay.
+
+DATOS Y VARIABLES 🧾
+- \( x \): camionetas (6 llantas cada una)
+- \( y \): autos (4 llantas cada uno)
+- Total vehículos: 18
+- Total llantas: 84
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = camionetas, \( y \) = autos.
+- Paso 2: Plantea:
+  \( x + y = 18 \), \( 6x + 4y = 84 \)
+- Paso 3: Simplifica la ecuación de llantas dividiendo entre 2:
+  \( 3x + 2y = 42 \)
+- Paso 4: Sustituye \( y = 18 - x \), simplifica y despeja \( x \).
+- Paso 5: Verifica el resultado sustituyendo en ambas ecuaciones.
+
+🔎 Nota: Después de sustituir, te queda una ecuación con \( x \) porque \( 3x - 2x \) se simplifica.
+
+RESULTADO FINAL ✅
+Opción C) 6
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 6 camionetas y 12 autos.
+- Total: \( 6 + 12 = 18 \) ✓
+- Llantas: \( 6(6) + 4(12) = 36 + 48 = 84 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 4: Daría \( 4(6) + 4(14) = 24 + 56 = 80 \) llantas.
+- B) 5: Daría \( 5(6) + 4(13) = 30 + 52 = 82 \) llantas.
+- D) 7: Daría \( 7(6) + 4(11) = 42 + 44 = 86 \) llantas.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 6 + 12 = 18 \) ✓, \( 36 + 48 = 84 \) ✓
+
+ERRORES COMUNES 🚫
+- No simplificar la ecuación.
+- Confundir el número de llantas de cada tipo.
+- Despejar incorrectamente.
+
+------------------------------------------------------------
+EJERCICIO 4 (dos números: suma y diferencia) 🔢
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+La suma de dos números es (91) y la diferencia es (17) (mayor menos menor).
+¿Cuál es el número menor?
+
+A) (36)
+B) (37)
+C) (38)
+D) (39)
+
+¿QUÉ TE PIDE? 👀
+El número menor.
+
+DATOS Y VARIABLES 🧾
+- \( x \): número mayor
+- \( y \): número menor
+- Suma: 91
+- Diferencia: 17
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = número mayor, \( y \) = número menor.
+- Paso 2: Plantea:
+  \( x + y = 91 \), \( x - y = 17 \)
+- Paso 3: Suma ambas ecuaciones para eliminar \( y \) y obtener \( x \).
+- Paso 4: Sustituye \( x \) en \( x + y = 91 \) para encontrar \( y \).
+- Paso 5: Revisa que \( x - y = 17 \) se cumpla.
+
+🔎 Tip rápido: Cuando tienes suma y diferencia, el mayor es \( \frac{91+17}{2} \) y el menor es \( \frac{91-17}{2} \).
+
+RESULTADO FINAL ✅
+Opción B) 37
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Mayor: 54, Menor: 37.
+- Suma: \( 54 + 37 = 91 \) ✓
+- Diferencia: \( 54 - 37 = 17 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 36: Diferencia sería 19.
+- C) 38: Diferencia sería 15.
+- D) 39: Diferencia sería 13.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 54 + 37 = 91 \) ✓, \( 54 - 37 = 17 \) ✓
+
+ERRORES COMUNES 🚫
+- Confundir cuál es el mayor y cuál el menor.
+- Restar en vez de sumar las ecuaciones.
+- Despejar la variable incorrecta.
+
+------------------------------------------------------------
+EJERCICIO 5 (útiles escolares) 📝
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Un alumno compró cuadernos de (28) pesos y plumas de (12) pesos.
+Compró (18) artículos y pagó (360) pesos.
+¿Cuántos cuadernos compró?
+
+A) (7)
+B) (8)
+C) (9)
+D) (10)
+
+¿QUÉ TE PIDE? 👀
+Cuántos cuadernos compró.
+
+DATOS Y VARIABLES 🧾
+- \( x \): cuadernos (28 pesos)
+- \( y \): plumas (12 pesos)
+- Total artículos: 18
+- Total dinero: 360 pesos
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = cuadernos, \( y \) = plumas.
+- Paso 2: Plantea:
+  \( x + y = 18 \), \( 28x + 12y = 360 \)
+- Paso 3: Sustituye \( y = 18 - x \) en la ecuación del dinero.
+- Paso 4: Simplifica y despeja \( x \).
+- Paso 5: Verifica sustituyendo en ambas ecuaciones.
+
+🔎 Tip extra: Después de sustituir, te queda una ecuación con \( 16x \).
+
+RESULTADO FINAL ✅
+Opción C) 9
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 9 cuadernos y 9 plumas.
+- Total: \( 9 + 9 = 18 \) ✓
+- Dinero: \( 28(9) + 12(9) = 252 + 108 = 360 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 7: Daría \( 28(7) + 12(11) = 196 + 132 = 328 \neq 360 \).
+- B) 8: Daría \( 28(8) + 12(10) = 224 + 120 = 344 \neq 360 \).
+- D) 10: Daría \( 28(10) + 12(8) = 280 + 96 = 376 \neq 360 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 9 + 9 = 18 \) ✓, \( 252 + 108 = 360 \) ✓
+
+ERRORES COMUNES 🚫
+- Error aritmético en la sustitución.
+- Confundir los precios.
+- No verificar la respuesta.
+
+------------------------------------------------------------
+EJERCICIO 6 (mezcla, litros y costo) 🧃💧
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Se mezclan refresco y agua para obtener (15) litros de bebida.
+El refresco cuesta (22) pesos por litro y el agua (8) pesos por litro.
+El costo total es (232) pesos.
+¿Cuántos litros de refresco se usaron?
+
+A) (6)
+B) (7)
+C) (8)
+D) (9)
+
+¿QUÉ TE PIDE? 👀
+Cuántos litros de refresco.
+
+DATOS Y VARIABLES 🧾
+- \( x \): litros de refresco (22 pesos/L)
+- \( y \): litros de agua (8 pesos/L)
+- Total litros: 15
+- Total costo: 232 pesos
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = litros de refresco, \( y \) = litros de agua.
+- Paso 2: Plantea:
+  \( x + y = 15 \), \( 22x + 8y = 232 \)
+- Paso 3: Sustituye \( y = 15 - x \) en la ecuación del costo.
+- Paso 4: Simplifica y despeja \( x \).
+- Paso 5: Verifica que \( x + y = 15 \) y que el costo total coincida.
+
+🔎 Tip corto: Al sustituir, junta los términos en \( x \) y luego pasa constantes al otro lado.
+
+RESULTADO FINAL ✅
+Opción C) 8
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 8 litros de refresco y 7 de agua.
+- Total: \( 8 + 7 = 15 \) ✓
+- Costo: \( 22(8) + 8(7) = 176 + 56 = 232 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 6: Daría \( 22(6) + 8(9) = 132 + 72 = 204 \neq 232 \).
+- B) 7: Daría \( 22(7) + 8(8) = 154 + 64 = 218 \neq 232 \).
+- D) 9: Daría \( 22(9) + 8(6) = 198 + 48 = 246 \neq 232 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 8 + 7 = 15 \) ✓, \( 176 + 56 = 232 \) ✓
+
+ERRORES COMUNES 🚫
+- Confundir los precios.
+- Error aritmético.
+- No verificar la respuesta.
+
+------------------------------------------------------------
+EJERCICIO 7 (edades, cruce con "hace 2 años") 🎂
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Hace (2) años, la edad de Ana era el triple de la edad de su hermano.
+Actualmente, entre los dos suman (36) años.
+¿Cuántos años tiene Ana actualmente?
+
+A) (24)
+B) (25)
+C) (26)
+D) (27)
+
+¿QUÉ TE PIDE? 👀
+La edad actual de Ana.
+
+DATOS Y VARIABLES 🧾
+- \( x \): edad actual de Ana
+- \( y \): edad actual del hermano
+- Suma actual: 36
+- Hace 2 años: Ana = 3 × hermano
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = edad actual de Ana y \( y \) = edad actual del hermano.
+- Paso 2: Suma actual:
+  \( x + y = 36 \)
+- Paso 3: “Hace 2 años” significa restar 2 a cada edad:
+  \( x - 2 = 3(y - 2) \)
+- Paso 4: Desarrolla la ecuación del “triple”, despeja una variable y sustitúyela en la ecuación de la suma.
+- Paso 5: Resuelve y verifica sustituyendo en ambas condiciones.
+
+🔎 Tip extra: Ojo: el ‘triple’ se aplica a la edad del hermano hace 2 años, no a la edad actual.
+
+RESULTADO FINAL ✅
+Opción C) 26
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- Ana: 26 años, Hermano: 10 años.
+- Suma: \( 26 + 10 = 36 \) ✓
+- Hace 2 años: Ana = 24, Hermano = 8, y \( 24 = 3 \times 8 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 24: Hermano: 12, hace 2 años: 22 ≠ 3(10).
+- B) 25: Hermano: 11, hace 2 años: 23 ≠ 3(9).
+- D) 27: Hermano: 9, hace 2 años: 25 ≠ 3(7).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 26 + 10 = 36 \) ✓, \( 24 = 3 \times 8 \) ✓
+
+ERRORES COMUNES 🚫
+- No restar 2 a ambas edades.
+- Plantear mal la relación "triple".
+- Confundir quién es mayor.
+
+------------------------------------------------------------
+EJERCICIO 8 (paquetes, dato extra) 🎴🗑️
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En una papelería venden paquetes de tarjetas y paquetes de stickers.
+Un paquete de tarjetas cuesta (38) pesos y uno de stickers cuesta (22) pesos.
+Se compraron (20) paquetes y se pagó (600) pesos. La compra fue con "tarjeta".
+¿Cuántos paquetes de stickers se compraron?
+
+A) (8)
+B) (9)
+C) (10)
+D) (11)
+
+¿QUÉ TE PIDE? 👀
+Cuántos paquetes de stickers.
+
+DATOS Y VARIABLES 🧾
+- \( x \): paquetes de tarjetas (38 pesos)
+- \( y \): paquetes de stickers (22 pesos)
+- Total paquetes: 20
+- Total dinero: 600 pesos
+- Dato qué sobra: "pago con tarjeta"
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = paquetes de tarjetas, \( y \) = paquetes de stickers.
+- Paso 2: Plantea:
+  \( x + y = 20 \), \( 38x + 22y = 600 \)
+- Paso 3: Sustituye \( x = 20 - y \) en la ecuación del dinero.
+- Paso 4: Simplifica y despeja \( y \).
+- Paso 5: Verifica sustituyendo en ambas ecuaciones.
+
+🔎 Tip corto: Al desarrollar te queda una ecuación con \( -16y \).
+
+RESULTADO FINAL ✅
+Opción C) 10
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 10 paquetes de stickers y 10 de tarjetas.
+- Total: \( 10 + 10 = 20 \) ✓
+- Dinero: \( 38(10) + 22(10) = 380 + 220 = 600 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 8: Daría \( 38(12) + 22(8) = 456 + 176 = 632 \neq 600 \).
+- B) 9: Daría \( 38(11) + 22(9) = 418 + 198 = 616 \neq 600 \).
+- D) 11: Daría \( 38(9) + 22(11) = 342 + 242 = 584 \neq 600 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 10 + 10 = 20 \) ✓, \( 380 + 220 = 600 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar el dato de "tarjeta" en los cálculos.
+- Error aritmético.
+- Confundir tarjetas con stickers.
+
+------------------------------------------------------------
+EJERCICIO 9 (camisas y pantalones con dato sobrante) 👕👖🗑️
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En una tienda, una camisa cuesta (150) pesos y un pantalón cuesta (230) pesos.
+Se compraron (11) prendas y se pagó (2,130) pesos. El ticket dice "Caja 2".
+¿Cuántos pantalones se compraron?
+
+A) (5)
+B) (6)
+C) (7)
+D) (8)
+
+¿QUÉ TE PIDE? 👀
+Cuántos pantalones se compraron.
+
+DATOS Y VARIABLES 🧾
+- \( x \): camisas (150 pesos)
+- \( y \): pantalones (230 pesos)
+- Total prendas: 11
+- Total dinero: 2,130 pesos
+- Dato qué sobra: "Caja 2"
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = camisas y \( y \) = pantalones.
+- Paso 2: Plantea:
+  \( x + y = 11 \), \( 150x + 230y = 2130 \)
+- Paso 3: Sustituye \( x = 11 - y \) en la ecuación del dinero.
+- Paso 4: Simplifica y despeja \( y \).
+- Paso 5: Verifica sustituyendo en ambas ecuaciones.
+
+🔎 Tip corto: Al desarrollar, junta términos en \( y \) y luego pasa 1650 al otro lado.
+
+RESULTADO FINAL ✅
+Opción B) 6
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 6 pantalones y 5 camisas.
+- Total: \( 5 + 6 = 11 \) ✓
+- Dinero: \( 150(5) + 230(6) = 750 + 1380 = 2130 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 5: Daría \( 150(6) + 230(5) = 900 + 1150 = 2050 \neq 2130 \).
+- C) 7: Daría \( 150(4) + 230(7) = 600 + 1610 = 2210 \neq 2130 \).
+- D) 8: Daría \( 150(3) + 230(8) = 450 + 1840 = 2290 \neq 2130 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 5 + 6 = 11 \) ✓, \( 750 + 1380 = 2130 \) ✓
+
+ERRORES COMUNES 🚫
+- Usar "Caja 2" en los cálculos.
+- Error aritmético.
+- Confundir camisas con pantalones.
+
+------------------------------------------------------------
+EJERCICIO 10 (animales y patas) 🐇🐔
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En una granja hay conejos y gallinas. En total hay (27) animales y (74) patas.
+Si cada conejo tiene (4) patas y cada gallina (2) patas, ¿cuántas gallinas hay?
+
+A) (15)
+B) (16)
+C) (17)
+D) (18)
+
+¿QUÉ TE PIDE? 👀
+Cuántas gallinas hay.
+
+DATOS Y VARIABLES 🧾
+- \( x \): conejos (4 patas)
+- \( y \): gallinas (2 patas)
+- Total animales: 27
+- Total patas: 74
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+- Paso 1: Define \( x \) = conejos y \( y \) = gallinas.
+- Paso 2: Plantea:
+  \( x + y = 27 \), \( 4x + 2y = 74 \)
+- Paso 3: Simplifica la segunda ecuación dividiendo entre 2:
+  \( 2x + y = 37 \)
+- Paso 4: Resta la ecuación de animales a la ecuación simplificada para eliminar \( y \) y obtener \( x \).
+- Paso 5: Sustituye \( x \) en \( x + y = 27 \) para encontrar \( y \). Verifica con las patas.
+
+🔎 Tip corto: Si restas \( (2x + y) - (x + y) \), \( y \) desaparece automáticamente.
+
+RESULTADO FINAL ✅
+Opción C) 17
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- 10 conejos y 17 gallinas.
+- Total: \( 10 + 17 = 27 \) ✓
+- Patas: \( 4(10) + 2(17) = 40 + 34 = 74 \) ✓
+
+Por qué las otras opciones NO son correctas:
+- A) 15: Daría \( 4(12) + 2(15) = 48 + 30 = 78 \neq 74 \).
+- B) 16: Daría \( 4(11) + 2(16) = 44 + 32 = 76 \neq 74 \).
+- D) 18: Daría \( 4(9) + 2(18) = 36 + 36 = 72 \neq 74 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 10 + 17 = 27 \) ✓, \( 40 + 34 = 74 \) ✓
+
+ERRORES COMUNES 🚫
+- Confundir el número de patas.
+- Error al restar ecuaciones.
+- Dar la respuesta de conejos en vez de gallinas.
+
+================================================================================
+FIN DE SECCIÓN 9: DOS DATOS CRUZADOS
+Total de ejercicios con guía completa: 10
+================================================================================

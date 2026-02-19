@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+  <rect width="500" height="120" fill="#14143A"/>
+  <rect x="20" y="10" width="100" height="100" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="70.0" y1="20" x2="70.0" y2="100" stroke="#2CE51E" stroke-width="3"/>
+  <rect x="135" y="10" width="100" height="100" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="168.33333333333334" y1="20" x2="168.33333333333334" y2="100" stroke="#2CE51E" stroke-width="3"/>
+  <line x1="201.66666666666669" y1="20" x2="201.66666666666669" y2="100" stroke="#2CE51E" stroke-width="3"/>
+  <rect x="250" y="10" width="100" height="100" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <line x1="275.0" y1="20" x2="275.0" y2="100" stroke="#2CE51E" stroke-width="3"/>
+  <line x1="300.0" y1="20" x2="300.0" y2="100" stroke="#2CE51E" stroke-width="3"/>
+  <line x1="325.0" y1="20" x2="325.0" y2="100" stroke="#2CE51E" stroke-width="3"/>
+  <rect x="365" y="10" width="100" height="100" fill="none" stroke="#1C1E5A" stroke-width="3"/>
+  <text x="415" y="70" font-size="40" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+</svg>

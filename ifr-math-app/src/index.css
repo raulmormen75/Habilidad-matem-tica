@@ -1,0 +1,806 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   IFR DESIGN SYSTEM v2.2
+   Instituto Fernando Ramírez - Habilidad Matemática
+   Figure Visibility + Green IFR Accents
+   ============================================ */
+
+/* ===========================================
+   1. THEME VARIABLES
+   =========================================== */
+
+:root {
+  /* Typography */
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-heading: 'Montserrat', system-ui, -apple-system, sans-serif;
+
+  /* IFR Brand Colors (constants) */
+  --ifr-navy: #1C1E5A;
+  --ifr-navy-dark: #14143A;
+  --ifr-navy-support: #2B2F8F;
+  --ifr-green: #2CE51E;
+  --ifr-green-dark: #22b817;
+}
+
+/* LIGHT THEME (default) */
+[data-theme="light"],
+:root {
+  /* Backgrounds */
+  --bg: #F5F7FA;
+  --bg-secondary: #EDF0F4;
+  --surface: #FFFFFF;
+  --surface-2: #F0F3F8;
+  --surface-hover: #FAFBFC;
+
+  /* Text */
+  --text: #1A1A2E;
+  --text-secondary: #4A5568;
+  --text-muted: #718096;
+
+  /* Borders */
+  --border: #E2E8F0;
+  --border-hover: #CBD5E0;
+
+  /* Accent - Green IFR */
+  --accent: #2CE51E;
+  --accent-soft: rgba(44, 229, 30, 0.12);
+  --accent-hover: rgba(44, 229, 30, 0.18);
+
+  /* Focus */
+  --focus-ring: rgba(44, 229, 30, 0.40);
+
+  /* States */
+  --success: #2CE51E;
+  --success-bg: rgba(44, 229, 30, 0.12);
+  --success-text: #166534;
+  --error: #DC2626;
+  --error-bg: rgba(220, 38, 38, 0.10);
+  --error-text: #991B1B;
+
+  /* Shadow */
+  --shadow-color: rgba(0, 0, 0, 0.08);
+
+  /* Figure Colors (for SVG/Canvas) */
+  --fig-stroke: rgba(20, 20, 58, 0.70);
+  --fig-stroke-strong: #14143A;
+  --fig-fill-muted: rgba(43, 47, 143, 0.12);
+  --fig-fill-strong: rgba(43, 47, 143, 0.28);
+  --fig-accent: #2CE51E;
+  --fig-shadow: rgba(0, 0, 0, 0.12);
+}
+
+/* DARK THEME */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg: #0D0F1A;
+  --bg-secondary: #141729;
+  --surface: #1C1E5A;
+  --surface-2: rgba(255, 255, 255, 0.06);
+  --surface-hover: #2B2F8F;
+
+  /* Text */
+  --text: #F7FAFC;
+  --text-secondary: #CBD5E0;
+  --text-muted: rgba(255, 255, 255, 0.78);
+
+  /* Borders */
+  --border: #2D3A5C;
+  --border-hover: #4A5C8A;
+
+  /* Accent - Green IFR */
+  --accent: #2CE51E;
+  --accent-soft: rgba(44, 229, 30, 0.14);
+  --accent-hover: rgba(44, 229, 30, 0.22);
+
+  /* Focus */
+  --focus-ring: rgba(44, 229, 30, 0.50);
+
+  /* States */
+  --success: #2CE51E;
+  --success-bg: rgba(44, 229, 30, 0.16);
+  --success-text: #6EE7B7;
+  --error: #F87171;
+  --error-bg: rgba(248, 113, 113, 0.16);
+  --error-text: #FCA5A5;
+
+  /* Shadow */
+  --shadow-color: rgba(0, 0, 0, 0.4);
+
+  /* Figure Colors (for SVG/Canvas) - HIGH CONTRAST */
+  --fig-stroke: rgba(255, 255, 255, 0.60);
+  --fig-stroke-strong: rgba(255, 255, 255, 0.85);
+  --fig-fill-muted: rgba(255, 255, 255, 0.10);
+  --fig-fill-strong: rgba(255, 255, 255, 0.18);
+  --fig-accent: #2CE51E;
+  --fig-shadow: rgba(0, 0, 0, 0.35);
+}
+
+/* ===========================================
+   2. BASE RESET & TYPOGRAPHY
+   =========================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background-color: var(--bg);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+  margin: 0;
+}
+
+/* Typography Scale */
+.text-page-title {
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@media (min-width: 640px) {
+  .text-page-title {
+    font-size: 2.5rem;
+  }
+}
+
+.text-card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+@media (min-width: 640px) {
+  .text-card-title {
+    font-size: 1.375rem;
+  }
+}
+
+.text-body {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.text-small {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.text-muted {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===========================================
+   3. LAYOUT CONTAINERS
+   =========================================== */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+/* Topics Grid */
+.topics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .topics-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .topics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ===========================================
+   4. CARD COMPONENT
+   =========================================== */
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 2px 8px var(--shadow-color);
+  transition: all 0.2s ease;
+}
+
+.card-interactive {
+  cursor: pointer;
+}
+
+.card-interactive:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 8px 24px var(--shadow-color);
+  transform: translateY(-3px);
+}
+
+.card-interactive:active {
+  transform: translateY(-1px);
+}
+
+.card-interactive:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+/* ===========================================
+   5. FIGURE PANEL (for visual exercises)
+   =========================================== */
+
+.figure-panel {
+  background-color: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .figure-panel {
+    min-height: 280px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .figure-panel {
+    min-height: 300px;
+  }
+}
+
+.figure-panel svg {
+  max-width: min(520px, 92%);
+  max-height: 240px;
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 6px 14px var(--fig-shadow));
+}
+
+.figure-panel img {
+  max-width: min(520px, 92%);
+  max-height: 240px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* SVG Figure Styling */
+.figure-panel svg path,
+.figure-panel svg circle,
+.figure-panel svg rect,
+.figure-panel svg line,
+.figure-panel svg polygon {
+  stroke: var(--fig-stroke);
+  transition: stroke 0.2s ease, fill 0.2s ease;
+}
+
+.figure-panel svg .fig-stroke-strong {
+  stroke: var(--fig-stroke-strong);
+}
+
+.figure-panel svg .fig-fill-muted {
+  fill: var(--fig-fill-muted);
+}
+
+.figure-panel svg .fig-fill-strong {
+  fill: var(--fig-fill-strong);
+}
+
+.figure-panel svg .fig-accent {
+  stroke: var(--fig-accent);
+  fill: var(--fig-accent);
+}
+
+.figure-panel svg text {
+  fill: var(--fig-stroke-strong);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+/* Increase stroke width in dark mode for visibility */
+[data-theme="dark"] .figure-panel svg path,
+[data-theme="dark"] .figure-panel svg circle,
+[data-theme="dark"] .figure-panel svg rect,
+[data-theme="dark"] .figure-panel svg line {
+  stroke-width: 2.2;
+}
+
+/* ===========================================
+   6. BUTTON COMPONENTS
+   =========================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 15px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-height: 48px;
+  min-width: 48px;
+  text-decoration: none;
+}
+
+.btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Primary Button - IFR Navy with Green accent on hover */
+.btn-primary {
+  background-color: var(--ifr-navy);
+  color: #FFFFFF;
+  border: 2px solid transparent;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--ifr-navy-support);
+  border-color: var(--accent);
+  box-shadow: 0 4px 14px rgba(28, 30, 90, 0.35);
+}
+
+/* Success Button - IFR Green */
+.btn-success {
+  background-color: var(--accent);
+  color: var(--ifr-navy);
+  border: 2px solid transparent;
+}
+
+.btn-success:hover:not(:disabled) {
+  background-color: var(--ifr-green-dark);
+  box-shadow: 0 4px 14px rgba(44, 229, 30, 0.35);
+}
+
+/* Ghost Button */
+.btn-ghost {
+  background-color: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background-color: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+/* Small CTA Button */
+.btn-cta {
+  padding: 8px 16px;
+  font-size: 13px;
+  min-height: 36px;
+  border-radius: 8px;
+  background-color: var(--ifr-navy);
+  color: #FFFFFF;
+  border: 2px solid transparent;
+}
+
+.btn-cta:hover:not(:disabled) {
+  background-color: var(--ifr-navy-support);
+  border-color: var(--accent);
+}
+
+/* Icon Button */
+.btn-icon {
+  padding: 10px;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* ===========================================
+   7. BADGE COMPONENT
+   =========================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 100px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-default {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.badge-success {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+}
+
+/* Accent badge with green dot */
+.badge-accent {
+  background-color: rgba(43, 47, 143, 0.12);
+  color: var(--ifr-navy-support);
+  border: 1px solid rgba(44, 229, 30, 0.3);
+}
+
+.badge-accent::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+[data-theme="dark"] .badge-accent {
+  background-color: rgba(122, 127, 223, 0.2);
+  color: #A0A5E8;
+  border-color: rgba(44, 229, 30, 0.4);
+}
+
+/* ===========================================
+   8. PROGRESS BAR
+   =========================================== */
+
+.progress-bar {
+  height: 6px;
+  background-color: var(--bg-secondary);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--ifr-green-dark), var(--accent));
+  border-radius: 100px;
+  transition: width 0.4s ease;
+}
+
+/* ===========================================
+   9. OPTION BUTTON (Exercise)
+   =========================================== */
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 60px;
+  padding: 14px 16px;
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--border-hover);
+  background-color: var(--surface-hover);
+  transform: translateY(-1px);
+}
+
+.option-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+/* Selected state - Green accent */
+.option-btn.selected {
+  border-color: var(--accent);
+  background-color: var(--accent-soft);
+}
+
+.option-btn.selected .option-letter {
+  background-color: var(--accent);
+  color: var(--ifr-navy);
+}
+
+/* Correct state */
+.option-btn.correct {
+  border-color: var(--success);
+  background-color: var(--success-bg);
+}
+
+.option-btn.correct .option-letter {
+  background-color: var(--success);
+  color: var(--ifr-navy);
+}
+
+/* Incorrect state */
+.option-btn.incorrect {
+  border-color: var(--error);
+  background-color: var(--error-bg);
+}
+
+.option-btn.incorrect .option-letter {
+  background-color: var(--error);
+  color: #FFFFFF;
+}
+
+.option-btn:disabled {
+  cursor: default;
+  transform: none;
+}
+
+.option-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 14px;
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.option-text {
+  flex: 1;
+  font-size: 16px;
+  color: var(--text);
+}
+
+/* ===========================================
+   10. NAVBAR
+   =========================================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--ifr-navy);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+@media (min-width: 640px) {
+  .navbar-content {
+    height: 72px;
+  }
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+.navbar-logo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  object-fit: cover;
+}
+
+@media (min-width: 640px) {
+  .navbar-logo img {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.navbar-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+@media (min-width: 640px) {
+  .navbar-title {
+    font-size: 18px;
+  }
+}
+
+.navbar-subtitle {
+  font-size: 12px;
+  color: var(--ifr-green);
+  font-weight: 500;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 14px;
+  min-height: 44px;
+  min-width: 44px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 10px;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navbar-btn:hover {
+  background-color: var(--accent-soft);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.navbar-btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+/* ===========================================
+   11. MATRIX GRID
+   =========================================== */
+
+.matrix-grid {
+  display: inline-grid;
+  border: 2px solid var(--fig-stroke);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.matrix-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 18px;
+  color: var(--text);
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.matrix-cell.highlight {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  border-color: var(--accent);
+}
+
+/* ===========================================
+   12. SCROLLBAR
+   =========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* ===========================================
+   13. REDUCED MOTION
+   =========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ===========================================
+   14. UTILITY CLASSES
+   =========================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

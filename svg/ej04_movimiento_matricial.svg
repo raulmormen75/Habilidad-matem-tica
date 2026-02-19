@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <rect width="500" height="130" fill="#14143A"/>
+  <circle cx="45.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="75.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="105.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="45.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="75.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="105.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="45.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="75.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="105.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="45.0" cy="30.0" r="12" fill="#2CE51E"/>
+  <circle cx="165.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="195.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="225.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="165.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="195.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="225.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="165.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="195.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="225.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="195.0" cy="60.0" r="12" fill="#2CE51E"/>
+  <circle cx="285.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="315.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="345.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="285.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="315.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="345.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="285.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="315.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="345.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="345.0" cy="90.0" r="12" fill="#2CE51E"/>
+  <circle cx="405.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="435.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="465.0" cy="30.0" r="5" fill="#1C1E5A"/>
+  <circle cx="405.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="435.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="465.0" cy="60.0" r="5" fill="#1C1E5A"/>
+  <circle cx="405.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="435.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <circle cx="465.0" cy="90.0" r="5" fill="#1C1E5A"/>
+  <text x="435.0" y="70.0" font-size="30" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+</svg>

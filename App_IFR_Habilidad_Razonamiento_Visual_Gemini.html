@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Desafío lógico IFR</title>
+    <style>
+        :root {
+            --bg-dark: #0F0C21;
+            --bg-card: #1D184B;
+            --primary-blue: #0E1F67;
+            --accent-green: #1AED00;
+            --text-white: #FFFFFF;
+            --text-gray: #F4F6FC;
+        }
+
+        * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; user-select: none; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-dark);
+            background-image: radial-gradient(circle at 50% 0%, #1D184B 0%, #0F0C21 80%);
+            color: var(--text-white);
+            margin: 0; padding: 0;
+            min-height: 100vh;
+            display: flex; flex-direction: column; align-items: center;
+            overscroll-behavior-y: none;
+        }
+
+        header {
+            width: 100%; padding: 15px; text-align: center;
+            border-bottom: 3px solid var(--primary-blue);
+            background: rgba(14, 31, 103, 0.95);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+            position: sticky; top: 0; z-index: 100;
+        }
+
+        .subtitle { color: var(--accent-green); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 800; margin-bottom: 5px; }
+        h1 { margin: 0; font-size: 1.3rem; font-weight: 600; }
+
+        .game-container {
+            width: 95%; max-width: 800px;
+            background-color: rgba(29, 24, 75, 0.6);
+            backdrop-filter: blur(10px);
+            border-radius: 16px; padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255,255,255,0.1);
+            margin: 20px 0 40px 0;
+        }
+
+        .progress-bar-bg { width: 100%; height: 6px; background: rgba(255,255,255,0.1); border-radius: 3px; margin-bottom: 15px; overflow: hidden; }
+        .progress-bar-fill { height: 100%; background: var(--accent-green); width: 0%; transition: width 0.4s ease; box-shadow: 0 0 10px var(--accent-green); }
+
+        .question-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
+        .q-num { color: var(--accent-green); font-weight: bold; font-size: 1rem; }
+        .q-inst { font-size: 0.9rem; color: var(--text-gray); }
+
+        .sequence-area {
+            display: flex; justify-content: center; align-items: center;
+            gap: 10px; margin-bottom: 25px; flex-wrap: wrap;
+        }
+
+        .card {
+            background: #fff; border-radius: 10px;
+            width: 80px; height: 80px;
+            display: flex; justify-content: center; align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3); position: relative;
+        }
+        @media(min-width: 600px) { .card { width: 120px; height: 120px; } }
+
+        .card.unknown { background: rgba(255,255,255,0.05); border: 2px dashed var(--accent-green); color: var(--accent-green); font-size: 2rem; }
+        .arrow { color: rgba(255,255,255,0.3); font-size: 1.2rem; font-weight: bold; }
+
+        .options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+        @media(min-width: 700px) { .options-grid { grid-template-columns: repeat(4, 1fr); } }
+
+        .opt-btn {
+            background: #fff; border: 3px solid transparent; border-radius: 12px; height: 100px;
+            cursor: pointer; transition: transform 0.1s; display: flex; justify-content: center; align-items: center;
+            touch-action: manipulation;
+        }
+        .opt-btn:active { transform: scale(0.96); }
+        .opt-btn.selected { border-color: var(--accent-green); box-shadow: 0 0 15px rgba(26,237,0,0.4); transform: scale(1.02); }
+        .opt-btn.correct { background: #d4ffd4; border-color: #00cc00; }
+        .opt-btn.incorrect { background: #ffd4d4; border-color: #cc0000; opacity: 0.7; }
+
+        .feedback {
+            display: none; padding: 15px; border-radius: 8px;
+            background: rgba(14, 31, 103, 0.9); border-left: 4px solid var(--accent-green);
+            margin-top: 20px; animation: fadeIn 0.3s;
+        }
+        .feedback.error { border-color: #ff4444; background: rgba(60, 10, 10, 0.8); }
+        .fb-title { font-weight: bold; font-size: 1.1rem; margin-bottom: 5px; color: var(--accent-green); }
+        .feedback.error .fb-title { color: #ff4444; }
+        .fb-text { font-size: 0.95rem; line-height: 1.4; }
+
+        .btn {
+            background: var(--accent-green); color: var(--primary-blue); border: none;
+            padding: 14px 20px; border-radius: 50px; font-weight: 800; text-transform: uppercase;
+            cursor: pointer; width: 100%; font-size: 1rem; margin-top: 10px;
+            transition: 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.3); touch-action: manipulation;
+        }
+        .btn:active { transform: translateY(2px); }
+        .btn:disabled { background: #555; color: #888; cursor: default; box-shadow: none; transform: none; }
+        .btn-retry { background: transparent; border: 2px solid #ff4444; color: #ff4444; box-shadow: none; }
+        
+        svg { width: 85%; height: 85%; pointer-events: none; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="subtitle">Instituto Fernando Ramírez</div>
+    <h1>Razonamiento lógico visual</h1>
+</header>
+
+<div class="game-container" id="game">
+    <div class="progress-bar-bg"><div class="progress-bar-fill" id="progress"></div></div>
+    
+    <div class="question-header">
+        <span class="q-num" id="q-idx">Ejercicio 1</span>
+        <span class="q-inst">Selecciona la respuesta</span>
+    </div>
+
+    <div class="sequence-area" id="seq-area"></div>
+    <div class="options-grid" id="opt-area"></div>
+
+    <button class="btn" id="check-btn" onclick="checkAnswer()">Verificar respuesta</button>
+
+    <div class="feedback" id="fb-success">
+        <div class="fb-title">✓ ¡Correcto!</div>
+        <div id="fb-text" class="fb-text"></div>
+        <button class="btn" onclick="nextQ()">Siguiente</button>
+    </div>
+
+    <div class="feedback error" id="fb-error">
+        <div class="fb-title">✕ Incorrecto</div>
+        <div class="fb-text">La lógica no corresponde. Inténtalo de nuevo.</div>
+        <button class="btn btn-retry" onclick="retryQ()">Reintentar</button>
+    </div>
+</div>
+
+<div class="game-container" id="results" style="display:none; text-align:center;">
+    <div style="font-size:4rem; color:var(--accent-green); margin-bottom:20px;">★</div>
+    <h2>¡Serie completada!</h2>
+    <p>Has finalizado todos los ejercicios.</p>
+    <div id="final-score" style="font-size:2rem; font-weight:bold; margin:20px 0;"></div>
+    <button class="btn" onclick="location.reload()">Reiniciar</button>
+</div>
+
+<script>
+    // --- MOTOR GRÁFICO ---
+    const SVG = {
+        grid3x3: () => `
+            <line x1="33.33" y1="5" x2="33.33" y2="95" stroke="#ddd" stroke-width="1" />
+            <line x1="66.66" y1="5" x2="66.66" y2="95" stroke="#ddd" stroke-width="1" />
+            <line x1="5" y1="33.33" x2="95" y2="33.33" stroke="#ddd" stroke-width="1" />
+            <line x1="5" y1="66.66" x2="95" y2="66.66" stroke="#ddd" stroke-width="1" />
+            <rect x="5" y="5" width="90" height="90" fill="none" stroke="#ddd" stroke-width="2"/>
+        `,
+        itemInGrid: (col, row, type, color) => {
+            const cellSize = 30; const startX = 5; const startY = 5;
+            const cx = startX + (col * cellSize) + (cellSize / 2);
+            const cy = startY + (row * cellSize) + (cellSize / 2);
+            if(type === 'rect') { const size = 18; return `<rect x="${cx - size/2}" y="${cy - size/2}" width="${size}" height="${size}" fill="${color}" stroke="black" stroke-width="1"/>`; }
+            else if (type === 'circle') { const r = 9; return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${color}" stroke="black" stroke-width="1"/>`; }
+            return "";
+        },
+        rect: (x,y,w,h, f="black") => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="black" stroke-width="1"/>`,
+        circle: (cx,cy,r, f="black") => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${f}" stroke="black" stroke-width="1"/>`,
+        dominoVisual: (top, bot) => {
+            const d = (c, off) => {
+                let s = ""; const r = 4;
+                const pos = {1:[[25,25]], 2:[[25,15],[25,35]], 4:[[15,15],[35,15],[15,35],[35,35]], 5:[[15,15],[35,15],[15,35],[35,35],[25,25]], 6:[[15,12],[35,12],[15,25],[35,25],[15,38],[35,38]], 8:[[15,10],[35,10],[15,20],[35,20],[15,30],[35,30],[15,40],[35,40]], 7:[[15,10],[35,10],[15,20],[35,20],[15,30],[35,30],[25,40]]};
+                if(pos[c]) pos[c].forEach(p => s += `<circle cx="${p[0]}" cy="${p[1]+off}" r="${r}" fill="black"/>`);
+                return s;
+            };
+            return `<g transform="translate(25,20) scale(0.6)"><rect x="0" y="0" width="50" height="100" fill="white" stroke="black" stroke-width="2" rx="5"/><line x1="0" y1="50" x2="50" y2="50" stroke="black" stroke-width="2"/>${d(top,0)}${d(bot,50)}</g>`;
+        },
+        isoCube: (x, y, s, cT="white", cL="white", cR="white") => {
+            const h = s * 0.866; const p = [[x,y],[x,y-s],[x+h,y-s/2],[x+h,y+s/2],[x,y+s],[x-h,y+s/2],[x-h,y-s/2]];
+            return `<path d="M${p[0]} L${p[6]} L${p[1]} L${p[2]} Z" fill="${cT}" stroke="black" stroke-width="1" stroke-linejoin="round"/><path d="M${p[0]} L${p[6]} L${p[5]} L${p[4]} Z" fill="${cL}" stroke="black" stroke-width="1" stroke-linejoin="round"/><path d="M${p[0]} L${p[2]} L${p[3]} L${p[4]} Z" fill="${cR}" stroke="black" stroke-width="1" stroke-linejoin="round"/>`;
+        },
+        pyramid: (levels) => {
+            let svgContent = "";
+            const s = 14; 
+            const startY = 15;
+            const centerX = 50;
+            for (let r = 0; r < levels; r++) {
+                const count = r + 1;
+                const rowWidth = count * s;
+                let currentX = centerX - (rowWidth / 2) + (s/2);
+                const currentY = startY + (r * s * 0.9);
+                for (let c = 0; c < count; c++) {
+                    svgContent += SVG.isoCube(currentX, currentY, s, "white", "#eee", "#ccc");
+                    currentX += s;
+                }
+            }
+            return `<g transform="translate(0, 10)">${svgContent}</g>`;
+        },
+        clock: (cx, cy, r, aH, aM) => {
+            const rH = (aH-90)*(Math.PI/180); const rM = (aM-90)*(Math.PI/180);
+            return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="white" stroke="black" stroke-width="2"/><line x1="${cx}" y1="${cy}" x2="${cx+r*0.5*Math.cos(rH)}" y2="${cy+r*0.5*Math.sin(rH)}" stroke="black" stroke-width="4" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${cx+r*0.8*Math.cos(rM)}" y2="${cy+r*0.8*Math.sin(rM)}" stroke="red" stroke-width="2" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="3" fill="black"/><line x1="${cx}" y1="${cy-r}" x2="${cx}" y2="${cy-r+5}" stroke="black"/><line x1="${cx+r}" y1="${cy}" x2="${cx+r-5}" y2="${cy}" stroke="black"/><line x1="${cx}" y1="${cy+r}" x2="${cx}" y2="${cy+r-5}" stroke="black"/><line x1="${cx-r}" y1="${cy}" x2="${cx-r+5}" y2="${cy}" stroke="black"/>`;
+        },
+        geoShape: (angT, angL) => {
+            const base = SVG.rect(5,5,90,90,"none") + SVG.circle(50,50,42,"none");
+            const rad = 42; const rT = (angT-90) * (Math.PI/180);
+            const x1 = 50 + rad * Math.cos(rT); const y1 = 50 + rad * Math.sin(rT);
+            const x2 = 50 + rad * Math.cos(rT + 2*Math.PI/3); const y2 = 50 + rad * Math.sin(rT + 2*Math.PI/3);
+            const x3 = 50 + rad * Math.cos(rT + 4*Math.PI/3); const y3 = 50 + rad * Math.sin(rT + 4*Math.PI/3);
+            const triangle = `<polygon points="${x1},${y1} ${x2},${y2} ${x3},${y3}" fill="none" stroke="black" stroke-width="2"/>`;
+            const rL = (angL) * (Math.PI/180); const len = 90;
+            const lx1 = 50 + (len/2) * Math.cos(rL); const ly1 = 50 + (len/2) * Math.sin(rL);
+            const lx2 = 50 - (len/2) * Math.cos(rL); const ly2 = 50 - (len/2) * Math.sin(rL);
+            const line = `<line x1="${lx1}" y1="${ly1}" x2="${lx2}" y2="${ly2}" stroke="black" stroke-width="3"/>`;
+            return base + triangle + line;
+        },
+        // CORRECCIÓN: Triángulo numérico espaciado
+        numTriangle: (top, bl, br, center) => {
+            // Triángulo un poco más pequeño para dejar margen
+            const poly = `<polygon points="50,20 20,80 80,80" fill="none" stroke="black" stroke-width="2"/>`;
+            
+            // Número superior: Encima del vértice (y=12)
+            const tTop = `<text x="50" y="12" text-anchor="middle" font-size="14" font-weight="bold" fill="black">${top}</text>`;
+            
+            // Número Inf-Izq: A la izquierda del vértice (x=12)
+            const tBL = `<text x="12" y="85" text-anchor="end" font-size="14" font-weight="bold" fill="black">${bl}</text>`;
+            
+            // Número Inf-Der: A la derecha del vértice (x=88)
+            const tBR = `<text x="88" y="85" text-anchor="start" font-size="14" font-weight="bold" fill="black">${br}</text>`;
+            
+            // Centro
+            const tC = `<text x="50" y="60" text-anchor="middle" font-size="18" font-weight="bold" fill="black">${center}</text>`;
+            
+            return poly + tTop + tBL + tBR + tC;
+        }
+    };
+
+    // --- DATA ---
+    const exercises = [
+        { seq: [() => SVG.rect(45,10,10,80,"black"), () => SVG.rect(35,10,10,80,"black")+SVG.rect(55,10,10,80,"black"), () => SVG.rect(25,10,10,80,"black")+SVG.rect(45,10,10,80,"black")+SVG.rect(65,10,10,80,"black")], opts: [() => SVG.rect(35,10,10,80,"black")+SVG.rect(55,10,10,80,"black"), () => SVG.rect(15,10,10,80,"black")+SVG.rect(35,10,10,80,"black")+SVG.rect(55,10,10,80,"black")+SVG.rect(75,10,10,80,"black"), () => SVG.rect(45,10,10,80,"black"), () => `<g transform="scale(0.8) translate(10,10)">`+SVG.rect(5,10,10,80,"black")+SVG.rect(25,10,10,80,"black")+SVG.rect(45,10,10,80,"black")+SVG.rect(65,10,10,80,"black")+SVG.rect(85,10,10,80,"black")+`</g>`], correct: 1, explanation: "<b>Serie aritmética simple:</b><br>1 barra → 2 barras → 3 barras.<br>Siguen <b>4 barras</b>." },
+        { seq: [() => SVG.rect(5,5,90,90,"none")+SVG.circle(20,20,10,"black"), () => SVG.rect(5,5,90,90,"none")+SVG.circle(80,20,10,"black"), () => SVG.rect(5,5,90,90,"none")+SVG.circle(80,80,10,"black")], opts: [() => SVG.rect(5,5,90,90,"none")+SVG.circle(20,80,10,"black"), () => SVG.rect(5,5,90,90,"none")+SVG.circle(20,20,10,"black"), () => SVG.rect(5,5,90,90,"none")+SVG.circle(50,50,10,"black"), () => SVG.rect(5,5,90,90,"none")+SVG.circle(80,20,10,"black")], correct: 0, explanation: "<b>Rotación horaria:</b><br>Arriba-Izq → Arriba-Der → Abajo-Der.<br>Sigue <b>Abajo-Izquierda</b>." },
+        { seq: [() => SVG.rect(10,10,80,80,"none")+`<polygon points="50,10 10,90 90,90" fill="none" stroke="black" stroke-width="2"/>`, () => `<polygon points="50,5 95,35 80,95 20,95 5,35" fill="none" stroke="black" stroke-width="2"/>`+SVG.rect(30,30,40,40,"none"), () => `<polygon points="30,5 70,5 90,50 70,95 30,95 10,50" fill="none" stroke="black" stroke-width="2"/>`+`<polygon points="50,25 75,45 65,75 35,75 25,45" fill="none" stroke="black" stroke-width="2"/>`], opts: [() => `<polygon points="50,5 85,20 95,60 75,95 25,95 5,60 15,20" fill="none" stroke="black" stroke-width="2"/>`+`<polygon points="35,25 65,25 80,50 65,75 35,75 20,50" fill="none" stroke="black" stroke-width="2"/>`, () => `<polygon points="30,5 70,5 90,50 70,95 30,95 10,50" fill="none" stroke="black" stroke-width="2"/>`+`<polygon points="50,25 75,45 65,75 35,75 25,45" fill="none" stroke="black" stroke-width="2"/>`, () => SVG.circle(50,50,45,"none")+`<polygon points="50,10 10,90 90,90" fill="none" stroke="black" stroke-width="2"/>`, () => SVG.rect(10,10,80,80,"none")], correct: 0, explanation: "<b>Serie anidada:</b><br>Externa: Cuadrado(4) → Pentágono(5) → Hexágono(6) → <b>Heptágono(7)</b>.<br>Interna: Triángulo(3) → Cuadrado(4) → Pentágono(5) → <b>Hexágono(6)</b>." },
+        { seq: [() => SVG.rect(5,5,90,90,"white")+`<path d="M50 10 L80 50 L50 90 L20 50 Z" fill="black"/>`, () => SVG.rect(5,5,90,90,"white")+`<path d="M25 10 L45 50 L25 90 L5 50 Z" fill="black"/>`+`<path d="M75 10 L95 50 L75 90 L55 50 Z" fill="black"/>`, () => SVG.rect(5,5,90,90,"white")+`<path d="M16 10 L30 50 L16 90 L2 50 Z" fill="black"/>`+`<path d="M50 10 L64 50 L50 90 L36 50 Z" fill="black"/>`+`<path d="M84 10 L98 50 L84 90 L70 50 Z" fill="black"/>`], opts: [() => SVG.rect(5,5,90,90,"black"), () => SVG.rect(5,5,90,90,"white")+`<path d="M50 10 L80 50 L50 90 L20 50 Z" fill="white" stroke="black" stroke-width="2"/>`, () => SVG.rect(5,5,90,90,"white")+`<path d="M12 10 L22 50 L12 90 L2 50 Z" fill="black"/>`+`<path d="M37 10 L47 50 L37 90 L27 50 Z" fill="black"/>`+`<path d="M62 10 L72 50 L62 90 L52 50 Z" fill="black"/>`+`<path d="M87 10 L97 50 L87 90 L77 50 Z" fill="black"/>`, () => SVG.circle(50,50,40,"black")], correct: 2, explanation: "<b>División progresiva:</b><br>1 rombo → 2 rombos → 3 rombos.<br>Siguen <b>4 rombos</b> verticales." },
+        { seq: [() => SVG.grid3x3()+SVG.itemInGrid(0,0,'rect','blue')+SVG.itemInGrid(2,0,'circle','red'), () => SVG.grid3x3()+SVG.itemInGrid(1,0,'rect','blue')+SVG.itemInGrid(2,1,'circle','red'), () => SVG.grid3x3()+SVG.itemInGrid(2,0,'rect','blue')+SVG.itemInGrid(2,2,'circle','red')], opts: [() => SVG.grid3x3()+SVG.itemInGrid(0,0,'rect','blue')+SVG.itemInGrid(2,0,'circle','red'), () => SVG.grid3x3()+SVG.itemInGrid(0,1,'rect','blue')+SVG.itemInGrid(1,0,'circle','red'), () => SVG.grid3x3()+SVG.itemInGrid(1,1,'rect','purple'), () => SVG.grid3x3()], correct: 0, explanation: "<b>Ciclos de movimiento:</b><br>Azul: Col 1 → 2 → 3 → Reinicia 1.<br>Rojo: Fila 1 → 2 → 3 → Reinicia 1.<br>Ambos reinician a sus posiciones originales." },
+        { seq: [() => SVG.isoCube(50,50,40,"white","black","white"), () => SVG.isoCube(50,50,40,"white","white","gray"), () => SVG.isoCube(50,50,40,"white","gray","black")], opts: [() => SVG.isoCube(50,50,40,"white","black","white"), () => SVG.isoCube(50,50,40,"black","black","black"), () => SVG.isoCube(50,50,40,"white","gray","gray"), () => SVG.isoCube(50,50,40,"white","white","white")], correct: 0, explanation: "<b>Rotación del cubo (90°):</b><br>Vemos las caras laterales pasar: Negra → Blanca → Gris.<br>Al completar el giro, vuelve a aparecer la cara <b>Negra</b> a la izquierda." },
+        { seq: [() => SVG.dominoVisual(1,1), () => SVG.dominoVisual(2,2), () => SVG.dominoVisual(4,4)], opts: [() => SVG.dominoVisual(6,6), () => SVG.dominoVisual(8,8), () => SVG.dominoVisual(5,5), () => SVG.dominoVisual(7,7)], correct: 1, explanation: "<b>Duplicación (x2):</b><br>Puntos: 1 → 2 → 4.<br>La siguiente ficha debe tener <b>8 puntos</b>." },
+        { seq: [() => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="50" x2="10" y2="90" stroke="black" stroke-width="3"/>`+`<line x1="90" y1="10" x2="10" y2="90" stroke="black" stroke-width="3"/>`, () => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="50" x2="90" y2="90" stroke="black" stroke-width="3"/>`+`<line x1="90" y1="10" x2="10" y2="90" stroke="black" stroke-width="3"/>`, () => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="50" x2="90" y2="90" stroke="black" stroke-width="3"/>`+`<line x1="50" y1="50" x2="10" y2="90" stroke="black" stroke-width="3"/>`], opts: [() => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="50" x2="10" y2="90" stroke="black" stroke-width="3"/>`, () => SVG.rect(10,10,80,80,"none"), () => SVG.rect(10,10,80,80,"none")+`<line x1="10" y1="10" x2="90" y2="90" stroke="black" stroke-width="3"/>`, () => SVG.circle(50,50,40,"none")], correct: 0, explanation: "<b>Sustracción horaria:</b><br>Se eliminan los segmentos de la X en orden.<br>1. Arriba-Izq. 2. Arriba-Der. 3. Sigue eliminar <b>Abajo-Der</b>." },
+        { seq: [() => SVG.clock(50,50,45,0,0), () => SVG.clock(50,50,45,270,135), () => SVG.clock(50,50,45,180,270)], opts: [() => SVG.clock(50,50,45,90,45), () => SVG.clock(50,50,45,90,0), () => SVG.clock(50,50,45,0,45), () => SVG.clock(50,50,45,90,90)], correct: 0, explanation: "<b>Doble rotación:</b><br>Negra: -90° (12 → 9 → 6 → <b>3</b>).<br>Roja: +135° (0° → 135° → 270° → <b>45°</b>)." },
+        { seq: [() => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="10" x2="50" y2="90" stroke="black" stroke-width="4"/>`, () => SVG.rect(10,10,80,80,"none")+`<line x1="10" y1="50" x2="90" y2="50" stroke="black" stroke-width="4"/>`, () => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="10" x2="50" y2="90" stroke="black" stroke-width="4"/>`+`<line x1="10" y1="50" x2="90" y2="50" stroke="black" stroke-width="4"/>`], opts: [() => SVG.rect(10,10,80,80,"none")+`<line x1="10" y1="10" x2="90" y2="90" stroke="black" stroke-width="4"/>`+`<line x1="90" y1="10" x2="10" y2="90" stroke="black" stroke-width="4"/>`, () => SVG.rect(10,10,80,80,"none")+`<circle cx="50" cy="50" r="20" fill="black"/>`, () => SVG.rect(10,10,80,80,"none"), () => SVG.rect(10,10,80,80,"none")+`<line x1="50" y1="10" x2="50" y2="90" stroke="black" stroke-width="4"/>`], correct: 0, explanation: "<b>Evolución y rotación:</b><br>Vertical, Horizontal, Cruz (+).<br>El paso lógico siguiente es rotar 45° la figura compleja: <b>Equis (X)</b>." },
+        { seq: [() => SVG.pyramid(1), () => SVG.pyramid(2), () => SVG.pyramid(3)], opts: [() => SVG.pyramid(4), () => SVG.pyramid(3), () => SVG.rect(20,20,60,60,"none")+SVG.isoCube(50,50,20), () => SVG.pyramid(5)], correct: 0, explanation: "<b>Serie de números triangulares:</b><br>Se agrega una base nueva con un cubo más en cada paso.<br>Fig 3 (6 cubos) + Base de 4 = <b>10 cubos</b>." },
+        { seq: [() => SVG.geoShape(0, 0), () => SVG.geoShape(90, 45), () => SVG.geoShape(180, 90)], opts: [() => SVG.geoShape(270, 0), () => SVG.geoShape(0, 135), () => SVG.geoShape(270, 135), () => SVG.geoShape(270, 45)], correct: 2, explanation: "<b>Doble rotación independiente:</b><br>1. El <b>triángulo</b> gira 90° en sentido horario (N → E → S → <b>O</b>).<br>2. La <b>línea</b> gira 45° en sentido horario (Horizontal → Diagonal → Vertical → <b>Diagonal invertida</b>)." },
+        
+        // EJERCICIO 13 (Corrección de números amontonados)
+        { 
+            seq: [
+                () => SVG.numTriangle(5, 2, 3, 13), 
+                () => SVG.numTriangle(6, 3, 4, 22), 
+                () => SVG.numTriangle(7, 4, 5, "?") 
+            ], 
+            opts: [
+                () => SVG.numTriangle(7, 4, 5, 33), 
+                () => SVG.numTriangle(7, 4, 5, 30), 
+                () => SVG.numTriangle(7, 4, 5, 35), 
+                () => SVG.numTriangle(7, 4, 5, 28) 
+            ], 
+            correct: 0, 
+            explanation: "<b>Patrón matemático:</b><br>Multiplica el número de la cima por el de la esquina izquierda y suma el de la derecha.<br>Operación: (7 × 4) + 5 = 28 + 5 = <b>33</b>." 
+        }
+    ];
+
+    let currQ = 0; let score = 0; let answered = false; let isCurrentCorrect = false;
+
+    // Función para mezclar array
+    function shuffleArray(array) {
+        for (let i = array.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [array[i], array[j]] = [array[j], array[i]];
+        }
+        return array;
+    }
+
+    function renderQ() {
+        const d = exercises[currQ];
+        document.getElementById('q-idx').innerText = `Ejercicio ${currQ + 1} de ${exercises.length}`;
+        document.getElementById('progress').style.width = `${(currQ/exercises.length)*100}%`;
+        
+        const sa = document.getElementById('seq-area'); sa.innerHTML = '';
+        const oa = document.getElementById('opt-area'); oa.innerHTML = '';
+        document.getElementById('fb-success').style.display = 'none';
+        document.getElementById('fb-error').style.display = 'none';
+        const btn = document.getElementById('check-btn');
+        btn.style.display = 'block'; btn.disabled = true; btn.innerText = "Verificar respuesta";
+        
+        d.seq.forEach(fn => {
+            const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<svg viewBox="0 0 100 100">${fn()}</svg>`; sa.appendChild(c);
+            const a = document.createElement('div'); a.className = 'arrow'; a.innerHTML = '→'; sa.appendChild(a);
+        });
+        const u = document.createElement('div'); u.className = 'card unknown'; u.innerHTML = '?'; sa.appendChild(u);
+
+        // Mezclar opciones
+        let optionsList = d.opts.map((fn, index) => {
+            return { fn: fn, isCorrect: (index === d.correct) };
+        });
+        optionsList = shuffleArray(optionsList);
+
+        optionsList.forEach((opt) => {
+            const b = document.createElement('div'); b.className = 'opt-btn'; 
+            b.innerHTML = `<svg viewBox="0 0 100 100">${opt.fn()}</svg>`;
+            b.onclick = () => selectOpt(b, opt.isCorrect); 
+            oa.appendChild(b);
+        });
+        
+        answered = false; isCurrentCorrect = false;
+    }
+
+    function selectOpt(el, correct) {
+        if(answered) return;
+        document.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        el.classList.add('selected'); 
+        isCurrentCorrect = correct; 
+        document.getElementById('check-btn').disabled = false;
+    }
+
+    function checkAnswer() {
+        answered = true; const d = exercises[currQ]; 
+        const selectedBtn = document.querySelector('.opt-btn.selected');
+        document.getElementById('check-btn').style.display = 'none';
+        
+        if(isCurrentCorrect) {
+            score++; 
+            selectedBtn.classList.add('correct');
+            document.getElementById('fb-text').innerHTML = d.explanation;
+            document.getElementById('fb-success').style.display = 'block';
+        } else {
+            selectedBtn.classList.add('incorrect');
+            document.getElementById('fb-error').style.display = 'block';
+        }
+    }
+
+    function retryQ() {
+        answered = false; isCurrentCorrect = false;
+        document.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected', 'incorrect'));
+        document.getElementById('fb-error').style.display = 'none';
+        const btn = document.getElementById('check-btn');
+        btn.style.display = 'block'; btn.disabled = true; btn.innerText = "Reintentar";
+    }
+
+    function nextQ() {
+        if(currQ < exercises.length - 1) { currQ++; renderQ(); } else {
+            document.getElementById('game').style.display = 'none';
+            document.getElementById('results').style.display = 'block';
+            document.getElementById('final-score').innerText = `${score} / ${exercises.length}`;
+        }
+    }
+    renderQ();
+</script>
+</body>
+</html>

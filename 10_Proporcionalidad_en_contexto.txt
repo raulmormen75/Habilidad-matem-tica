@@ -1,0 +1,450 @@
+================================================================================
+SECCIÓN 10: PROPORCIONALIDAD SIMPLE EN CONTEXTO
+Velocidad, caudal, rendimiento, 1 regla de tres
+================================================================================
+
+CONTEO ESPERADO: 10
+CONTEO EXTRAÍDO: 10 (EJERCICIO 1-10)
+
+================================================================================
+
+------------------------------------------------------------
+EJERCICIO 1 (velocidad simple) 🚗💨
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Un auto viaja a velocidad constante de (75) km/h.
+¿En cuántas horas recorre (337.5) km?
+
+A) (3.5)
+B) (4)
+C) (4.5)
+D) (5)
+
+¿QUÉ TE PIDE? 👀
+Calcular el tiempo de viaje.
+
+DATOS Y VARIABLES 🧾
+- Velocidad: 75 km/h
+- Distancia: 337.5 km
+- Tiempo: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(t = d/v\). Paso 2: \(t = 337.5/75\). Paso 3: divide; \(\text{km} \div (\text{km/h}) = \text{h}\).
+
+RESULTADO FINAL ✅
+Opción C) 4.5
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 75 \times 4.5 = 337.5 \) km.
+- La división da exactamente 4.5.
+
+Por qué las otras opciones NO son correctas:
+- A) 3.5: Daría \( 75 \times 3.5 = 262.5 \) km.
+- B) 4: Daría \( 75 \times 4 = 300 \) km.
+- D) 5: Daría \( 75 \times 5 = 375 \) km.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 75 \times 4.5 = 337.5 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en vez de dividir.
+- Error en la división con decimales.
+- Confundir las unidades.
+
+------------------------------------------------------------
+EJERCICIO 2 (caudal de agua) 🚿💧
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Una llave de agua suelta (18) litros por minuto.
+¿Cuántos minutos tarda en llenar un tinaco de (630) litros?
+
+A) (30)
+B) (35)
+C) (40)
+D) (45)
+
+¿QUÉ TE PIDE? 👀
+Calcular el tiempo de llenado.
+
+DATOS Y VARIABLES 🧾
+- Caudal: 18 L/min
+- Capacidad: 630 L
+- Tiempo: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(t = V/Q\). Paso 2: \(t = 630/18\). Paso 3: divide; \(\text{L} \div (\text{L/min}) = \text{min}\).
+
+RESULTADO FINAL ✅
+Opción B) 35
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 18 \times 35 = 630 \) L.
+- La división da exactamente 35.
+
+Por qué las otras opciones NO son correctas:
+- A) 30: Daría \( 18 \times 30 = 540 \) L.
+- C) 40: Daría \( 18 \times 40 = 720 \) L.
+- D) 45: Daría \( 18 \times 45 = 810 \) L.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 18 \times 35 = 630 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en vez de dividir.
+- Error en la división.
+- Confundir litros con minutos.
+
+------------------------------------------------------------
+EJERCICIO 3 (rendimiento en km/L) ⛽
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Un auto rinde (12) km por cada litro de gasolina.
+¿Cuántos litros necesita para recorrer (204) km?
+
+A) (15)
+B) (16)
+C) (17)
+D) (18)
+
+¿QUÉ TE PIDE? 👀
+Calcular los litros necesarios.
+
+DATOS Y VARIABLES 🧾
+- Rendimiento: 12 km/L
+- Distancia: 204 km
+- Litros: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(L = d/r\) (\(r=12\)). Paso 2: \(L = 204/12\). Paso 3: divide; \(\text{km} \div (\text{km/L}) = \text{L}\).
+
+RESULTADO FINAL ✅
+Opción C) 17
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 12 \times 17 = 204 \) km.
+- La división da exactamente 17.
+
+Por qué las otras opciones NO son correctas:
+- A) 15: Daría \( 12 \times 15 = 180 \) km.
+- B) 16: Daría \( 12 \times 16 = 192 \) km.
+- D) 18: Daría \( 12 \times 18 = 216 \) km.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 12 \times 17 = 204 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en vez de dividir.
+- Error en la división.
+- Confundir km con litros.
+
+------------------------------------------------------------
+EJERCICIO 4 (producción por hora) 🏭
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Una máquina produce (54) piezas por hora.
+¿Cuántas horas tarda en producir (648) piezas?
+
+A) (10)
+B) (11)
+C) (12)
+D) (13)
+
+¿QUÉ TE PIDE? 👀
+Calcular el tiempo de producción.
+
+DATOS Y VARIABLES 🧾
+- Producción: 54 piezas/hora
+- Total piezas: 648
+- Tiempo: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(t = P/r\). Paso 2: \(t = 648/54\). Paso 3: divide; \(\text{piezas} \div (\text{piezas/h}) = \text{h}\).
+
+RESULTADO FINAL ✅
+Opción C) 12
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 54 \times 12 = 648 \) piezas.
+- La división da exactamente 12.
+
+Por qué las otras opciones NO son correctas:
+- A) 10: Daría \( 54 \times 10 = 540 \) piezas.
+- B) 11: Daría \( 54 \times 11 = 594 \) piezas.
+- D) 13: Daría \( 54 \times 13 = 702 \) piezas.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 54 \times 12 = 648 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en vez de dividir.
+- Error en la división.
+- Confundir piezas con horas.
+
+------------------------------------------------------------
+EJERCICIO 5 (densidad poblacional) 👥🏙️
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En una ciudad, la densidad de población es (2,400) habitantes por km².
+Si la ciudad tiene (15) km², ¿cuántos habitantes hay en total?
+
+A) (32,000)
+B) (34,000)
+C) (36,000)
+D) (38,000)
+
+¿QUÉ TE PIDE? 👀
+Calcular la población total.
+
+DATOS Y VARIABLES 🧾
+- Densidad: 2,400 hab/km²
+- Área: 15 km²
+- Población: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(P = D \cdot A\). Paso 2: \(P = 2,400 \cdot 15\). Paso 3: multiplica; \(\text{hab/km}^2 \cdot \text{km}^2 = \text{hab}\).
+
+RESULTADO FINAL ✅
+Opción C) 36,000
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 2400 \times 15 = 36000 \).
+- La multiplicación da exactamente 36,000.
+
+Por qué las otras opciones NO son correctas:
+- A) 32,000: Cálculo incorrecto.
+- B) 34,000: Cálculo incorrecto.
+- D) 38,000: Cálculo incorrecto.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 2400 \times 15 = 36000 \) ✓
+
+ERRORES COMUNES 🚫
+- Dividir en vez de multiplicar.
+- Error en la multiplicación.
+- Confundir las unidades.
+
+------------------------------------------------------------
+EJERCICIO 6 (pago por hora) 💵⏰
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+A un trabajador le pagan (156) pesos por cada hora trabajada.
+Si trabajó (37) horas en la semana, ¿cuánto ganó?
+
+A) (5,762)
+B) (5,772)
+C) (5,782)
+D) (5,792)
+
+¿QUÉ TE PIDE? 👀
+Calcular el pago total.
+
+DATOS Y VARIABLES 🧾
+- Pago por hora: 156 pesos
+- Horas trabajadas: 37
+- Pago total: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(P = r \times h\). Paso 2: \(P = 156 \times 37\). Paso 3: multiplica; \((\text{pesos/h}) \times \text{h} = \text{pesos}\).
+
+RESULTADO FINAL ✅
+Opción B) 5,772
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 156 \times 37 = 5772 \).
+
+Por qué las otras opciones NO son correctas:
+- A) 5,762: Diferencia de 10.
+- C) 5,782: Diferencia de 10.
+- D) 5,792: Diferencia de 20.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 156 \times 37 = 5772 \) ✓
+
+ERRORES COMUNES 🚫
+- Error en la multiplicación.
+- Confundir las unidades.
+- Usar el método de cálculo incorrecto.
+
+------------------------------------------------------------
+EJERCICIO 7 (costo de electricidad) ⚡💡
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+El costo por kWh de electricidad es (1.23) pesos.
+Si una casa consumió (450) kWh, ¿cuánto es el costo total?
+
+A) (553.50)
+B) (554.50)
+C) (555.50)
+D) (556.50)
+
+¿QUÉ TE PIDE? 👀
+Calcular el costo total de electricidad.
+
+DATOS Y VARIABLES 🧾
+- Costo por kWh: 1.23 pesos
+- Consumo: 450 kWh
+- Costo total: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: Usa la fórmula \(C = p \cdot q\) (Costo por consumo). Paso 2: Sustituye \(C = 1.23 \times 450\). Paso 3: Multiplica y revisa unidades: \((\text{pesos/kWh}) \times \text{kWh} = \text{pesos}\).
+
+RESULTADO FINAL ✅
+Opción A) 553.50
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 1.23 \times 450 = 553.50 \).
+
+Por qué las otras opciones NO son correctas:
+- B) 554.50: Error de 1 peso.
+- C) 555.50: Error de 2 pesos.
+- D) 556.50: Error de 3 pesos.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 1.23 \times 450 = 553.5 \) ✓
+
+ERRORES COMUNES 🚫
+- Error en la multiplicación con decimales.
+- Olvidar el punto decimal.
+- Redondear incorrectamente.
+
+------------------------------------------------------------
+EJERCICIO 8 (escala de mapa) 🗺️
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+En un mapa, (1) cm representa (25) km.
+Si la distancia en el mapa es (8.4) cm, ¿cuál es la distancia real?
+
+A) (200) km
+B) (205) km
+C) (210) km
+D) (215) km
+
+¿QUÉ TE PIDE? 👀
+Calcular la distancia real.
+
+DATOS Y VARIABLES 🧾
+- Escala: 1 cm = 25 km
+- Distancia en mapa: 8.4 cm
+- Distancia real: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(d = \text{escala} \times \text{mapa}\). Paso 2: \(d = (25\text{ km/cm}) \times 8.4\text{ cm}\). Paso 3: multiplica; \((\text{km/cm}) \times \text{cm} = \text{km}\).
+
+RESULTADO FINAL ✅
+Opción C) 210
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 25 \times 8.4 = 210 \) km.
+
+Por qué las otras opciones NO son correctas:
+- A) 200: Sería \( 25 \times 8 \).
+- B) 205: Sería \( 25 \times 8.2 \).
+- D) 215: Sería \( 25 \times 8.6 \).
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 25 \times 8.4 = 210 \) ✓
+
+ERRORES COMUNES 🚫
+- Error en la multiplicación con decimales.
+- Confundir cm con km.
+- Dividir en vez de multiplicar.
+
+------------------------------------------------------------
+EJERCICIO 9 (tiempo de descarga) 📥💻
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Un archivo se descarga a razón de (5.4) MB por segundo.
+¿Cuántos segundos tarda en descargar (162) MB?
+
+A) (25)
+B) (28)
+C) (30)
+D) (32)
+
+¿QUÉ TE PIDE? 👀
+Calcular el tiempo de descarga.
+
+DATOS Y VARIABLES 🧾
+- Velocidad: 5.4 MB/s
+- Tamaño: 162 MB
+- Tiempo: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: \(t=d/r\). Paso 2: \(t=162/5.4\). Paso 3: divide; \(\text{MB} \div (\text{MB/s}) = \text{s}\).
+
+RESULTADO FINAL ✅
+Opción C) 30
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 5.4 \times 30 = 162 \) MB.
+
+Por qué las otras opciones NO son correctas:
+- A) 25: Daría \( 5.4 \times 25 = 135 \) MB.
+- B) 28: Daría \( 5.4 \times 28 = 151.2 \) MB.
+- D) 32: Daría \( 5.4 \times 32 = 172.8 \) MB.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 5.4 \times 30 = 162 \) ✓
+
+ERRORES COMUNES 🚫
+- Multiplicar en vez de dividir.
+- Error en la división con decimales.
+- Confundir MB con segundos.
+
+------------------------------------------------------------
+EJERCICIO 10 (precio por kg) 🍎⚖️
+------------------------------------------------------------
+
+ENUNCIADO ORIGINAL (COPIA EXACTA):
+Un kilo de manzanas cuesta (32.50) pesos.
+¿Cuánto cuestan (2.4) kg?
+
+A) (72)
+B) (75)
+C) (78)
+D) (81)
+
+¿QUÉ TE PIDE? 👀
+Calcular el costo de 2.4 kg de manzanas.
+
+DATOS Y VARIABLES 🧾
+- Precio por kg: 32.50 pesos
+- Cantidad: 2.4 kg
+- Costo total: ?
+
+GUÍA Y SOLUCIÓN PASO A PASO 🧠✍️
+Paso 1: Usa la relación del precio unitario. Paso 2: Sustituye \(C = 32.50 \times 2.4\). Paso 3: Multiplica y revisa unidades: \((\text{pesos/kg}) \times \text{kg} = \text{pesos}\).
+
+RESULTADO FINAL ✅
+Opción C) 78
+
+¿POR QUÉ ESA RESPUESTA ES CORRECTA? 🔎
+- \( 32.50 \times 2.4 = 78 \) pesos.
+- Verificación: \( 32.5 \times 2 = 65 \), \( 32.5 \times 0.4 = 13 \), total = 78.
+
+Por qué las otras opciones NO son correctas:
+- A) 72: Sería \( 32.50 \times 2.2 \) aprox.
+- B) 75: Sería \( 32.50 \times 2.3 \) aprox.
+- D) 81: Sería \( 32.50 \times 2.5 \) aprox.
+
+VERIFICACIÓN RÁPIDA 🧪
+\( 32.50 \times 2.4 = 78 \) ✓
+
+ERRORES COMUNES 🚫
+- Error en la multiplicación con decimales.
+- Redondear incorrectamente.
+- Confundir kg con pesos.
+
+================================================================================
+FIN DE SECCIÓN 10: PROPORCIONALIDAD SIMPLE EN CONTEXTO
+Total de ejercicios con guía completa: 10
+================================================================================

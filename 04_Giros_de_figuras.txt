@@ -1,0 +1,296 @@
+# ==============================================================================
+# TEMA 2: GIROS DE FIGURAS (Rotación espacial 90° y 180°)
+# OBJETIVO: Manipular mentalmente orientación y posición.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# --- NIVEL BÁSICO (11-13) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_11]
+TIPO: Rotación 2D Simple (90°)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: L gruesa (azul #1C1E5A).
+2. Instrucción: Girar 90° a la derecha (horario).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_L_shape(rot_deg=0)])
+PREGUNTA_ECOEMS:
+¿Cuál opción muestra la L ya girada 90° a la derecha?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) 0° (original)
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=0)])
+B) 90° horario
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=90)])
+C) 180°
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=180)])
+D) 270° horario
+   SVG_PY: svg_wrap([svg_L_shape(rot_deg=270)])
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 📍 Sigue el brazo corto.
+2. 🔄 Si estaba a la derecha, tras girar queda apuntando hacia abajo.
+
+EXPLICACIÓN_ALUMNO:
+1. Identifica el brazo corto.
+2. Gira 90° horario.
+3. ✅ Resuelve: opción con brazo corto hacia abajo.
+
+[EJERCICIO_12]
+TIPO: Rotación 2D (180°)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Triángulo rectángulo + círculo pegado a la hipotenusa.
+2. Instrucción: Girar 180°.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap(['<polygon points="35,100 35,40 105,100" fill="none" stroke="var(--fig-stroke)" stroke-width="4"/>', svg_circle(85,65,10,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)")])
+PREGUNTA_ECOEMS:
+¿Cuál opción es el giro de 180°?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Giro 180° (correcto)
+   SVG_PY: svg_wrap([f'<g transform="rotate(180 70 70)"><polygon points="35,100 35,40 105,100" fill="none" stroke="var(--fig-stroke)" stroke-width="4"/>', svg_circle(85,65,10,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)"), '</g>'])
+B) Espejo horizontal (distractor)
+   SVG_PY: svg_wrap([f'<g transform="translate(140,0) scale(-1,1)"><polygon points="35,100 35,40 105,100" fill="none" stroke="var(--fig-stroke)" stroke-width="4"/>', svg_circle(85,65,10,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)"), '</g>'])
+C) Giro 90° horario (distractor)
+   SVG_PY: svg_wrap([f'<g transform="rotate(90 70 70)"><polygon points="35,100 35,40 105,100" fill="none" stroke="var(--fig-stroke)" stroke-width="4"/>', svg_circle(85,65,10,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)"), '</g>'])
+D) Giro 270° horario (distractor)
+   SVG_PY: svg_wrap([f'<g transform="rotate(270 70 70)"><polygon points="35,100 35,40 105,100" fill="none" stroke="var(--fig-stroke)" stroke-width="4"/>', svg_circle(85,65,10,stroke="var(--fig-accent)",sw=2,fill="var(--fig-accent)"), '</g>'])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔁 180° es poner todo al lado opuesto.
+2. 📍 Lo que estaba arriba-derecha pasa abajo-izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. 180° = inversión central.
+2. Rastrea el círculo.
+3. ✅ Resuelve: opción opuesta exacta.
+
+[EJERCICIO_13]
+TIPO: Rotación de Flechas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: 3 flechas paralelas apuntando al Noreste (45°).
+2. Instrucción: Rotar 90° anti-horario (izquierda).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_arrow(50,80,35,45), svg_arrow(70,70,35,45), svg_arrow(90,60,35,45)])
+PREGUNTA_ECOEMS:
+¿Hacia dónde apuntan las flechas después de rotar 90° en sentido antihorario?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Noroeste (135°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,135), svg_arrow(70,70,35,135), svg_arrow(90,60,35,135)])
+B) Noreste (45°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,45), svg_arrow(70,70,35,45), svg_arrow(90,60,35,45)])
+C) Suroeste (225°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,225), svg_arrow(70,70,35,225), svg_arrow(90,60,35,225)])
+D) Norte (90°)
+   SVG_PY: svg_wrap([svg_arrow(50,80,35,90), svg_arrow(70,70,35,90), svg_arrow(90,60,35,90)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧭 90° a la izquierda: NE pasa a NW.
+2. ✅ 45° + 90° = 135°.
+
+EXPLICACIÓN_ALUMNO:
+1. Estaban al NE.
+2. Gira 90° anti-horario.
+3. ✅ Resuelve: quedan al NW.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL INTERMEDIO (14-16) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_14]
+TIPO: Rotación de Patrón Interno
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Cuadrado con "X" (dos diagonales). Triángulo superior relleno verde.
+2. Instrucción: Rotar 90° horario.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(30,30,110,110), svg_line(110,30,30,110), '<polygon points="30,30 110,30 70,70" fill="var(--fig-accent)"/>'])
+PREGUNTA_ECOEMS:
+¿En qué lado queda el triángulo verde tras girar 90° en sentido horario?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Triángulo verde a la derecha
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(30,30,110,110), svg_line(110,30,30,110), '<polygon points="110,30 110,110 70,70" fill="var(--fig-accent)"/>'])
+B) Triángulo verde arriba
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(30,30,110,110), svg_line(110,30,30,110), '<polygon points="30,30 110,30 70,70" fill="var(--fig-accent)"/>'])
+C) Triángulo verde a la izquierda
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(30,30,110,110), svg_line(110,30,30,110), '<polygon points="30,30 30,110 70,70" fill="var(--fig-accent)"/>'])
+D) Triángulo verde abajo
+   SVG_PY: svg_wrap([svg_rect(30,30,80,80), svg_line(30,30,110,110), svg_line(110,30,30,110), '<polygon points="30,110 110,110 70,70" fill="var(--fig-accent)"/>'])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🎯 Ignora lo blanco, sigue solo lo verde.
+2. 🔄 Arriba al girar 90° derecha pasa a derecha.
+
+EXPLICACIÓN_ALUMNO:
+1. Rastrea el triángulo verde.
+2. 90° horario: Norte → Este.
+3. ✅ Resuelve: verde a la derecha.
+
+[EJERCICIO_15]
+TIPO: Rotación de Figura Irregular (Tetris)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Pieza "Z" horizontal con la parte de arriba desplazada a la derecha (Z típica).
+2. Instrucción: Rotar 90° anti-horario.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rect(40,40,40,20,fill="var(--fig-fill)"), svg_rect(60,60,40,20,fill="var(--fig-fill)")])
+PREGUNTA_ECOEMS:
+¿Cuál opción representa la Z tras rotar 90° en sentido antihorario?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Z vertical con la parte de arriba desplazada a la izquierda
+   SVG_PY: svg_wrap([svg_rect(60,40,20,40,fill="var(--fig-fill)"), svg_rect(40,60,20,40,fill="var(--fig-fill)")])
+B) Z vertical con la parte de arriba desplazada a la derecha
+   SVG_PY: svg_wrap([svg_rect(40,40,20,40,fill="var(--fig-fill)"), svg_rect(60,60,20,40,fill="var(--fig-fill)")])
+C) Pieza de bloque vertical lineal (distractor)
+    SVG_PY: svg_wrap([svg_rect(50,30,20,40,fill="var(--fig-fill)"), svg_rect(50,70,20,40,fill="var(--fig-fill)")])
+D) Z horizontal original
+   SVG_PY: svg_wrap([svg_rect(40,40,40,20,fill="var(--fig-fill)"), svg_rect(60,60,40,20,fill="var(--fig-fill)")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧱 No es espejo, es giro.
+2. 👀 Fíjate dónde queda el “escalón” superior tras girar: se va al lado opuesto.
+
+EXPLICACIÓN_ALUMNO:
+1. La Z se “para” al girar 90°.
+2. Anti-horario cambia el desplazamiento.
+3. ✅ Resuelve: Z vertical con parte superior al lado izquierdo.
+
+[EJERCICIO_16]
+TIPO: Giro de Matriz de Símbolos
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Matriz 2x2:
+   - [A  B]
+   - [C  D]
+2. Instrucción: Rotar todo 180°.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rect(40,40,30,30), svg_text(55,60,"A"), svg_rect(70,40,30,30), svg_text(85,60,"B"), svg_rect(40,70,30,30), svg_text(55,90,"C"), svg_rect(70,70,30,30), svg_text(85,90,"D")])
+PREGUNTA_ECOEMS:
+¿Cuál es la matriz después de girar 180°?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) [D  C] / [B  A] (con letras giradas 180°)
+    SVG_PY: svg_wrap([svg_rect(40,40,30,30), '<g transform="rotate(180 55 55)">' + svg_text(55,60,"D") + '</g>', svg_rect(70,40,30,30), '<g transform="rotate(180 85 55)">' + svg_text(85,60,"C") + '</g>', svg_rect(40,70,30,30), '<g transform="rotate(180 55 85)">' + svg_text(55,90,"B") + '</g>', svg_rect(70,70,30,30), '<g transform="rotate(180 85 85)">' + svg_text(85,90,"A") + '</g>'])
+B) [C  D] / [A  B]
+   SVG_PY: svg_wrap([svg_rect(40,40,30,30), svg_text(55,60,"C"), svg_rect(70,40,30,30), svg_text(85,60,"D"), svg_rect(40,70,30,30), svg_text(55,90,"A"), svg_rect(70,70,30,30), svg_text(85,90,"B")])
+C) [B  A] / [D  C]
+   SVG_PY: svg_wrap([svg_rect(40,40,30,30), svg_text(55,60,"B"), svg_rect(70,40,30,30), svg_text(85,60,"A"), svg_rect(40,70,30,30), svg_text(55,90,"D"), svg_rect(70,70,30,30), svg_text(85,90,"C")])
+D) [D  C] / [A  B] (sin rotar texto)
+   SVG_PY: svg_wrap([svg_rect(40,40,30,30), svg_text(55,60,"D"), svg_rect(70,40,30,30), svg_text(85,60,"C"), svg_rect(40,70,30,30), svg_text(55,90,"B"), svg_rect(70,70,30,30), svg_text(85,90,"A")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔁 180° intercambia diagonales: A ↔ D y B ↔ C.
+2. ✅ Luego gira cada símbolo.
+
+EXPLICACIÓN_ALUMNO:
+1. 180° = inversión completa.
+2. A pasa a la esquina opuesta, etc.
+3. ✅ Resuelve: [D C; B A] con orientación girada.
+
+# ------------------------------------------------------------------------------
+# --- NIVEL AVANZADO (17-20) ---
+# ------------------------------------------------------------------------------
+
+[EJERCICIO_17]
+TIPO: Rotación 3D Isométrica (Bloques)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Estructura: "T" de cubos sobre el piso (altura 1), vista isométrica.
+2. Orientación inicial: el palo largo apunta hacia el observador.
+3. Instrucción: Rotar 90° sobre eje vertical hacia la derecha.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_cube_iso(70, 70, 20), svg_cube_iso(70, 90, 20), svg_cube_iso(70, 110, 20), svg_cube_iso(50, 70, 20), svg_cube_iso(90, 70, 20)])
+PREGUNTA_ECOEMS:
+Después de rotar 90° a la derecha, ¿hacia dónde apunta el palo largo?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Apunta a la izquierda (correcto)
+   SVG_PY: svg_wrap([svg_cube_iso(70, 70, 20), svg_cube_iso(50, 70, 20), svg_cube_iso(30, 70, 20), svg_cube_iso(70, 50, 20), svg_cube_iso(70, 90, 20)])
+B) Apunta a la derecha
+   SVG_PY: svg_wrap([svg_cube_iso(70, 70, 20), svg_cube_iso(90, 70, 20), svg_cube_iso(110, 70, 20), svg_cube_iso(70, 50, 20), svg_cube_iso(70, 90, 20)])
+C) Sigue apuntando al observador
+   SVG_PY: svg_wrap([svg_cube_iso(70, 70, 20), svg_cube_iso(70, 90, 20), svg_cube_iso(70, 110, 20), svg_cube_iso(50, 70, 20), svg_cube_iso(90, 70, 20)])
+D) Apunta “hacia atrás”
+   SVG_PY: svg_wrap([svg_cube_iso(70, 70, 20), svg_cube_iso(70, 50, 20), svg_cube_iso(70, 30, 20), svg_cube_iso(50, 70, 20), svg_cube_iso(90, 70, 20)])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🧊 No cambia la forma, solo la orientación.
+2. 🔄 Si giras a la derecha, lo que te apuntaba a ti queda apuntando a tu izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. Palo largo apuntaba hacia ti.
+2. Rotación 90° a la derecha: palo largo queda a la izquierda.
+3. ✅ Resuelve: opción “izquierda”.
+
+[EJERCICIO_18]
+TIPO: Rotación 3D con Caras Ocultas
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Cubo isométrico con símbolos:
+2. Instrucción: Girar el cubo 90° hacia la izquierda-abajo (rodar sobre la arista izquierda).
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_cube_iso(70,70,40), svg_text_iso(70,50,"+", face="top"), svg_text_iso(53,80,"O", face="left"), svg_text_iso(87,80,"#", face="right")])
+PREGUNTA_ECOEMS:
+¿Qué símbolo queda en la cara frontal izquierda después de rodar el cubo hacia la izquierda-abajo?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Cruz a la izquierda (correcto)
+   SVG_PY: svg_wrap([svg_cube_iso(70,70,40), svg_text_iso(70,50,"?", face="top"), svg_text_iso(53,80,"+", face="left"), svg_text_iso(87,80,"#", face="right")])
+B) Círculo al frente, cruz arriba (sin cambio)
+   SVG_PY: svg_wrap([svg_cube_iso(70,70,40), svg_text_iso(70,50,"+", face="top"), svg_text_iso(53,80,"O", face="left"), svg_text_iso(87,80,"#", face="right")])
+C) Cuadrado al frente, círculo a la derecha (imposible)
+   SVG_PY: svg_wrap([svg_cube_iso(70,70,40), svg_text_iso(70,50,"O", face="top"), svg_text_iso(53,80,"#", face="left"), svg_text_iso(87,80,"+", face="right")])
+D) Cruz arriba, círculo al frente (sin cambio)
+   SVG_PY: svg_wrap([svg_cube_iso(70,70,40), svg_text_iso(70,50,"+", face="top"), svg_text_iso(53,80,"O", face="left"), svg_text_iso(87,80,"#", face="right")])
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 🔄 Al rodar hacia la izquierda-abajo, la cara SUPERIOR baja y toma el lugar de la cara IZQUIERDA.
+2. ✅ La flecha (+) que estaba arriba ahora queda a la izquierda.
+
+EXPLICACIÓN_ALUMNO:
+1. Giro: Rodar sobre la arista izquierda.
+2. Arriba (+) → Izquierda.
+3. Izquierda (O) → Abajo (Oculta).
+4. Derecha (#) → Gira en su lugar (90°).
+5. ✅ Resuelve: Izquierda = Cruz.
+
+[EJERCICIO_19]
+TIPO: Armado Mental (Cubo Desplegado)
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Plantilla tipo cruz.
+2. Marcas: Cara 1 (arr): ^, Cara 3: v.
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_rect(60,20,20,20), svg_text(70,38,"^"), svg_rect(60,40,20,20), svg_rect(60,60,20,20), svg_text(70,75,"v"), svg_rect(60,80,20,20), svg_rect(40,40,20,20), svg_rect(80,40,20,20)])
+PREGUNTA_ECOEMS:
+Si armamos el cubo, ¿qué relación guardan las caras con las flechas (^ y v)?
+OPCIONES_ECOEMS (A-D):
+A) Quedan en caras opuestas (nunca se tocan)
+B) Quedan en caras vecinas (comparten arista)
+C) Quedan en la misma cara
+D) Quedan en caras contiguas visibles simultáneamente
+RESPUESTA_CORRECTA (para Antigravity): A
+PISTA_VISUAL:
+1. 📏 En una fila de 4 cuadros consecutivos al desplegar un cubo, el 1° y el 3° siempre son OPUESTOS.
+2. ✅ Si son opuestas, no pueden tocarse.
+
+EXPLICACIÓN_ALUMNO:
+1. Cara 1 y 3 son opuestas.
+2. Opuestas = nunca vecinas.
+3. ✅ Resuelve: opción donde NO están juntas.
+
+[EJERCICIO_20]
+TIPO: Rotación Abstracta de Grupo
+INSTRUCCIÓN_ANTIGRAVITY (Lógica SVG):
+1. Figura: Dos engranajes separados:
+GRAFICO_PRINCIPAL_SVG:
+SVG_PY: svg_wrap([svg_circle(40,70,25,fill="none",stroke="var(--fig-stroke)",sw=3,dash="5,3"), svg_circle(65,70,20,fill="none",stroke="var(--fig-stroke)",sw=3,dash="5,3")])
+PREGUNTA_ECOEMS:
+Después de rotar 270° en sentido horario, ¿dónde queda el engranaje chico respecto al grande?
+OPCIONES_ECOEMS (A-D) + SVG_PYTHON:
+A) Chico abajo del grande
+   SVG_PY: svg_wrap([svg_circle(70,40,25,fill="none"), svg_circle(70,65,20,fill="none")])
+B) Chico arriba del grande
+   SVG_PY: svg_wrap([svg_circle(70,90,25,fill="none"), svg_circle(70,65,20,fill="none")])
+C) Chico a la izquierda del grande
+   SVG_PY: svg_wrap([svg_circle(90,70,25,fill="none"), svg_circle(65,70,20,fill="none")])
+D) Chico a la derecha del grande
+   SVG_PY: svg_wrap([svg_circle(40,70,25,fill="none"), svg_circle(65,70,20,fill="none")])
+RESPUESTA_CORRECTA (para Antigravity): B
+PISTA_VISUAL:
+1. 🧮 270° horario = 90° anti-horario.
+2. 🔄 Al girar a la izquierda, lo que estaba a la derecha sube.
+
+EXPLICACIÓN_ALUMNO:
+1. Convierte: $270^{\circ}$ horario = $90^{\circ}$ anti-horario.
+2. Derecha → Arriba.
+3. ✅ Resuelve: chico arriba del grande.

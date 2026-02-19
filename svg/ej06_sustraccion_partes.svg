@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130">
+  <rect width="500" height="130" fill="#14143A"/>
+  <rect x="30" y="25" width="80" height="80" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <rect x="32" y="27" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="72" y="27" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="32" y="67" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="72" y="67" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="145" y="25" width="80" height="80" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <rect x="147" y="27" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="147" y="67" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="187" y="67" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="260" y="25" width="80" height="80" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <rect x="262" y="27" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="262" y="67" width="36" height="36" fill="#1C1E5A"/>
+  <rect x="375" y="25" width="80" height="80" fill="none" stroke="#1C1E5A" stroke-width="2"/>
+  <text x="415" y="75" font-size="30" fill="#2CE51E" text-anchor="middle" font-family="Arial">?</text>
+</svg>
